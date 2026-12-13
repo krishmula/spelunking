@@ -1,0 +1,5 @@
+bibkey	group	year	short_name	title	published_venue	ledger_rows	why_selected
+zhao2025accelerating	open-problems	2025		Accelerating Large-Scale Reasoning Model Inference with Sparse Self-Speculative Decoding	arXiv	R04:L200;R08:L118;R08:L331	cited in Open Problems only; no extraction sheet
+ziashahabi2026aspire	open-problems	2026		ASPIRE: Asynchronous Batched Self-Speculative Decoding for Long-Context LLM Inference	arXiv	R05:L80;R08:L119	cited in Open Problems only; no extraction sheet
+williams2026speculative	open-problems	2026		Speculative Decoding with a Speculative Vocabulary	arXiv	R07:L18	cited in Open Problems only; no extraction sheet
+shoham2026balancing	open-problems	2026		Balancing Coverage and Draft Latency in Vocabulary Trimming for Faster Speculative Decoding	arXiv	R07:L44	cited in Open Problems only; no extraction sheet
