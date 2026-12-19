@@ -1,0 +1,13 @@
+bibkey	group	year	short_name	title	published_venue	ledger_rows	why_selected
+zhao2025accelerating	open-problems	2025		Accelerating Large-Scale Reasoning Model Inference with Sparse Self-Speculative Decoding	arXiv	R04:L200;R08:L118;R08:L331	cited in Open Problems only; no extraction sheet
+ziashahabi2026aspire	open-problems	2026		ASPIRE: Asynchronous Batched Self-Speculative Decoding for Long-Context LLM Inference	COLM 2026	R05:L80;R08:L119	cited in Open Problems only; no extraction sheet
+williams2026speculative	open-problems	2026		Speculative Decoding with a Speculative Vocabulary	Findings of ACL 2026	R07:L18	cited in Open Problems only; no extraction sheet
+shoham2026balancing	open-problems	2026		Balancing Coverage and Draft Latency in Vocabulary Trimming for Faster Speculative Decoding	arXiv	R07:L44	cited in Open Problems only; no extraction sheet
+rehg2024compress	open-problems	2024		KV-Compress: Paged KV-Cache Compression with Variable Compression Rates per Attention Head	arXiv	R01:L153;R03:L116	added after review; cited for one claim; no extraction sheet
+li2024scbench	open-problems	2024		SCBench: A KV Cache-Centric Analysis of Long-Context Methods	ICLR 2025	R01:L55;R03:L99;R07:L14	added after review; cited for one claim; no extraction sheet
+bin2025jigslo	open-problems	2025		JigSLO: Solving the Resource Puzzle for Efficient Multi-LLM Serving	arXiv	R09:L106	added after review; cited for one claim; no extraction sheet
+yildirim2026specsearch	open-problems	2026		SpecSearch: Towards Hardware-Aware Efficient Speculative Decoding	arXiv	R08:L200	added after review; cited for one claim; no extraction sheet
+alazhar2026adaptive	open-problems	2026		Adaptive DHiSparse: Speculative Decoding over a Load-Adaptive KV Hierarchy	arXiv	R08:L211;R08:L265	added after review; cited for one claim; no extraction sheet
+yemets2026evaluating	open-problems	2026		Evaluating the Applicability of LLM Inference Optimizations on Apple Silicon	arXiv	R06:L175;R08:L255	added after review; cited for one claim; no extraction sheet
+barrios2026native	open-problems	2026		Native LLM and MLLM Inference at Scale on Apple Silicon	arXiv	R03:L205	added after review; cited for one claim; no extraction sheet
+zhang2026siliconbench	open-problems	2026		SiliconBench: Speed, Memory, and Fidelity for LLM Serving on Unified-Memory Desktops	arXiv	R03:L210	added after review; cited for one claim; no extraction sheet
