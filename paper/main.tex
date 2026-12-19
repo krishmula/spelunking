@@ -2,6 +2,8 @@
 \usepackage[margin=1in]{geometry}
 \usepackage{amsmath,amssymb}
 \usepackage{booktabs,tabularx}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\setlength{\belowcaptionskip}{6pt}
 \usepackage{graphicx}
 \usepackage[hidelinks]{hyperref}
 \usepackage[numbers,sort&compress]{natbib}
@@ -16,22 +18,13 @@ and GPU Underutilization in LLM Inference}
 \maketitle
 
 \begin{abstract}
-Serving a large language model is dominated by the decode step, one forward
-pass that produces the next token for every request in a batch. At small
-batch size the cost of that step is mostly the time to read the model's
-weights from memory, plus attention over the cached keys and values, a set of
-small fixed kernels, and any time the GPU spends idle. This review covers
-three families of techniques that each reduce a different part of that cost:
+The cost of an output token from a large language model is set by the decode step, one forward pass that produces the next token for every request in a batch. At small batch size and short context the cost of that step is mostly the time to read the model's
+weights from memory, plus attention over the cached keys and values, a set of small kernels, and any time the GPU spends idle. This review covers
+three families of techniques that reduce that cost from different sides:
 KV cache management, speculative decoding, and methods against GPU
-underutilization. We screened 632 papers and preprints from 2022 to 2026 and
-review 100 in detail, sorted into 17 technique groups. For every method we
-record the hardware, batch size and baseline under which its result was
-measured, and whether a serving engine has adopted it. Three findings stand
-out. Techniques that keep the model's output exact are the ones engines
-adopt. Nearly half of the speculative decoding papers report results for a
-single request only or state no batch size, and where larger batches were measured the speedup
-falls as batch size grows. And methods for GPU underutilization are the most
-mature, with their founding mechanisms already in the engines. We describe
+underutilization. We screened 613 papers and preprints and review 100 in detail, all from 2022 to 2026, sorted into 17 technique groups. For each method in our comparison tables we report the conditions under which its result was measured, in particular the batch size or load, where the paper states them, and whether a serving engine has adopted it. Three findings stand
+out. Almost all techniques that engines have adopted keep the model's output exact, and techniques that change it have been adopted only in mild forms. Nearly half of the speculative decoding papers report results for a
+single request only or state no batch size, and where larger batches were measured the speedup falls as batch size grows, except for long contexts. And for GPU underutilization, the founding mechanisms are already in the engines. We describe
 how the three families compete for the same compute and memory, map them to
 five deployment scenarios, and close with open problems.
 \end{abstract}
@@ -56,18 +49,13 @@ memory.
 
 This review reads them together. Its organizing idea is the \emph{step
 budget}, the split of one decode step's time into the weights matmul,
-attention, small kernels and idle time (Section~\ref{sec:background}). Every
-technique we cover either shrinks one part of that budget or gets more output
-from the same budget.
+attention, small kernels and idle time (Section~\ref{sec:background}). Most techniques we cover either shrink one part of that budget or get more output from the same budget. The rest avoid repeating prefill, the cost paid before the first decode step.
 
 \paragraph{Contributions.}
 \begin{itemize}
-  \item A taxonomy of 17 technique groups across the three topics, organized
-  by the part of the step budget each one reduces
+  \item A taxonomy of 17 technique groups across the three topics, organized by the cost each one reduces
   (Section~\ref{sec:taxonomy}).
-  \item A review of 100 papers in which each method is listed with the
-  conditions of its evaluation, in particular the batch size, and with its
-  adoption in serving engines (Sections~\ref{sec:kv} to~\ref{sec:gpu}).
+  \item A review of 100 papers, with comparison tables that list each method with the conditions of its evaluation, in particular the batch size, and with its adoption in serving engines (Sections~\ref{sec:kv} to~\ref{sec:gpu}).
   \item An account of how the topics interact, separating what has been
   measured from what is only argued (Section~\ref{sec:interact}).
   \item A comparison across topics, a mapping to deployment scenarios, and a
@@ -76,27 +64,29 @@ from the same budget.
 
 \paragraph{Scope.}
 We cover inference serving on one GPU or one multi-GPU node, for work
-published or posted from 2022 to 2026. Cluster-level systems appear only
-where their mechanism also matters on a single node. We exclude training,
+published or posted from 2022 to 2026. Cluster-level systems appear where they founded a technique or where their mechanism also matters on a single node. We exclude training,
 routing in mixture-of-experts models, and parallelism across nodes.
 Quantization of model weights is outside our scope except where it is
 designed together with the KV cache.
 
 \paragraph{How papers were selected.}
-The source pool was built over one semester through structured searches in
-each topic, covering papers, preprints, engine documentation and engine pull
-requests. After removing duplicates it held 632 papers and preprints: 340
-found under speculative decoding, 192 under the KV cache, 59 under GPU
-underutilization, and 41 under more than one topic. From these we selected
-100 for detailed review, using three rules: the founding papers of each
-technique group, methods that a serving engine has adopted, and the strongest
-work from 2025 and 2026. For each selected paper we recorded the problem,
-the mechanism, the evaluation conditions, the headline results, the stated
-limits and future work, and the state of engine support. Four further papers
-are cited only in Section~\ref{sec:open}. Many of the selected papers are
-preprints that have not been peer reviewed, and their results should be read
-with that in mind. Engine support changes quickly, and what we report
-reflects our sources at the time of writing.
+The source pool is the union of the source lists of literature
+investigations carried out over one semester, on speculative decoding, on the assumptions made in systems papers, on the KV cache and on GPU underutilization. Each investigation
+collected papers, preprints, engine documentation and engine pull requests.
+After removing duplicates the pool held 613 papers and preprints: 324 found
+under speculative decoding, 186 under the KV cache, 58 under GPU
+underutilization, and 45 under more than one topic. We selected 100 for
+detailed review: 97 from the pool, and three founding papers that the
+investigations had not recorded (Orca, Sarathi and Prompt Cache). Three main
+rules guided the selection: the founding papers of each technique group,
+methods that a serving engine has adopted, and the strongest work from 2025
+and 2026. We added a small number of papers outside these rules, namely
+widely used baselines, measurement studies and negative results. For each
+selected paper we recorded the problem, the mechanism, the evaluation
+conditions, the headline results, the stated limits and future work, and the
+state of engine support. Twelve further papers from the pool are cited for
+single points, mostly in Section~\ref{sec:open}, and were not reviewed in the
+same depth. Of the 100 reviewed papers, 25 are listed here as preprints: we found no peer-reviewed venue for them as of December 2026. Results from preprints should be read with that in mind. Statements about engine support rest on the engines' documentation, release notes and pull requests as we read them between October and December 2026, mainly for vLLM and SGLang. Engine support changes quickly, and these statements may be out of date.
 
 \section{Background}
 \label{sec:background}
@@ -132,9 +122,7 @@ We split the time of one decode step into four parts and call the split the
 \end{equation}
 \begin{itemize}
   \item $t_{\text{weights}}$ is the \emph{weights matmul}: multiplying the
-  batch's activations by each of the model's weight matrices. At small batch
-  size the arithmetic is small and the cost is mostly reading the matrices from
-  memory.
+  batch's activations by each of the model's weight matrices. At small batch size the arithmetic is small and the cost is typically dominated by reading the matrices from memory~\cite{leviathan2022fast,siavashi2026dissecting}.
   \item $t_{\text{attn}}$ is attention over the KV cache. It grows with the
   number of cached tokens.
   \item $t_{\text{small}}$ covers the \emph{small kernels}: normalization,
@@ -151,16 +139,13 @@ bandwidth of $\beta$ bytes per second, the \emph{weight-read floor} is
   t_{\text{floor}} = W / \beta .
   \label{eq:floor}
 \end{equation}
-No scheduling or caching technique can make a decode step faster than this
-floor. A technique can only move the step closer to the floor, shrink $W$, or
-get more output tokens from each step.
+On a given device, no scheduling or caching technique can make a decode step that reads all the weights faster than this floor. A technique can only move the step closer to the floor, read fewer bytes, or get more output tokens from each step.
 
 \paragraph{A worked example.}
-Table~\ref{tab:budget} shows a step budget that we measured for illustration.
+Table~\ref{tab:budget} shows a step budget that we built from our own measurements for illustration.
 The model is Qwen3-4B with 4-bit weights ($W = 2.26$~GB in 253 weight matrices),
-served by vLLM with MLX kernels on an Apple MacBook Air with unified
-memory.\footnote{TODO: confirm chip and memory size (the skeleton says M5).}
-Measured memory bandwidth was 133.4~GB/s, so Equation~\ref{eq:floor} gives a
+served by vLLM with MLX kernels on an Apple MacBook Air (M5, 16~GB of unified memory). We measured step time and idle time inside the engine at five context lengths, took attention as the slope of a straight-line fit of step time against context length, timed the 253 weights matmuls alone outside the engine, and assigned the rest of the fit's intercept to small kernels. The small kernels row therefore also holds any extra cost of running the matmuls inside the engine.
+The best measured memory bandwidth was 133.4~GB/s, so Equation~\ref{eq:floor} gives a
 weight-read floor of 17.0~ms. The numbers are from one model on one machine and
 are not a result of this review. They show the shape of the budget.
 
@@ -187,8 +172,7 @@ Measured step time & 24.2 ms & 33.2 ms \\
 
 Three points follow. First, the weights matmul dominates and already runs at
 96\% of the measured bandwidth, so at batch 1 there is little left to gain
-inside it. Second, attention is small for a short prompt and grows linearly
-with context, here by about 1.4~ms per 1k tokens. Third, each weight matrix is
+inside it. Second, attention is small for a short prompt and grows with context. The straight-line fit gives about 1.4~ms per 1k tokens, and single points lie up to 1.3~ms off the line. Third, each weight matrix is
 read once per step whatever the batch size, so in principle a step that serves
 more requests, or that yields more than one token per request, spreads the same
 read over more output. How closely real engines approach this is a question
@@ -196,8 +180,7 @@ that Sections~\ref{sec:spec} and~\ref{sec:gpu} return to.
 
 These three points correspond to the three topics of this review. KV cache
 techniques reduce the attention term and the memory that limits batch size.
-Speculative decoding yields several tokens per forward pass of the model. GPU
-utilization techniques remove idle time and raise batch size.
+Speculative decoding yields several tokens per forward pass of the model. Techniques against GPU underutilization remove idle time and raise batch size.
 
 \subsection{Serving engines}
 A serving engine such as vLLM~\cite{kwon2023efficient} or
@@ -223,9 +206,7 @@ recur in the rest of this review.
 output token. It measures queueing plus prefill. \emph{Time per output token}
 (TPOT) is a request's decode time divided by its output tokens. TPOT equals
 step time unless the prefill of other requests stretched some steps.
-\emph{Throughput} is output tokens per second over all requests. \emph{Goodput}
-is the request rate a system sustains while a stated share of requests meet
-their TTFT and TPOT targets~\cite{zhong2024distserve}. Papers differ in which
+\emph{Throughput} is output tokens per second over all requests. \emph{Goodput} is the highest request rate, per GPU, that a system sustains while a stated share of requests meet their TTFT and TPOT targets~\cite{zhong2024distserve}. Several papers set the decode target on the gap between consecutive tokens at the 99th percentile instead of on TPOT, and we call that a P99 token-gap target. Papers differ in which
 of these they report, and a gain in one can hide a loss in another. The
 comparison tables in Sections~\ref{sec:kv} to~\ref{sec:gpu} therefore state,
 for each method, the hardware, batch size or request rate, context length, and
@@ -233,8 +214,7 @@ baseline under which its result was measured.
 
 \section{Taxonomy}
 \label{sec:taxonomy}
-We sort techniques by the part of the step budget they reduce. This gives
-five targets, shown in Table~\ref{tab:taxonomy}, and 17 groups under them.
+We sort techniques by the cost they reduce: a part of the step budget, or prefill that is repeated. This gives five targets, shown in Table~\ref{tab:taxonomy}, and 16 groups under them. A 17th group, the risks of sharing, reduces no cost. We include it because it limits how far prefix reuse can be used.
 
 Two targets belong to the KV cache. A technique can reduce what attention
 reads in each decode step and the memory the cache occupies, or it can avoid
@@ -252,10 +232,9 @@ size, and a compressed cache can serve as the draft in speculative decoding.
 \begin{table}[t]
 \centering
 \small
-\caption{Taxonomy. Technique groups by the part of the step budget they
-reduce, with representative methods.}
+\caption{Taxonomy. Technique groups by the cost they reduce, a part of the step budget or repeated prefill, with representative methods.}
 \label{tab:taxonomy}
-\begin{tabularx}{\textwidth}{@{}p{3.3cm} p{3.4cm} X@{}}
+\begin{tabularx}{\textwidth}{@{}p{3.3cm} p{3.4cm} Y@{}}
 \toprule
 Target & Group & Representative methods \\
 \midrule
@@ -303,14 +282,11 @@ pages~\cite{kwon2023efficient}. Blocks are allocated on demand and can be shared
 between sequences with copy-on-write. With almost no wasted memory, more
 requests share each decode step: the paper reports 2 to 4 times the throughput
 of FasterTransformer and Orca at the same latency. The cost is an attention
-kernel that follows the block table, which the paper measures as 20 to 26\%
-slower than a contiguous kernel.
+kernel that follows the block table, which the paper measures as 20 to 26\% slower than the kernel of FasterTransformer.
 
 vAttention removes that cost. It reserves contiguous virtual memory for the
 cache once and maps physical pages on demand through CUDA virtual memory calls,
-so unmodified attention kernels work~\cite{prabhu2024vattention}. Its gain over
-vLLM's paged kernel grows with batch size, from 1.05 times at batch 4 to 1.58
-times at batch 32 for Llama-3-8B. It is specific to NVIDIA GPUs. Jenga extends
+so unmodified attention kernels work~\cite{prabhu2024vattention}. Its gains are in prefill, where the paper measures paged kernels as up to 42\% slower, and in end-to-end throughput, up to 1.23 times over the best paged kernels. In decode it matches the best paged kernel. It relies on CUDA. Jenga extends
 paging to models whose layers have different embedding sizes or attention
 types, using large pages sized to the least common multiple of the layer sizes
 and split per layer type~\cite{zhang2025jenga}. Zipage combines paged blocks
@@ -368,10 +344,7 @@ These methods change the model's output, and most were measured outside a
 serving engine. H2O was compared with offloading systems, and Scissorhands
 reports memory and accuracy only. A study that measured several of them inside
 serving stacks found the gains much smaller: H2O ran prefill at 0.58 times and,
-with two GPUs, decode at 0.69 times the baseline speed, the gain of
-StreamingLLM vanished above batch 4, and outputs became 1.55 to 1.76 times
-longer on average, which can raise end-to-end
-latency~\cite{gao2025rethinking}. One reason is that eviction by attention
+with two GPUs, decode at 0.69 times the baseline speed, the gain of StreamingLLM vanished above batch 4 at a 1024-token cache, and compression made outputs longer for a sizeable share of requests: more than 20\% of sampled requests grew by at least half. Longer outputs can raise end-to-end latency~\cite{gao2025rethinking}. On one GPU the same study measured H2O decode at up to 1.34 times the baseline, so the picture is mixed and not uniformly negative. One reason is that eviction by attention
 score needs scores that fused attention kernels do not return. KVzap's authors
 state that wall-clock speedup and memory savings were not explored and would
 need paged kernels for blocks of variable length. ThinKV is an exception: it
@@ -389,11 +362,8 @@ matmuls run on integer hardware paths, and measures maximum throughput within
 a fixed memory against TensorRT-LLM~\cite{lin2024qserve}.
 
 As with eviction, the measured speed depends on the setup. KVQuant's timing is
-for kernels only, and KIVI's throughput comes from the authors' own stack. The
-engines have shipped simpler schemes instead: 8-bit floating point in vLLM and
-SGLang, and group-wise integers in MLX. One result bears on unified-memory
-machines. On an Apple M1, a 4-bit cache ran 3 to 8\% faster per token than a
-16-bit one for one model, because reading fewer bytes outweighed the cost of
+for kernels only, and KIVI's throughput comes from the authors' own stack. The engines have shipped simpler schemes instead: 8-bit floating point in vLLM and SGLang, an experimental 4-bit format in SGLang, and group-wise integers in MLX. One result bears on unified-memory
+machines. On an Apple M1, a 4-bit cache ran up to 8\% faster per token than a 16-bit one for one model, because reading fewer bytes outweighed the cost of
 dequantization~\cite{bergach2026when}. The authors expect the usual trade-off
 to return on GPUs with separate memory.
 
@@ -403,8 +373,7 @@ hit. The question is whether loading is faster than prefilling again. CacheGen
 compresses the cache into a bitstream for network transfer and falls back to
 sending text when bandwidth is low~\cite{liu2023cachegen}. LMCache is a storage
 layer that moves caches between an engine and CPU memory, disk or a remote
-store, and reports up to 15 times the throughput of vLLM's built-in prefix
-cache on multi-round question answering~\cite{liu2025lmcache}. Mooncake builds
+store, and reports up to 15 times higher throughput when combined with vLLM, on workloads such as multi-round question answering and document analysis~\cite{liu2025lmcache}. Mooncake builds
 a cluster-wide cache pool from idle CPU memory and disk and schedules requests
 by cache location~\cite{qin2024mooncake}. It is a multi-node design, included
 here because its transfer path is in vLLM. Strata finds that with a paged
@@ -415,22 +384,14 @@ contiguous~\cite{xie2025strata}.
 \subsection{Eviction policy}
 When the store is full, something must be dropped, and the choice decides how
 much prefill is repeated. The engines default to least-recently-used order.
-Production traces show why that works: in one provider's traces, 80\% of reuse
-happens within ten minutes, or within ten seconds for API traffic, and a
-workload-aware policy improved the hit rate by only 1.5 to 3.9
-points~\cite{wang2025kvcache}. A simulation of 14 policies on traces of over 20
-billion tokens found least-recently-used within 0.4 points of the best online
-policy at 1~TiB of capacity, with larger differences only at the smallest
-capacity tested, 24~GiB~\cite{liu2026when}. T-LRU changes the objective from
+Production traces show that reuse is recent: in one provider's traces, 80\% of reuse happens within ten minutes, or within ten seconds for API traffic. The authors still argue that least-recently-used order is suboptimal. Their workload-aware policy raised the hit rate by 1.5 to 3.9\% over the best baseline and cut queueing TTFT by 28.3 to 41.9\%~\cite{wang2025kvcache}. A simulation study on traces of over 20 billion tokens found least-recently-used within 0.4 points of the best online policy on every trace at 1~TiB of capacity. At 24~GiB, the smallest capacity tested, it led on no trace, and on some traces it caught up only at 60 to 462~GiB~\cite{liu2026when}. T-LRU changes the objective from
 hit rate to tail TTFT by keeping enough of each conversation cached to bound
 its next prefill, and lowers P90 TTFT by up to 27.5\% in
 simulation~\cite{zhang2025tail}.
 
 \subsection{Risks of sharing}
 A shared prefix cache makes a request faster when another user has sent the
-same prefix, and that difference can be observed. An attacker who measures TTFT
-can detect cache hits with 99\% accuracy and recover another user's prompt
-token by token~\cite{song2024early}. An audit of 17 commercial APIs detected
+same prefix, and that difference can be observed. An attacker who measures TTFT can detect per-token cache hits with 99\% accuracy and recover a shared system prompt token by token with 89\% accuracy. Against another user's request, detection is 81\% in one trial and 95\% after five~\cite{song2024early}. An audit of 17 commercial APIs detected
 prompt caching in 8 and sharing across users in 7~\cite{gu2025auditing}. The
 simplest defense, isolating each user, gives up the benefit of sharing. vLLM
 ships a per-group cache salt of this kind. SafeKV keeps blocks private by
@@ -444,16 +405,16 @@ is harder to use there. These papers study hit and miss timing only.
 \begin{table}[p]
 \centering
 \footnotesize
+\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{0.9}
 \caption{KV cache methods. \emph{Evaluated under} gives the hardware and the
-batch size or load. ``Own stack'' means the authors' code outside a serving
-engine. Engine support is as recorded in our sources and may be out of date.}
+batch size or load. ``Own stack'' means the authors' code outside a serving engine. Under engine support, ``research'' means research code only and ``unknown'' means we found no evidence either way. Engine support is as recorded in our sources and may be out of date.}
 \label{tab:kv}
-\begin{tabularx}{\textwidth}{@{}l l X X l@{}}
+\begin{tabularx}{\textwidth}{@{}l l Y Y l@{}}
 \toprule
 Method & Group & Evaluated under & Headline result & Engine support \\
 \midrule
 PagedAttention~\cite{kwon2023efficient} & Paged & 1 to 8 A100; request-rate traces & 2 to 4$\times$ throughput & vLLM \\
-vAttention~\cite{prabhu2024vattention} & Paged & 1 to 2 A100; batch 1 to 32 & up to 1.99$\times$ decode throughput & research \\
+vAttention~\cite{prabhu2024vattention} & Paged & 1 to 2 A100; batch 1 to 32 & up to 1.23$\times$ throughput over paged kernels & research \\
 Jenga~\cite{zhang2025jenga} & Paged & 1 H100; request-rate sweep & up to 4.92$\times$ throughput & unknown \\
 Zipage~\cite{liao2026zipage} & Paged & 1 to 2 A100; offline only & over 2.1$\times$ speed at 95\% quality & research \\
 Prompt Cache~\cite{gim2023prompt} & Reuse & 1 GPU; single request & 8$\times$ lower TTFT on GPU & research \\
@@ -461,7 +422,7 @@ SGLang~\cite{zheng2023sglang} & Reuse & 1 to 8 A10G; concurrent programs & up to
 CachedAttention~\cite{gao2024cost} & Reuse & 4 A100; batch 24 & TTFT down up to 87\% & research \\
 CacheBlend~\cite{yao2024cacheblend} & Reuse & 1 to 2 A40; request-rate sweep & TTFT 2.2 to 3.3$\times$ lower & research \\
 KVShare~\cite{yang2025kvshare} & Reuse & 1 L40S; up to 30 requests/s & TTFT up to 9.39$\times$ lower; TPOT doubles & unknown \\
-Marconi~\cite{pan2024marconi} & Reuse & 4 A100; hybrid model & up to 34.4$\times$ token hit rate & research \\
+Marconi~\cite{pan2024marconi} & Reuse & hybrid model; trace replay & up to 34.4$\times$ token hit rate & research \\
 KVFlow~\cite{pan2025kvflow} & Reuse & 1 A10G or 1 H100; agent workflows & up to 1.83$\times$ over SGLang HiCache & unknown \\
 H2O~\cite{zhang2023heavy} & Eviction & 1 T4 with CPU offload; own stack & up to 29$\times$ over offloading systems & research \\
 Scissorhands~\cite{liu2023scissorhands} & Eviction & 4 A100; memory and accuracy only & cache up to 5$\times$ smaller & research \\
@@ -474,23 +435,26 @@ KIVI~\cite{liu2024kivi} & Quant. & 1 A100; own stack & 2.35 to 3.47$\times$ thro
 KVQuant~\cite{hooper2024kvquant} & Quant. & 1 A6000; kernel timing only & 1.7$\times$ kernel speed at 4 bits & research \\
 QServe~\cite{lin2024qserve} & Quant. & 1 A100 or 1 L40S; max throughput & 1.2 to 3.5$\times$ over TensorRT-LLM & research \\
 CacheGen~\cite{liu2023cachegen} & Offload & 4 A40; mostly single request & 3.2 to 3.7$\times$ lower fetch delay & research \\
-LMCache~\cite{liu2025lmcache} & Offload & 8 H100 node; multi-round QA & up to 15$\times$ throughput & SGLang, vLLM \\
+LMCache~\cite{liu2025lmcache} & Offload & 8 H100 node; multi-round QA & up to 15$\times$ throughput with vLLM & SGLang, vLLM \\
 Strata~\cite{xie2025strata} & Offload & 8 H200 node; request-rate sweep & up to 5$\times$ lower TTFT & unknown \\
 T-LRU~\cite{zhang2025tail} & Policy & simulation; 1 A100 for timing & P90 TTFT down up to 27.5\% & SGLang \\
 SafeKV~\cite{chu2025selective} & Risks & 8 H20 server & 2.66$\times$ throughput over isolation & research \\
-CacheSolidarity~\cite{pennas2026cachesolidarity} & Risks & 1 A100 or 4 H100; 10 to 40 requests/s & up to 70\% more reuse than isolation & research \\
+CacheSolidarity~\cite{pennas2026cachesolidarity} & Risks & 1 A100 or 2 H100; request-rate sweep & up to 70\% more reuse than isolation & research \\
 \bottomrule
 \end{tabularx}
 \end{table}
 
 \paragraph{Summary.}
-Two patterns stand out. First, the methods that engines adopted keep the output
+Two patterns stand out. First, most of what engines adopted keeps the output
 exact: paged memory, prefix reuse, offload, and simple eviction order. The
-methods that change the output, token eviction and aggressive quantization,
-remain research code, and when measured inside an engine their gains
-shrink~\cite{gao2025rethinking}. Second, many results come from a single
-request or from the authors' own stack, so they show that fewer bytes are
-stored but not that a decode step in a batched engine gets shorter.
+exceptions are simple forms of lossy methods: a fixed window in MLX and
+low-bit caches in vLLM, SGLang and MLX. The published score-based eviction
+methods and 2 to 3 bit quantization methods remain research code, and when
+several were measured inside serving stacks their gains
+shrank~\cite{gao2025rethinking}. Second, for token eviction and KV
+quantization, most results come from a single request or from the authors'
+own stack, so they show that fewer bytes are stored but not that a decode
+step in a batched engine gets shorter.
 
 \section{Speculative Decoding}
 \label{sec:spec}
@@ -515,7 +479,7 @@ model~\cite{chen2023accelerating}. An earlier form for translation models
 relaxed the acceptance rule and so was not exact~\cite{xia2022speculative}.
 
 If each draft token is accepted with probability $\alpha$, the expected number
-of tokens from one target pass is~\cite{leviathan2022fast}
+of tokens from one target pass is, under the simplifying assumption that acceptances are independent~\cite{leviathan2022fast},
 \begin{equation}
   E[\text{tokens}] = \frac{1 - \alpha^{\gamma + 1}}{1 - \alpha} .
   \label{eq:accept}
@@ -586,14 +550,11 @@ normally discards, in a table under 2~MB~\cite{luo2024turning}. Lookahead
 Decoding generates and verifies n-grams inside the target's own forward pass
 at a cost of 56 to 120 times the arithmetic per step~\cite{fu2024break}.
 SuffixDecoding keeps suffix trees over earlier outputs and the current
-request, and suits agent workloads whose outputs repeat: it reports 5.3 times
-on a SQL agent benchmark, against 2.8 times for
-EAGLE-3~\cite{oliaro2024suffixdecoding}. It is merged in vLLM.
+request, and suits agent workloads whose outputs repeat: it reports a mean of 5.3 times on a SQL agent benchmark, 2.8 times faster than EAGLE-2 and EAGLE-3~\cite{oliaro2024suffixdecoding}. It is merged in vLLM.
 
 Lookup drafts cost no model pass, so their drafting cost is close to zero.
 Their acceptance depends on how repetitive the workload is, and their store
-is state that must be sized, shared and evicted. None of these papers
-evaluates an eviction policy, and all main results are at batch 1.
+is state that must be sized, shared and evicted. None of these papers evaluates an eviction policy for its store, and all main results are at batch 1.
 
 \subsection{Trees and adaptive draft length}
 A single drafted sequence fails at its first wrong token. SpecInfer drafts a
@@ -608,19 +569,13 @@ predicts when a rejection has become likely~\cite{huang2024specdec}, and
 DISCO uses a classifier for the same decision~\cite{mamou2024dynamic}. Both
 gain about 10\% over the best fixed length. SMART applies a cost test to
 every tree node, expanding only when the expected gain exceeds the cost, under
-a budget divided by the batch size~\cite{wang2026smart}. Its measurements show
-why this matters: a fixed-tree method fell from 2.20 times at batch 1 to 0.82
-times at batch 32.
+a budget divided by the batch size~\cite{wang2026smart}. Its measurements show why this matters: a baseline with a fixed tree budget fell from 2.20 times at batch 1 to 0.82 times at batch 32.
 
 \subsection{Speculation under load}
 Every method above spends spare compute. In a serving engine, a larger batch
 size uses the same spare compute to serve more requests. A measurement study
 of the methods shipped in vLLM found that all of them beat plain decoding, but
-by less as batch size grew: EAGLE fell from 1.73 times at batch 1 to 1.21
-times at batch 128, and a 21-token tree fell below 1 at batch
-64~\cite{liu2025speculative}. Verification by the target took 42 to 95\% of
-the time. The EAGLE-3 authors' own engine tests show 1.81 times at batch 2 and
-1.01 times at batch 56 in vLLM~\cite{li2025eagle}. A latency model fitted on a
+by less as batch size grew: EAGLE fell from 1.73 times at batch 1 to 1.21 times at batch 128. In a separate test in SGLang, a 21-token draft tree fell below 1 at batch 64 while a short chain stayed above 1~\cite{liu2025speculative}. Verification by the target took 42 to 95\% of the time. The EAGLE-3 paper reports engine tests too: in vLLM, 1.75 times at batch 2 falling to 1.01 times at batch 56, and in SGLang, 1.81 times at batch 2 and 1.38 times at batch 64~\cite{li2025eagle}. A latency model fitted on a
 live server reaches the same conclusion from the other direction: speculation
 lowers the part of cost that does not depend on load and raises the part that
 does, so draft lengths tuned at batch 1 are wrong under
@@ -644,18 +599,16 @@ batch implementations produced corrupted output for this reason, and proposed
 fixes that match plain decoding in 90.8 to 97.3\% of
 cases~\cite{zhang2025correctness}. Finally, MagicDec shows one regime where
 speculation helps at large batch size: with long contexts the KV cache
-becomes the bottleneck, and a draft that reads a compressed cache gives up to
-2.51 times at 100k tokens. At 4k tokens the same method gives 0.76 to 0.90
-times, a slowdown~\cite{sadhukhan2024magicdec}.
+becomes the bottleneck, and a draft that reads a compressed cache gives up to 2.51 times at 100k tokens for an 8B model. At 4k tokens the same model gets 0.76 to 0.90 times at batch 32 to 256, a slowdown, while an older model without grouped-query attention still gains 1.02 to 1.21 times~\cite{sadhukhan2024magicdec}.
 
 \begin{table}[p]
 \centering
 \footnotesize
-\caption{Speculative decoding methods. Speedups are over decoding without
-speculation unless noted, at the batch size given. ``n.s.'' means the paper
+\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{0.9}
+\caption{Speculative decoding methods. Speedups are over decoding without speculation, at the batch size given, except for the last group, where several results are against other speculative systems. ``n.s.'' means the paper
 does not state a batch size. Engine support is as recorded in our sources.}
 \label{tab:spec}
-\begin{tabularx}{\textwidth}{@{}l l l X l@{}}
+\begin{tabularx}{\textwidth}{@{}l l l Y l@{}}
 \toprule
 Method & Draft source & Batch size tested & Headline result & Engine support \\
 \midrule
@@ -664,31 +617,31 @@ Chen et al.~\cite{chen2023accelerating} & small model & 1 & 2 to 2.5$\times$ & v
 DistillSpec~\cite{zhou2023distillspec} & distilled model & 1 & 10 to 45\% over plain speculation & unknown \\
 Online SD~\cite{liu2023online} & model, updated online & 1 & 1.42 to 2.17$\times$ & research \\
 Cascade~\cite{chen2023cascade} & chain of models & n.s. & up to 81\% over plain speculation & research \\
-TriForce~\cite{sun2024triforce} & model plus partial KV & 1; 6 & 2.31$\times$; 1.9$\times$ at batch 6 & research \\
+TriForce~\cite{sun2024triforce} & model plus partial KV & 1; 2, 6, 10 & 2.31$\times$ at 1; 1.9$\times$ at batch 6; 1.72$\times$ at batch 10 & research \\
 PARD~\cite{an2025pard} & parallel draft model & 1 to 16 & 3.67$\times$ at 1; 1.33 to 3.63$\times$ over range & vLLM \\
-DFlash~\cite{chen2026dflash} & block diffusion model & 1 to 32 & 5.1$\times$ at 1; 2.8$\times$ at 32 & SGLang \\
+DFlash~\cite{chen2026dflash} & block diffusion model & 1 to 32 & 5.1$\times$ at 1; 2.8$\times$ at 32 & SGLang, vLLM \\
 Draft \& Verify~\cite{zhang2023draft} & skipped layers & n.s. & 1.21 to 1.99$\times$ & research \\
 LayerSkip~\cite{elhoushi2024layerskip} & early exit & n.s. & 1.34 to 2.16$\times$ & research \\
-Kangaroo~\cite{liu2024kangaroo} & shallow layers, adapter & 1 & up to 1.68$\times$ & research \\
+Kangaroo~\cite{liu2024kangaroo} & shallow layers, adapter & n.s. & up to 1.68$\times$ & research \\
 Medusa~\cite{cai2024medusa} & extra heads & 1 & 2.2 to 2.8$\times$ (not exact) & TGI \\
-EAGLE~\cite{li2024eagle} & one-layer head & 1; up to 8 & 2.1 to 3.8$\times$ at 1 & vLLM, SGLang \\
+EAGLE~\cite{li2024eagle} & one-layer head & 1 to 4 & 2.1 to 3.8$\times$ at 1 & vLLM, SGLang \\
 EAGLE-2~\cite{li2024eagle2} & head, dynamic tree & n.s. & 3.05 to 4.26$\times$ & unknown \\
-EAGLE-3~\cite{li2025eagle} & head, layer fusion & 1 to 64 & 3.0 to 6.5$\times$ at 1; 1.01$\times$ at 56 & vLLM, SGLang \\
+EAGLE-3~\cite{li2025eagle} & head, layer fusion & 1 to 64 & 3.0 to 6.5$\times$ at 1; 1.01$\times$ at 56 in vLLM & vLLM, SGLang \\
 DeepSeek-V3 MTP~\cite{deepseekai2024deepseek2} & trained-in head & n.s. & 1.8$\times$ & vLLM, llama.cpp \\
 REST~\cite{he2023rest} & datastore lookup & 1 & 1.62 to 2.36$\times$ & research \\
 Token Recycling~\cite{luo2024turning} & discarded candidates & 1 & about 2$\times$ & research \\
 Lookahead~\cite{fu2024break} & n-grams, in-pass & 1 & 1.5 to 2.3$\times$ & research \\
-SuffixDecoding~\cite{oliaro2024suffixdecoding} & suffix trees & 1 & 5.3$\times$ on agent SQL & vLLM \\
+SuffixDecoding~\cite{oliaro2024suffixdecoding} & suffix trees & 1; one run with 8 tasks & 5.3$\times$ on agent SQL & vLLM \\
 SpecInfer~\cite{miao2023specinfer} & models, token tree & 1 to 4+ & 1.5 to 2.8$\times$ & research \\
 Sequoia~\cite{chen2024sequoia} & model, optimal tree & n.s. & up to 4.04$\times$ & research \\
 SpecDec++~\cite{huang2024specdec} & model, learned stop & n.s. & 2.04 to 2.26$\times$ & research \\
 SMART~\cite{wang2026smart} & head, cost-aware tree & 1 to 32 & 15.4\% over EAGLE-3 & unknown \\
-TurboSpec~\cite{liu2024turbospec} & any, length by goodput & request rate & up to 3.16$\times$ lower latency & partly in vLLM \\
+TurboSpec~\cite{liu2024turbospec} & any, length by goodput & request rate & up to 3.16$\times$ lower latency & research \\
 AdaSpec~\cite{huang2025adaspec} & model, per-request length & traces & 1.23 to 1.79$\times$ & research \\
 AdaServe~\cite{li2025adaserve} & model, per-request tree & traces & up to 1.9$\times$ goodput & research \\
 Nightjar~\cite{li2025nightjar} & model, can unload & traces & 27\% more throughput & research \\
 FASER~\cite{chen2026faser} & model, early pruning & traces & up to 53\% more throughput & research \\
-BASS~\cite{qian2024bass} & model, batched & up to 8+ & 2.15$\times$ at batch 8 & unknown \\
+BASS~\cite{qian2024bass} & model, batched & 1 to 16 & 2.15$\times$ at batch 8 & unknown \\
 MagicDec~\cite{sadhukhan2024magicdec} & compressed-KV draft & 32 to 256 & 2.51$\times$ at 100k; 0.76$\times$ at 4k & research \\
 \bottomrule
 \end{tabularx}
@@ -696,13 +649,16 @@ MagicDec~\cite{sadhukhan2024magicdec} & compressed-KV draft & 32 to 256 & 2.51$\
 
 \paragraph{Summary.}
 Of the 37 papers reviewed in this section, 17 report results at batch 1 only
-or do not state a batch size. Where larger batches were measured, the speedup
-fell with batch size in every case except long-context generation. The
-methods that engines merged are the ones with low drafting cost and no second
-model to manage: trained heads and lookup. And the control problem, how much
-to speculate at the current load, has several proposed solutions but only a
-simple form in an engine: vLLM accepts a user-supplied table from batch size
-to draft length.
+or do not state a batch size. Where larger batches were measured at short
+context, the speedup at the largest batch size was below the speedup at batch
+1 or 2 in every case that reports a trend, though not at every step: EAGLE-3
+in SGLang levelled off near 1.35 times from batch 32 to 64. Long-context
+generation is the exception. Engines have merged all three draft sources:
+separate draft models, trained heads and lookup, with trained heads the most
+widely supported. And the control problem, how much to speculate at the
+current load, has several proposed solutions, of which the engines carry
+simple forms: vLLM accepts a user-supplied table from batch size to draft
+length.
 
 \section{GPU Underutilization}
 \label{sec:gpu}
@@ -725,8 +681,7 @@ further~\cite{kwon2023efficient}.
 Recent measurements refine the idea that a fuller batch is always better. On
 one H100, the tensor-core path for the weights matmul works in fragments of 64
 rows, and a decode step supplies one row per request, so the fragment is at
-most batch size over 64 full. Dense decode stays limited by memory bandwidth
-only up to a batch size of 25 to 49~\cite{siavashi2026dissecting}. The same
+most batch size over 64 full. By the study's extrapolation from batch 8 and below, dense decode stays limited by memory bandwidth only up to a batch size of 25 to 49~\cite{siavashi2026dissecting}. The same
 study notes that more rows per step can also come from speculative decoding,
 which links this topic to Section~\ref{sec:spec}. Feather shows that with
 shared prefixes a smaller batch whose requests share one prefix can produce
@@ -742,9 +697,7 @@ splits the prefill into chunks and fills the rest of each batch with decode
 requests, which ride along at low cost because the prefill chunk already uses
 the compute~\cite{agrawal2023sarathi}. Sarathi-Serve turns this into a
 scheduler. It admits all running decode requests first and gives prefill what
-remains of a per-step token budget set from the latency target, and it
-sustains 2.6 to 5.6 times the load of vLLM under a tail-latency
-target~\cite{agrawal2024taming}. Chunked prefill is now the default in vLLM
+remains of a per-step token budget set from the latency target, and under a P99 token-gap target it sustains up to 2.6 times the load of vLLM for a 7B model on one GPU, and up to 5.6 times for a 180B model split across eight GPUs~\cite{agrawal2024taming}. Chunked prefill is now the default in vLLM
 and is in SGLang.
 
 Later work tunes the mechanism. POD-Attention is an attention kernel for
@@ -775,16 +728,14 @@ dynamic programming under per-request latency targets~\cite{chen2025slos}.
 ConServe fills the unused part of each step with offline work that yields
 when online load rises~\cite{qiao2024conserve}. Continuum keeps an agent's KV
 cache pinned for a set time while the agent waits for a tool, so the next
-turn does not prefill again~\cite{li2025continuum}. Of these, only priority
-scheduling has reached the engines.
+turn does not prefill again~\cite{li2025continuum}. None of these is merged in vLLM or SGLang as far as our sources show. The engines offer first come, first served order and priority scheduling.
 
 \subsection{Splitting prefill and decode}
 Prefill is compute-heavy and decode is memory-heavy, and they have different
 latency targets. Splitwise and DistServe run them on separate machines and
 move the KV cache across after
-prefill~\cite{patel2023splitwise,zhong2024distserve}. DistServe serves 7.4
-times more requests within its latency targets than a shared configuration.
-Both vLLM and SGLang now support this split. Its authors note the limit: with
+prefill~\cite{patel2023splitwise,zhong2024distserve}. DistServe serves up to 7.4 times more requests within its latency targets than a shared configuration.
+Both vLLM and SGLang now support this split. DistServe's authors note the limit: with
 few GPUs or one GPU the design space is significantly limited, and for
 throughput alone chunked prefill may be preferable.
 
@@ -793,9 +744,7 @@ compute-bound, memory-bound and network-bound operations by dividing the
 batch into smaller parts~\cite{zhu2024nanoflow}. MuxWise, DuetServe and
 semi-PD give prefill and decode separate sets of the GPU's streaming
 multiprocessors, so both run at once without duplicating the weights or
-moving the cache~\cite{chen2025towards,gao2025duetserve,hong2025semi}. MuxWise
-is merged in SGLang. It reports 2.2 times the peak throughput under a latency
-target on average, and its authors state that with a loose target or none it
+moving the cache~\cite{chen2025towards,gao2025duetserve,hong2025semi}. SGLang carries the mechanism of MuxWise as an opt-in mode, which cannot be combined with chunked prefill. MuxWise reports 2.2 times the peak throughput under a P99 token-gap target on average, and its authors state that with a loose target or none it
 cannot beat chunked prefill. TaiChi argues that neither sharing nor splitting
 is best in general: sharing wins when the TTFT target is tight, splitting when
 the TPOT target is tight~\cite{wang2025prefill}.
@@ -805,8 +754,7 @@ A provider that hosts many models finds most of them rarely used. A GPU
 dedicated to an unpopular model runs small batches or sits idle. MuxServe
 places several models on one GPU and divides memory and compute between
 them~\cite{duan2024muxserve}. Prism moves GPU memory between co-located
-models as their load shifts, through a layer that is now usable with vLLM and
-SGLang~\cite{yu2025prism}. S-LoRA handles the case of many adapters over one
+models as their load shifts, through a memory layer that is available as an add-on for vLLM and SGLang~\cite{yu2025prism}. Sharing has a cost in speed: a study of co-located models measured a median slowdown of 1.57 times under contention, with a tail near 6 times, and attributes it to contention for memory bandwidth~\cite{bin2025jigslo}. S-LoRA handles the case of many adapters over one
 base model, keeping adapters apart from the base weights so that requests for
 different adapters share a batch~\cite{sheng2023lora}.
 
@@ -815,27 +763,26 @@ loading time the cost. ServerlessLLM loads checkpoints 3.6 to 8.2 times
 faster with a format and loader built for it~\cite{fu2024serverlessllm}.
 $\lambda$Scale starts serving on new GPUs while the weights are still
 arriving~\cite{yu2025scale}. Aegaeon switches the active model on a GPU
-between steps of a request, and reports that a production pool shrank from
-1,192 GPUs to 213~\cite{xiang2025aegaeon}. That figure is the vendor's own and
-is measured against one model per GPU.
+between steps of a request, and reports that in a beta deployment the GPUs serving 47 rarely used models fell from 1,192 to 213~\cite{xiang2025aegaeon}. That figure is the vendor's own, and the baseline is dedicated GPUs for each model.
 
 \begin{table}[p]
 \centering
 \footnotesize
+\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{0.9}
 \caption{GPU underutilization methods. Results are from each paper's own
 workload and latency target. Engine support is as recorded in our sources.
-``n/a'' marks measurement studies.}
+``n/a'' marks measurement studies. A P99 token-gap target is a limit on the 99th percentile of the time between consecutive tokens.}
 \label{tab:gpu}
-\begin{tabularx}{\textwidth}{@{}l l X X l@{}}
+\begin{tabularx}{\textwidth}{@{}l l Y Y l@{}}
 \toprule
 Method & Group & Evaluated under & Headline result & Engine support \\
 \midrule
-Orca~\cite{yu2022orca} & Batching & not available to us & step-level batching & all engines \\
+Orca~\cite{yu2022orca} & Batching & up to 32 A100; models of 13B to 341B & 36.9$\times$ throughput at equal latency & vLLM, others \\
 Hopper study~\cite{siavashi2026dissecting} & Batching & 1 H100; batch and length sweep & bandwidth-bound up to batch 25 to 49 & n/a \\
 Feather~\cite{rathi2026requests} & Batching & 1 RTX 6000 Ada; shared prefixes & 2 to 10$\times$ throughput & research \\
 CPU slowdowns~\cite{chung2026characterizing} & Batching & 4 to 8 GPUs; 2 to 16 requests/s & TTFT 1.47 to 7.11$\times$ lower & n/a \\
 Sarathi~\cite{agrawal2023sarathi} & Chunking & 1 A6000 or 1 A100; synthetic & up to 1.33$\times$ throughput & vLLM, SGLang \\
-Sarathi-Serve~\cite{agrawal2024taming} & Chunking & 1 to 8 A100; P99 token-gap target & 2.6 to 5.6$\times$ capacity & vLLM, SGLang \\
+Sarathi-Serve~\cite{agrawal2024taming} & Chunking & 1 to 8 A100; P99 token-gap target & up to 2.6$\times$ (1 GPU) and 5.6$\times$ (8 GPUs) capacity & vLLM, SGLang \\
 POD-Attention~\cite{kamath2024attention} & Chunking & 1 to 2 A100; 4K to 32K context & attention up to 59\% faster & research \\
 SLOWeave~\cite{song2026deadline} & Chunking & simulator; 8 A100 or H100 node & goodput 67.1 vs 52.7 requests/s & research \\
 Elastic KV~\cite{sivashanmugam2026elastic} & Chunking & 1 A100; batch 40 & no gain over a small chunk & n/a \\
@@ -849,30 +796,30 @@ Continuum~\cite{li2025continuum} & Scheduling & A100, H100, B200; agent traces &
 Splitwise~\cite{patel2023splitwise} & Splitting & 2+2 DGX machines; simulated clusters & 1.4$\times$ throughput at 20\% lower cost & vLLM, SGLang \\
 DistServe~\cite{zhong2024distserve} & Splitting & 32 A100; TTFT and TPOT targets & 7.4$\times$ more requests & vLLM, SGLang \\
 NanoFlow~\cite{zhu2024nanoflow} & Splitting & 8 A100; throughput & 1.91$\times$ over best baseline & partly in SGLang \\
-MuxWise~\cite{chen2025towards} & Splitting & 8-GPU servers; P99 token-gap target & 2.2$\times$ peak throughput & SGLang \\
+MuxWise~\cite{chen2025towards} & Splitting & 8-GPU servers; P99 token-gap target & 2.2$\times$ peak throughput & SGLang, opt-in \\
 DuetServe~\cite{gao2025duetserve} & Splitting & 1 to 2 H100; Azure traces & up to 1.3$\times$ throughput & research \\
 semi-PD~\cite{hong2025semi} & Splitting & 8 A100 and others & 1.55 to 1.72$\times$ more requests & research \\
 TaiChi~\cite{wang2025prefill} & Splitting & 8 A100; multiple instances & up to 77\% more goodput & research \\
-MuxServe~\cite{duan2024muxserve} & Sharing & 32 A100; 16 models & up to 1.8$\times$ throughput & research \\
-Prism~\cite{yu2025prism} & Sharing & 32 H100; 58 models & over 2$\times$ lower cost & vLLM, SGLang \\
+MuxServe~\cite{duan2024muxserve} & Sharing & 32 A100; 19 models, synthetic & up to 1.8$\times$ throughput & research \\
+Prism~\cite{yu2025prism} & Sharing & 32 H100; 58 models & over 2$\times$ lower cost & add-on for vLLM, SGLang \\
 S-LoRA~\cite{sheng2023lora} & Sharing & 1 A10G or A100; many adapters & up to 4$\times$ throughput & research \\
 ServerlessLLM~\cite{fu2024serverlessllm} & Loading & 8 A5000; 4-server cluster & loading 3.6 to 8.2$\times$ faster & research \\
-Aegaeon~\cite{xiang2025aegaeon} & Loading & not available to us & 1.5 to 9$\times$ goodput & unknown \\
+Aegaeon~\cite{xiang2025aegaeon} & Loading & 16 H800 on 2 nodes & 1.5 to 9$\times$ goodput & unknown \\
 $\lambda$Scale~\cite{yu2025scale} & Loading & 24 H800 on 12 nodes & tail latency up to 5$\times$ better & research \\
 \bottomrule
 \end{tabularx}
 \end{table}
 
 \paragraph{Summary.}
-This topic is the most mature of the three. Its founding mechanisms,
-step-level batching, chunked prefill, and the split of prefill from decode,
-are all in the engines, as are fixes for the GPU waiting on the CPU: vLLM
-schedules the next step asynchronously by default and SGLang runs its
-scheduler one batch ahead. What remains open is narrower. Methods are rarely
-compared against a well-tuned chunked prefill. Several of the strongest
-results need many GPUs or several instances and do not apply to one GPU. And
-the studies of what happens inside a decode step at small batch size are
-recent and cover one GPU model.
+This is the topic whose founding mechanisms are most fully in the engines.
+Step-level batching, chunked prefill, and the split of prefill from decode
+are all there, and both engines reduce the time the GPU waits on the CPU:
+vLLM schedules the next step asynchronously by default and SGLang runs its
+scheduler one batch ahead. What remains open is narrower. Some methods are
+compared only against chunked prefill with an untuned chunk size, or against
+none. Several of the strongest results need many GPUs or several instances
+and do not apply to one GPU. And the one study of what happens inside a
+decode step at small batch size is recent and covers one GPU model.
 
 \section{Where the Topics Interact}
 \label{sec:interact}
@@ -888,13 +835,13 @@ reviewed paper measures it.
 \small
 \caption{How the topics interact.}
 \label{tab:interact}
-\begin{tabularx}{\textwidth}{@{}l l X@{}}
+\begin{tabularx}{\textwidth}{@{}l l Y@{}}
 \toprule
 Pair & Effect & Reason \\
 \midrule
 Speculative decoding and batch size & conflict & both spend the compute left over in a decode step \\
 KV cache size and batch size & support & a smaller cache per request lets more requests fit \\
-Speculative decoding and KV cache & mixed & the draft needs cache memory; a compressed cache can serve as the draft \\
+Speculative decoding and KV cache & mixed & the draft needs cache memory; a reduced cache can serve as the draft \\
 Prefix reuse and scheduling & mixed & the scheduler must favor cache hits, which can starve other requests \\
 Prefix reuse and preemption & support & a paused request's blocks may survive in the cache \\
 Phase splitting and KV transfer & conflict & the cache must cross between GPUs after prefill \\
@@ -909,13 +856,10 @@ more requests in the same pass. Both widen the weights matmul, and once the
 GPU is limited by compute and no longer by memory bandwidth, the extra
 positions are no longer cheap. In vLLM, EAGLE falls from 1.73 times at batch 1
 to 1.21 times at batch 128~\cite{liu2025speculative}, and EAGLE-3 reaches 1.01
-times at batch 56~\cite{li2025eagle}. The hardware study in
-Section~\ref{sec:gpu} places the end of the bandwidth-limited regime at batch
-25 to 49 on one H100~\cite{siavashi2026dissecting}, which is consistent. The
+times at batch 56~\cite{li2025eagle}. The hardware study in Section~\ref{sec:gpu} estimates, by extrapolation, that the weights matmul stops being bandwidth-limited at batch 25 to 49 on one H100~\cite{siavashi2026dissecting}. The speedup curves agree with this in direction but not in detail: they fall from batch 2 onward, and EAGLE-3 in SGLang still gains 1.38 times at batch 64~\cite{li2025eagle}. The models, engines and GPUs differ between these studies. The
 same study points out the other side: at small batch size, speculation is one
 of the few ways to add rows to a step, so the two techniques substitute for
-each other. An engine with few requests should speculate, and an engine with
-many should batch. Controllers such as TurboSpec act on
+each other. An engine with few requests has the most to gain from speculation. As batch size grows it should draft fewer tokens per request, and for weak drafts or wide trees it should stop. Controllers such as TurboSpec act on
 this~\cite{liu2024turbospec}.
 
 \paragraph{KV cache size and batch size.}
@@ -930,20 +874,11 @@ step time.
 
 \paragraph{Speculative decoding and the KV cache.}
 Three effects, of different standing. First, a draft model needs its own
-cache, which takes memory from the target. This is \emph{measured} in one
-study, where per-token cache memory grew from 144 to 256~KiB for an 8B target
-with a 0.6B draft~\cite{liu2025speculative}, and Nightjar is the only
-reviewed system that returns draft memory to the cache
-pool~\cite{li2025nightjar}. The controllers that choose draft length budget
-compute only. Second, rejected draft tokens leave cache entries to discard,
+cache, which takes memory from the target. One study calculates the size from model configurations: per-token cache memory grows from 144 to 256~KiB for an 8B target with a 0.6B draft~\cite{liu2025speculative}. No reviewed paper measures what this does to the largest batch size, so the effect on the target is \emph{argued}. Nightjar is the only reviewed system that returns draft memory to the cache pool~\cite{li2025nightjar}, and the reviewed controllers that choose draft length budget compute only. Second, rejected draft tokens leave cache entries to discard,
 and tree drafts need the cache to branch. How this interacts with paged
 blocks is described for one production system~\cite{tang2025efficient} and is
 otherwise \emph{argued}. Third, the two topics combine: a compressed cache
-makes a cheap draft. TriForce and MagicDec use the target with an evicted
-cache as the draft and the full cache to verify, which keeps the output exact
-while reading the full cache less
-often~\cite{sun2024triforce,sadhukhan2024magicdec}. This is \emph{measured},
-and it is the one setting where speculation gains at large batch size.
+makes a cheap draft. TriForce and MagicDec use the target with a reduced cache as the draft and the full cache to verify, which keeps the output exact while reading the full cache less often~\cite{sun2024triforce,sadhukhan2024magicdec}. This is \emph{measured}. MagicDec is the one reviewed setting where the speedup grows with batch size instead of shrinking.
 
 \paragraph{Prefix reuse, scheduling and preemption.}
 A scheduler that knows where cached prefixes are can order requests to hit
@@ -951,14 +886,10 @@ them, and SGLang does so. Its authors note that this can starve requests with
 no match~\cite{zheng2023sglang}. Fairness by tokens served does not account
 for cache use~\cite{sheng2023fairness}. Both points are \emph{argued} in the
 sense that no reviewed paper measures fairness and cache hits together.
-Preemption interacts with the cache in a way that is also unmeasured: vLLM
-recomputes a preempted request, but its blocks return to the prefix cache and
-may still be there when it resumes.
+Preemption interacts with the cache in a way that is also unmeasured. From our reading of the vLLM source (version 0.31), a preempted request is recomputed from the start, but its blocks return to the pool of reusable prefix blocks and may still be there when it resumes.
 
 \paragraph{Phase splitting and KV transfer.}
-\emph{Measured}, with results that depend on the link. DistServe reports
-transfer at under 0.1\% of latency on a fast intra-node
-link~\cite{zhong2024distserve}. The single-GPU alternatives exist partly to
+\emph{Measured}. Transfer is a small share of total latency on fast links: DistServe reports under 0.1\% within a node~\cite{zhong2024distserve}. The single-GPU alternatives exist partly to
 avoid the transfer and the duplicated
 weights~\cite{chen2025towards,hong2025semi}.
 
@@ -970,35 +901,34 @@ Table~\ref{tab:compare} places the 17 technique groups side by side. Two
 columns carry the evidence this review adds: whether the group's results hold
 beyond a single request, and whether an engine ships it.
 
-\begin{table}[t]
+\begin{table}[tp]
 \centering
 \footnotesize
 \caption{The technique groups compared. ``Exact'' means the model's output is
-unchanged. ``Beyond batch 1'' is our reading of how many of the group's
-reviewed papers measure more than a single request.}
+unchanged. ``Beyond batch 1'' is our reading of how many of the group's reviewed papers measure more than a single request. For the two lossy KV cache groups it counts measurements inside a serving engine.}
 \label{tab:compare}
-\begin{tabularx}{\textwidth}{@{}l X X l l l@{}}
+\begin{tabularx}{\textwidth}{@{}l Y Y l l l@{}}
 \toprule
 Group & What it cuts & What it costs & Exact & Beyond batch 1 & In engines \\
 \midrule
 \multicolumn{6}{@{}l}{\emph{KV cache}} \\
 Paged memory & memory limiting batch size & slower attention kernel & yes & all & yes \\
 Prefix reuse & repeated prefill & memory for stored caches & mostly & most & yes \\
-Token eviction & attention read, memory & output quality & no & few, in engine & window only \\
-KV quantization & memory, attention read & output quality, dequantization & no & few, in engine & 8-bit only \\
+Token eviction & attention read, memory & output quality & no & 2 of 8 in an engine & window only \\
+KV quantization & memory, attention read & output quality, dequantization & no & own stacks only & 8-bit; 4-bit experimental \\
 Offload and transfer & repeated prefill & transfer time, host memory & mostly & most & yes \\
-Eviction policy & repeated prefill & little & yes & simulation & simple forms \\
+Eviction policy & repeated prefill & little & yes & simulation & LRU; T-LRU in SGLang \\
 Risks of sharing & nothing; a safety cost & part of the reuse & yes & some & isolation only \\
 \midrule
 \multicolumn{6}{@{}l}{\emph{Speculative decoding}} \\
 Separate draft & target passes per token & draft weights, cache, passes & yes & 3 of 6 & yes \\
 Self-drafting & target passes per token & small head or training & mostly & 3 of 9 & yes \\
-Lookup & target passes per token & store memory & yes & 0 of 4 & yes \\
+Lookup & target passes per token & store memory & yes & 1 of 4 & yes \\
 Trees, adaptive length & target passes per token & wider verification & yes & 2 of 5 & partly \\
 Under load & wasted speculation & control logic & yes & all & simple form \\
 \midrule
 \multicolumn{6}{@{}l}{\emph{GPU underutilization}} \\
-Continuous batching & empty batch slots & none & yes & all & yes \\
+Continuous batching & empty batch slots & little & yes & all & yes \\
 Chunked prefill & stalls of decode & slightly slower prefill & yes & all & yes \\
 Scheduling & queueing delay & preemption work & yes & all & priority only \\
 Splitting phases & stalls of decode & transfer or contention & yes & all & yes \\
@@ -1007,16 +937,22 @@ Sharing and loading & idle GPUs & interference, load time & yes & all & partly \
 \end{tabularx}
 \end{table}
 
-Three patterns appear. First, exactness predicts adoption. Every group marked
-as fully in the engines keeps the output unchanged, and the two groups that
-change it have reached engines only in their mildest forms. Second, the
-evidence for the KV cache and GPU topics mostly comes from loaded systems,
-while the evidence for speculative decoding mostly comes from single
-requests. Speculation is the topic whose published speedups say least about
-a busy server. Third, what the engines ship is usually the simple version of
-what the papers propose: least-recently-used eviction, a fixed token budget
-for chunked prefill, a static table for draft length. The adaptive versions
-report gains of tens of percent over these and remain research code.
+Three patterns appear. First, what engines adopt is almost always exact. In every group
+that is fully in the engines, the form the engines ship keeps the output
+unchanged: exact prefixes, lossless offload, verified drafts. Methods that
+change the output have reached engines mostly in mild forms, such as a fixed
+window or an 8-bit cache. Experimental 4-bit caches and Medusa's relaxed
+acceptance rule are the exceptions. Second, the evidence for the GPU topic
+comes from loaded systems, and so does most of the evidence for the exact KV
+cache techniques. For speculative decoding, the headline speedups of the
+drafting methods are from single requests: outside the under-load group, 10
+of 27 papers measure more than one request. Those speedups say least about a
+busy server. Third, what the engines ship is usually the simple version of
+what the papers propose: least-recently-used eviction by default, a fixed
+token budget for chunked prefill, and in vLLM a static table for draft
+length. Most adaptive versions remain research code, with exceptions in
+SGLang, which has merged tail-aware eviction. Reported gains of the adaptive
+versions over the simple ones range from none to tens of percent.
 
 \subsection{Deployment scenarios}
 The best combination depends on what limits a deployment. We describe five
@@ -1044,9 +980,7 @@ Prefix reuse is the main tool~\cite{zheng2023sglang,gao2024cost}, extended by
 offload when caches outgrow GPU memory~\cite{liu2025lmcache}. Agents add
 pauses for tool calls, during which the cache is at risk of eviction, and
 keeping it for a set time helps~\cite{li2025continuum}. Agent outputs are
-repetitive, which favors lookup drafts~\cite{oliaro2024suffixdecoding}. Token
-eviction is a poor fit, because selection tuned to one query fails on later
-queries over the same context.
+repetitive, which favors lookup drafts~\cite{oliaro2024suffixdecoding}. Token eviction is a poor fit. On a benchmark that reuses one context across several requests, eviction methods scored well below the full cache~\cite{li2024scbench}.
 
 \paragraph{Shared prompts across tenants.}
 When different customers share system prompts or documents, prefix reuse
@@ -1065,124 +999,136 @@ per model.
 
 \section{Open Problems}
 \label{sec:open}
-We collect questions that the reviewed work leaves unanswered. They come from
-three sources: limits and future work that authors state, conditions that no
-paper in a group tested, and our own search for gaps in each topic. They are
-questions, not findings. For each we say what is known and what measurement
-would settle it.
+We collect questions that the reviewed work leaves open. They come from three
+sources: limits and future work that authors state, conditions that no paper
+in a group tested, and our own search for gaps in each topic. They are
+questions, not findings. We checked each against the full pool of screened
+papers, and where work outside the reviewed set answers part of a question we
+say so. A search of this kind cannot prove that something has not been done.
 
 \subsection{KV cache}
 
-\paragraph{Does token eviction shorten a decode step inside an engine?}
-Most eviction papers report memory and accuracy from their own code. The one
-study that measured inside serving stacks found slowdowns and longer
-outputs~\cite{gao2025rethinking}, and a recent method states that speed and
-memory were not measured~\cite{jegou2026kvzap}. The open step is an eviction
-method measured in a paged engine under continuous batching, with TTFT, TPOT
-and output length reported together.
+\paragraph{Does token eviction pay off in an engine under live load?}
+Most eviction papers report memory and accuracy from their own code. A study
+of several methods inside serving stacks found mixed speed and longer
+outputs~\cite{gao2025rethinking}. A few methods are built into a paged
+engine and report throughput gains, in offline runs or without
+TTFT~\cite{liao2026zipage,ramachandran2025thinkv,rehg2024compress}, and a
+recent method states that speed and memory were not
+measured~\cite{jegou2026kvzap}. What is missing is one eviction method in a
+paged engine under continuous batching with arriving requests, with TTFT,
+TPOT, output length and answer quality reported together.
 
 \paragraph{Can a prefix cache get stuck in a slow state?}
 In an engine, cached prefixes and running requests share one memory pool.
-When the cache is cold, more requests miss, prefill takes longer, more
-requests are in memory at once, and less room is left for the cache. Eviction
-studies assume a steady load~\cite{liu2026when,wang2025kvcache}. It is not
-known whether, after a burst or restart, a server can remain in a low-hit
-state at a load that a warm server would handle. A test would start the same
-server warm and cold at the same offered load and compare where each settles.
+When the cache is cold, more requests miss and prefill takes longer, so more
+requests are in memory at once and less room is left for the cache. This
+loop could feed itself, or the cache could simply refill and recover. The
+eviction studies replay traces in which a miss does not slow the
+server~\cite{liu2026when,wang2025kvcache}, so they cannot show which
+happens. A test would start the same server warm and cold at the same offered
+load and compare where each settles.
 
 \paragraph{How much of a preempted request does the prefix cache save?}
-vLLM recomputes a preempted request, and the original comparison of swapping
-against recomputing did not involve a prefix
-cache~\cite{kwon2023efficient}. The request's blocks return to the cache and
-may survive until it resumes. The share recovered this way, and whether it
-differs between candidate requests to preempt, has not been published.
+The original comparison of swapping against recomputing did not involve a
+prefix cache~\cite{kwon2023efficient}. In vLLM 0.31, by our reading of the source, a preempted request is recomputed, but its blocks return to the pool
+of reusable prefix blocks and may survive until it resumes. The share
+recovered this way has not been published, nor whether it differs between
+candidate requests to preempt. Logging the tokens re-hit and recomputed at
+each resume would measure it.
 
 \paragraph{Does eviction order matter at small capacity?}
 At large capacity, least-recently-used order is within a point of the best
-policy, but the differences grow at the smallest capacity tested,
-24~GiB~\cite{liu2026when}. Single-GPU and on-device stores are smaller than
-that, and tail-aware eviction has been tested on one storage layer
+policy. At 24~GiB, the smallest capacity in the largest study, it led on no
+trace~\cite{liu2026when}. Stores on consumer GPUs and on devices are smaller
+than that, and tail-aware eviction has been tested on one storage layer
 only~\cite{zhang2025tail}.
 
 \subsection{Speculative decoding}
 
 \paragraph{At what batch size does speculation stop paying?}
-The decline with batch size is measured, but no paper reports the crossover
-as a function of model, hardware and acceptance
-rate~\cite{liu2025speculative,li2025eagle}. The latency model that comes
-closest excludes the saturated regime~\cite{kong2026interpretable}. Several
-authors defer draft length that follows batch
-size~\cite{chen2026dflash,huang2024specdec}.
+The decline with batch size is
+measured~\cite{liu2025speculative,li2025eagle}. One recent paper predicts a
+critical batch size from a hardware cost model and checks it on four GPUs,
+for one target and one drafter~\cite{yildirim2026specsearch}, and the
+latency model in Section~\ref{sec:spec} excludes the saturated
+regime~\cite{kong2026interpretable}. A prediction that holds across models,
+drafters and acceptance rates, checked in a serving engine, is still
+missing.
 
-\paragraph{How should draft memory be traded against batch size?}
-The controllers budget compute per step and ignore the memory the draft and
-its cache take from the pool. Only one system moves draft memory, and it
-moves weights, not per-request draft
-cache~\cite{li2025nightjar}. A measurement of the largest batch size with and
-without a draft, at equal memory, is missing.
+\paragraph{When should a draft give its memory back?}
+The reviewed controllers budget compute per step, and Nightjar is the only
+reviewed system that returns draft memory to the cache
+pool~\cite{li2025nightjar}. Outside the reviewed set, studies have begun to
+count how many requests fit with and without a draft, 140 against 208
+sessions in one case~\cite{alazhar2026adaptive}. What is missing is a
+controller that turns speculation off when the requests it displaces are
+worth more than the tokens it adds.
 
-\paragraph{Do self-drafting and lookup drafts work in a batch?}
-Layer-skipping and early-exit methods report batch 1 or no batch
-size~\cite{zhang2023draft,elhoushi2024layerskip,liu2024kangaroo}, and the
-lookup methods report batch 1~\cite{he2023rest,luo2024turning,fu2024break}.
-For lookup drafts shared between requests, eviction and isolation between
-tenants are also untested~\cite{oliaro2024suffixdecoding}, although the
-analogous leak for prefix caches is established~\cite{song2024early}.
+\paragraph{Do layer-skipping drafts work in a batch?}
+The methods that draft with the target's own early or skipped layers report
+batch 1 or no batch
+size~\cite{zhang2023draft,elhoushi2024layerskip,liu2024kangaroo}. In a
+batch, requests would leave the shared layers at different points, and no
+reviewed paper measures that. For lookup drafts the main results are also at
+batch 1~\cite{he2023rest,luo2024turning,fu2024break}, and the SuffixDecoding paper evaluates neither eviction nor isolation between tenants for the suffix tree that all requests on a server fill~\cite{oliaro2024suffixdecoding}. The analogous leak for
+prefix caches is established~\cite{song2024early}.
 
 \paragraph{Can a trained head draft on top of sparse self-speculation?}
 For long reasoning outputs, recent systems let the model draft with sparse
 attention and verify with full
 attention~\cite{zhao2025accelerating,ziashahabi2026aspire}. A multi-token
 prediction head could draft several tokens per sparse pass, giving three
-levels. Such heads are trained on hidden states from full attention, and
-their acceptance on sparse-attention states has not been measured.
+levels. Such heads are trained on hidden states from full attention, and we
+found no measurement of their acceptance on sparse-attention states.
 
 \paragraph{Does a reduced draft vocabulary fail on tool calls?}
-Trimming the draft's output vocabulary makes drafting
-cheaper~\cite{williams2026speculative,shoham2026balancing}. When output is
-constrained by a tool schema, the token the target needs may be absent from
-the trimmed vocabulary even though some legal token remains. How often this
-causes the first rejection, and how much time repairing it would save, is
-open.
+Giving the draft a smaller output vocabulary makes drafting cheaper, either
+with a fixed trimmed vocabulary~\cite{shoham2026balancing} or with a subset
+chosen at each step~\cite{williams2026speculative}. The fixed-vocabulary
+study includes function calling and reports a net gain. When output is
+constrained by a tool schema, the token the target needs may still be absent
+from the trimmed vocabulary even though some legal token remains. How often
+this causes the first rejection, and how much time repairing it would save,
+is open.
 
 \subsection{GPU underutilization}
-Our search found fewer open questions here than in the other topics, and we
-state that plainly: the common causes of idle time already have published and
-shipped fixes. The remaining questions are comparisons that were not run.
+We found fewer open questions here. For the causes of idle time that this
+review covers, the reviewed papers offer fixes, and several are in the
+engines. We did not examine losses inside individual kernels or utilization
+across a fleet. The remaining questions are comparisons that were not run.
 
 \paragraph{Does splitting within one GPU beat tuned chunked prefill?}
-The single-GPU splitting methods compare against chunked prefill with a
-default or fixed budget, or on multi-GPU
-servers~\cite{gao2025duetserve,chen2025towards}, and the adaptive chunking
-work has no multiplexing comparison~\cite{song2026deadline}. Sarathi-Serve's
-authors left the comparison with splitting to future
-work~\cite{agrawal2024taming}.
+DuetServe compares against chunked prefill with a fixed
+budget~\cite{gao2025duetserve}. MuxWise tunes the budget of its baseline,
+but on eight-GPU servers~\cite{chen2025towards}, and the adaptive chunking
+work has no multiplexing comparison~\cite{song2026deadline}. The missing run
+is one GPU, no tensor parallelism, and a tuned or adaptive chunk size on the
+baseline.
 
 \paragraph{How do fairness, learned ordering and preemption combine?}
 Fair scheduling leaves preemption to future
 work~\cite{sheng2023fairness}, learned ordering has not been combined with
 chunked prefill or phase splitting~\cite{fu2024efficient}, and phase
 splitting leaves preemption open and notes a convoy effect in its prefill
-queue~\cite{zhong2024distserve}.
-
-\paragraph{What interferes when models share a GPU?}
-The sharing systems report memory and latency-target gains and do not
-separate compute interference between co-located
-models~\cite{duan2024muxserve,yu2025prism}.
+queue~\cite{zhong2024distserve}. We found no paper that combines all three.
 
 \subsection{Unified-memory machines}
 Nearly all reviewed work was measured on GPUs with separate memory. Machines
 with unified memory, such as recent laptops, differ in ways that matter to
-all three topics: memory bandwidth is lower, there is no transfer between
-host and GPU memory to hide or avoid, and the cache competes with the
-operating system for the same memory. The reviewed set has one paper on this
+all three topics: memory bandwidth is limited (133~GB/s on the machine behind Table~\ref{tab:budget}), there is no transfer between host and GPU memory to
+hide or avoid, and the cache competes with the operating system and other applications for the same memory~\cite{zhang2026siliconbench}. The reviewed set has one paper on this
 class, which finds that a 4-bit cache can be faster than a 16-bit one there,
-the opposite of the usual trade-off~\cite{bergach2026when}. Our own
-illustration in Table~\ref{tab:budget} was measured on such a machine. Two
-questions follow. Which of the conclusions in this review hold when the
-weights matmul runs at the memory's limit from batch 1? And how does step
-time grow with batch size on such a machine, given that the published
-account of the bandwidth-limited regime is for one data-center
+the opposite of the usual trade-off~\cite{bergach2026when}. Outside the
+reviewed set, one study ported four kinds of optimization to Apple machines
+at batch 1 and reports that eviction helped and that every speculative
+method it tried lost~\cite{yemets2026evaluating}, and two reports give
+throughput for 1 to 16 concurrent
+requests~\cite{barrios2026native,zhang2026siliconbench}. Two questions
+remain. Which of this review's conclusions about batch size, prefix reuse
+and scheduling hold on such machines above batch 1? And how does the step
+budget change with batch size there, given that the published account of the
+bandwidth-limited regime is for one data-center
 GPU~\cite{siavashi2026dissecting}?
 
 \section{Conclusion}
@@ -1193,20 +1139,13 @@ work reduces what a decode step reads and how often prefill is repeated.
 Speculative decoding takes more tokens from each forward pass. The GPU work
 fills each step and removes idle time.
 
-Recording the evaluation conditions of every method changes the picture that
-the headline numbers give. Speedups from speculative decoding are largest
-where a GPU serves one request and shrink as the batch fills, because
-speculation and batching spend the same spare compute. Cache compression
-saves memory reliably, but its effect on step time inside an engine is
-seldom measured and sometimes negative. The methods that engines have
-adopted keep the model's output exact and are the simple forms of what the
-literature proposes.
+Recording the evaluation conditions of each method changes the picture that
+the headline numbers give. Speedups from speculative decoding are largest where a GPU serves one request and, except for long contexts, shrink as the batch fills, because speculation and batching spend the same spare compute. Cache compression stores fewer bytes per token, but its effect on step time inside an engine is seldom measured and sometimes negative. Nearly all the methods that engines have adopted keep the model's output exact, and they are usually the simple forms of what the literature proposes.
 
 The open problems we list are mostly questions of combination: what happens
 when eviction runs inside a paged engine, when a draft's memory is counted
 against batch size, when a prefix cache meets preemption, and when any of
-this runs on a machine with unified memory. Each can be settled by
-measurement on a single GPU.
+this runs on a machine with unified memory. Most can be settled by measurement on a single GPU or a single unified-memory machine.
 
 {\small
 \bibliographystyle{abbrvnat}

@@ -24,9 +24,18 @@ def main(d):
         sys.exit("no BibTeX for: " + ", ".join(missing))
     out = []
     for k in sorted(keys):
-        e = bib[k]
+        e = bib[k].replace("\u03bb", "$\\lambda$")
+        e = re.sub(r"\n\s*note = \{.*\},", "", e)  # venue comes from the core lists
         v = venue[k]
-        if v and v.lower() != "arxiv" and "howpublished" not in e and "booktitle" not in e and "journal" not in e:
+        eprint = re.search(r"eprint = \{([^}]+)\}", e)
+        if (not v or v.lower() == "arxiv") and eprint:
+            v = "arXiv preprint arXiv:" + eprint.group(1)
+        vy = re.search(r"\s((?:19|20)\d{2})\b", v or "")
+        if vy and not v.startswith("arXiv preprint"):
+            # print the venue's year once, as the entry's year
+            v = (v[:vy.start()] + v[vy.end():]).strip(" ,")
+            e = re.sub(r"year = \{\d{4}\}", "year = {%s}" % vy.group(1), e, count=1)
+        if v and "howpublished" not in e and "booktitle" not in e and "journal" not in e:
             v = re.sub(r"([&%#_$])", r"\\\1", v)
             e = e.rstrip().rstrip("}").rstrip() + f"\n  howpublished = {{{v}}},\n}}"
         out.append(e)

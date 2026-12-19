@@ -59,13 +59,21 @@ def bibkey(meta, used):
 
 
 def tex(s):
-    return re.sub(r"([&%#_$])", r"\\\1", s)
+    return s if "$" in s else re.sub(r"([&%#_])", r"\\\1", s)
 
 
 def main(research, out):
+    # A paper can appear once with an arXiv URL and once with a venue URL.
+    # Merge rows that share an arXiv id or the first 40 letters of the title.
+    rows_in, by_title = list(load(research)), {}
+    for x in rows_in:
+        t = re.sub(r"[^a-z0-9]", "", (x.get("title") or "").lower())[:40]
+        if arxiv_id(x):
+            by_title.setdefault(t, arxiv_id(x))
     groups = collections.OrderedDict()
-    for x in load(research):
-        k = arxiv_id(x) or "t:" + re.sub(r"[^a-z0-9]", "", (x.get("title") or "").lower())[:50]
+    for x in rows_in:
+        t = re.sub(r"[^a-z0-9]", "", (x.get("title") or "").lower())[:40]
+        k = arxiv_id(x) or by_title.get(t) or "t:" + t
         groups.setdefault(k, []).append(x)
     meta = fetch([k for k in groups if not k.startswith("t:")])
     used, bib, rows = set(), [], []

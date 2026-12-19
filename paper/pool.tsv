@@ -2,7 +2,6 @@ bibkey	topics	r_records	year	title	ledger_venue	source	ledger_rows	bib_status
 sheng2023lora	gpu	1	2023	S-LoRA: Serving Thousands of Concurrent LoRA Adapters	MLSys 2024	arxiv:2311.03285	R09:L25	arxiv-api
 zhu2024nanoflow	gpu	1	2024	NanoFlow: Towards Optimal Large Language Model Serving Throughput	arXiv 2408.12757	arxiv:2408.12757	R09:L11	arxiv-api
 agrawal2024taming	gpu	1	2024	Taming Throughput-Latency Tradeoff in LLM Inference with Sarathi-Serve	arXiv 2403.02310	arxiv:2403.02310	R09:L12	arxiv-api
-kamath2024attention	gpu	1	2024	POD-Attention: Unlocking Full Prefill-Decode Overlap for Faster LLM Inference	ASPLOS '25	arxiv:2410.18038	R09:L13	arxiv-api
 duan2024muxserve	gpu	1	2024	MuxServe: Flexible Spatial-Temporal Multiplexing for Multiple LLM Serving	arXiv 2404.02015	arxiv:2404.02015	R09:L23	arxiv-api
 fu2024serverlessllm	gpu	1	2024	ServerlessLLM: Low-Latency Serverless Inference for Large Language Models	arXiv 2401.14351	arxiv:2401.14351	R09:L24;R09:L52	arxiv-api
 	gpu	1	2024	Characterizing Power Management Opportunities for LLMs in the Cloud (POLCA)	ASPLOS '24	https://www.microsoft.com/en-us/research/wp-content/uploads/2024/03/GPU_Power_ASPLOS_24.pdf	R09:L55	UNCHECKED
@@ -59,14 +58,15 @@ siavashi2026dissecting	gpu	1	2026	Dissecting GPU Utilization for LLM Inference o
 	gpu	1	n.d.	Lyra: Elastic Scheduling for Deep Learning Clusters		https://henryhxu.github.io/share/jiamin-eurosys23.pdf	R09:L85	UNCHECKED
 	gpu	1	n.d.	Symbiotic MLLM Serving (RESONATOR)		https://zhangshuoming990105.github.io/_pdfs/isca2026_resonator.pdf	R09:L110	UNCHECKED
 li2025continuum	gpu+kv	3	2025	Continuum: Efficient and Robust Multi-Turn LLM Agent Scheduling with KV Cache Time-to-Live	arXiv (v7 2026-09)	arxiv:2511.02230	R01:L225;R03:L40;R03:L169;R09:L31	arxiv-api
-yu2025prism	gpu+kv	2	2025	Prism: Cost-Efficient Multi-LLM Serving via GPU Memory Ballooning	arXiv 2505.04021	arxiv:2505.04021	R03:L64;R09:L22	arxiv-api
 bian2025tokencake	gpu+kv	2	2025	TokenCake: A KV-Cache-centric Serving Framework for LLM-based Multi-Agent Applications	arXiv 2510.18586; comments say accepted at EuroSys '27	arxiv:2510.18586	R03:L171;R09:L30	arxiv-api
 wang2025echo	gpu+kv	2	2025	Echo: Efficient Co-Scheduling of Hybrid Online-Offline Tasks for Large Language Model Serving	arXiv 2504.03651	arxiv:2504.03651	R03:L224;R09:L80	arxiv-api
 stojkovic2024dynamollm	gpu+kv+spec	3	2024	DynamoLLM: Designing LLM Inference Clusters for Performance and Energy Efficiency	arXiv (DOI 10.1109/HPCA61900.2025.00102)	arxiv:2408.00741	R01:L211;R06:L191;R09:L56	arxiv-api
 zhong2024distserve	gpu+kv+spec	3	2024	DistServe: Disaggregating Prefill and Decoding for Goodput-optimized Large Language Model Serving	OSDI 2024	arxiv:2401.09670	R03:L23;R05:L231;R09:L54	arxiv-api
 qiao2024conserve	gpu+kv+spec	3	2024	ConServe: Fine-Grained GPU Harvesting for LLM Online and Offline Co-Serving	arXiv 2410.01228	arxiv:2410.01228	R03:L83;R05:L141;R09:L28	arxiv-api
+yu2025prism	gpu+kv+spec	3	2025	Prism: Cost-Efficient Multi-LLM Serving via GPU Memory Ballooning	arXiv 2505.04021	arxiv:2505.04021	R03:L64;R08:L292;R09:L22	arxiv-api
 patel2023splitwise	gpu+spec	2	2023	Splitwise: Efficient generative LLM inference using phase splitting	arXiv	arxiv:2311.18677	R06:L206;R09:L43	arxiv-api
 kakolyris2024aware	gpu+spec	2	2024	SLO-aware GPU Frequency Scaling for Energy Efficient LLM Inference Serving	arXiv	arxiv:2408.05235	R06:L192;R09:L57	arxiv-api
+kamath2024attention	gpu+spec	2	2024	POD-Attention: Unlocking Full Prefill-Decode Overlap for Faster LLM Inference	ASPLOS	arxiv:2410.18038	R07:L30;R09:L13	arxiv-api
 xu2025harli	gpu+spec	2	2025	Harli: SLO-Aware Co-location of LLM Inference and PEFT-based Finetuning on Model-as-a-Service Platforms	arXiv 2511.11729 v2	arxiv:2511.11729	R05:L131;R09:L29	arxiv-api
 maliakel2025characterizing	gpu+spec	2	2025	Characterizing LLM Inference Energy-Performance Tradeoffs across Workloads and GPU Scaling	arXiv (v4)	arxiv:2501.08219	R06:L205;R09:L59	arxiv-api
 liu2025greenllm	gpu+spec	2	2025	GreenLLM: SLO-Aware Dynamic Frequency Scaling for Energy-Efficient LLM Serving	arXiv	arxiv:2508.16449	R06:L207;R09:L58	arxiv-api
@@ -82,7 +82,6 @@ cai2024pyramidkv	kv	2	2024	PyramidKV: Dynamic KV Cache Compression based on Pyra
 liu2024kivi	kv	2	2024	KIVI: A Tuning-Free Asymmetric 2bit Quantization for KV Cache	ICML 2024	arxiv:2402.02750	R01:L47;R03:L102	arxiv-api
 hooper2024kvquant	kv	2	2024	KVQuant: Towards 10 Million Context Length LLM Inference with KV Cache Quantization	NeurIPS 2024	arxiv:2401.18079	R01:L48;R03:L103	arxiv-api
 chang2024palu	kv	2	2024	Palu: Compressing KV-Cache with Low-Rank Projection	arXiv 2407.21118 (no venue on page)	arxiv:2407.21118	R01:L49;R03:L108	arxiv-api
-li2024scbench	kv	2	2024	SCBench: A KV Cache-Centric Analysis of Long-Context Methods	ICLR 2025	arxiv:2412.10319	R01:L55;R03:L99	arxiv-api
 yuan2024cache	kv	2	2024	KV Cache Compression, But What Must We Give in Return? A Comprehensive Benchmark of Long Context Capable Approaches	arXiv 2407.01527 (no venue on page)	arxiv:2407.01527	R01:L56;R03:L100	arxiv-api
 chen2024magicpig	kv	2	2024	MagicPIG: LSH Sampling for Efficient LLM Generation	arXiv 2410.16179 (no venue on abstract page)	arxiv:2410.16179	R01:L146;R03:L111	arxiv-api
 sun2024shadowkv	kv	2	2024	ShadowKV: KV Cache in Shadows for High-Throughput Long-Context LLM Inference	arXiv 2410.21465 (ICML 2025 per secondary sources; not confirmed on abstract page)	arxiv:2410.21465	R01:L147;R03:L27;R03:L112	arxiv-api
@@ -96,13 +95,13 @@ srivatsa2024preble	kv	2	2024	Preble: Efficient Distributed Prompt Scheduling for
 abhyankar2024infercept	kv	2	2024	InferCept: Efficient Intercept Support for Augmented Large Language Model Inference	arXiv (v2 2024-05)	arxiv:2402.01869	R01:L215;R03:L172	arxiv-api
 gao2025rethinking	kv	2	2025	Rethinking Key-Value Cache Compression Techniques for Large Language Model Serving	MLSys 2025	arxiv:2503.24000	R01:L32;R03:L98	arxiv-api
 cao2025locality	kv	2	2025	Locality-aware Fair Scheduling in LLM Serving	arXiv cs.DC	arxiv:2501.14312	R01:L72;R03:L46	arxiv-api
+wang2025kvcache	kv	2	2025	KVCache Cache in the Wild: Characterizing and Optimizing KVCache Cache at a Large Cloud Provider	USENIX ATC 2025	arxiv:2506.02634	R01:L76;R01:L201;R03:L29	arxiv-api
 cai2025redundancy	kv	2	2025	R-KV: Redundancy-aware KV Cache Compression for Reasoning Models	arXiv 2505.24133 (no venue on abstract page)	arxiv:2505.24133	R01:L152;R03:L176	arxiv-api
 chittyvenkata2025pagedeviction	kv	2	2025	PagedEviction: Structured Block-wise KV Cache Pruning for Efficient Large Language Model Inference	arXiv 2509.04377 (preprint; EACL 2026 Findings per secondary source, not confirmed)	arxiv:2509.04377	R01:L154;R03:L115	arxiv-api
 liu2025hold	kv	2	2025	Hold Onto That Thought: Assessing KV Cache Compression On Reasoning	arXiv 2512.12008; NeurIPS 2025 virtual listing (likely workshop, not confirmed)	arxiv:2512.12008	R01:L174;R03:L177	arxiv-api
 ramachandran2025thinkv	kv	2	2025	ThinKV: Thought-Adaptive KV Cache Compression for Efficient Reasoning Models	ICLR 2026 Oral (arXiv 2510.01290)	arxiv:2510.01290	R01:L175;R03:L178	arxiv-api
 chen2025retroinfer	kv	2	2025	RetroInfer: A Vector Storage Engine for Scalable Long-Context LLM Inference	VLDB 2026 (arXiv 2505.02922)	arxiv:2505.02922	R01:L197;R03:L26;R03:L113	arxiv-api
 pan2025kvflow	kv	2	2025	KVFlow: Efficient Prefix Caching for Accelerating LLM-Based Multi-Agent Workflows	arXiv	arxiv:2507.07400	R01:L200;R03:L19;R03:L39;R03:L170	arxiv-api
-wang2025kvcache	kv	2	2025	KVCache Cache in the Wild: Characterizing and Optimizing KVCache Cache at a Large Cloud Provider	USENIX ATC'25 (arXiv comment)	arxiv:2506.02634	R01:L201;R03:L29	arxiv-api
 liu2025lmcache	kv	2	2025	LMCache: An Efficient KV Cache Layer for Enterprise-Scale LLM Inference	arXiv (v2 2025-12)	arxiv:2510.09665	R01:L207;R03:L21	arxiv-api
 zhang2025tail	kv	2	2025	Tail-Optimized Caching for LLM Inference	arXiv	arxiv:2510.15152	R01:L230;R03:L32	arxiv-api
 liao2026zipage	kv	2	2026	Zipage: Maintain High Request Concurrency for LLM Reasoning through Compressed PagedAttention	arXiv 2603.08743	arxiv:2603.08743	R01:L155;R03:L118	arxiv-api
@@ -142,7 +141,6 @@ fu2024heads	kv	1	2024	Not All Heads Matter: A Head-Level KV Cache Compression Me
 wu2024scope	kv	1	2024	SCOPE: Optimizing Key-Value Cache Compression in Long-context Generation	ACL 2025 (arXiv 2412.13649)	arxiv:2412.13649	R01:L196	arxiv-api
 fu2024efficient	kv	1	2024	Efficient LLM Scheduling by Learning to Rank	arXiv	arxiv:2408.15792	R01:L214	arxiv-api
 	kv	1	2024	SIEVE is Simpler than LRU: an Efficient Turn-Key Eviction Algorithm for Web Caches	NSDI '24	https://www.usenix.org/conference/nsdi24/presentation/zhang-yazhuo	R01:L235	UNCHECKED
-	kv	1	2024	Llumnix: Dynamic Scheduling for Large Language Model Serving (venue page)	OSDI 24	https://www.usenix.org/conference/osdi24/presentation/sun-biao	R03:L6	UNCHECKED
 liu2024retrievalattention	kv	1	2024	RetrievalAttention: Accelerating Long-Context LLM Inference via Vector Retrieval	arXiv	arxiv:2409.10516	R03:L7	arxiv-api
 prabhu2024vattention	kv	1	2024	vAttention: Dynamic Memory Management for Serving LLMs without PagedAttention	ASPLOS 2025	arxiv:2405.04437	R03:L12;R03:L62	arxiv-api
 yao2024cacheblend	kv	1	2024	CacheBlend: Fast Large Language Model Serving for RAG with Cached Knowledge Fusion	arXiv (rev. 2025)	arxiv:2405.16444	R03:L20	arxiv-api
@@ -159,19 +157,17 @@ kim2024saving	kv	1	2024	Saving GPU Hours in LLM Inference System Development and
 ding2025moecho	kv	1	2025	MoEcho: Exploiting Side-Channel Attacks to Compromise User Privacy in Mixture-of-Experts LLMs	CCS 2025 per arXiv comment (arXiv 2508.15036)	arxiv:2508.15036	R01:L17	arxiv-api
 adiletta2025spill	kv	1	2025	Spill The Beans: Exploiting CPU Cache Side-Channels to Leak Tokens from Large Language Models	arXiv 2505.00817	arxiv:2505.00817	R01:L18	arxiv-api
 luo2025shadow	kv	1	2025	Shadow in the Cache: Unveiling and Mitigating Privacy Risks of KV-cache in LLM Inference	NDSS 2026 per arXiv comment (arXiv 2508.09442)	arxiv:2508.09442	R01:L20	arxiv-api
-chen2025pitfalls	kv	1	2025	The Pitfalls of KV Cache Compression	ACL 2026 (arXiv 2510.00231)	arxiv:2510.00231	R01:L25	arxiv-api
+chen2025pitfalls	kv	1	2025	The Pitfalls of KV Cache Compression	ACL 2026 (Long Papers)	arxiv:2510.00231	R01:L21;R01:L25	arxiv-api
 	kv	1	2025	RobustKV: Defending Large Language Models against Jailbreak Attacks via KV Eviction	ICLR 2025	https://proceedings.iclr.cc/paper_files/paper/2025/hash/38bbae17d60940f3ee14dfd1035d7542-Abstract-Conference.html	R01:L28	UNCHECKED
 feng2025taming	kv	1	2025	Taming the Fragility of KV Cache Eviction in LLM Inference	arXiv 2510.13334 (no venue on page)	arxiv:2510.13334	R01:L29	arxiv-api
 feng2025criticalkv	kv	1	2025	CriticalKV: Optimizing KV Cache Eviction from an Output Perturbation Perspective	ICML 2026 (per arXiv comments)	arxiv:2502.03805	R01:L30	arxiv-api
 liu2025semantic	kv	1	2025	Semantic Integrity Matters: Benchmarking and Preserving High-Density Reasoning in KV Cache Compression	ICML 2026 (per arXiv comments; arXiv 2502.01941)	arxiv:2502.01941	R01:L31	arxiv-api
 hossain2025transformer	kv	1	2025	Can Transformer Memory Be Corrupted? Investigating Cache-Side Vulnerabilities in Large Language Models	arXiv 2510.17098 (cs.CR)	arxiv:2510.17098	R01:L34	arxiv-api
 yona2025interpreting	kv	1	2025	Interpreting the Repeated Token Phenomenon in Large Language Models	arXiv 2503.08908 (cs.CR listed)	arxiv:2503.08908	R01:L36	arxiv-api
-ancucki2025inference	kv	1	2025	Inference-Time Hyper-Scaling with KV Cache Compression	NeurIPS 2025	arxiv:2506.05345	R01:L50	arxiv-api
 kim2025kvzip	kv	1	2025	KVzip: Query-Agnostic KV Cache Compression with Context Reconstruction	NeurIPS 2025 Oral	arxiv:2505.23416	R01:L51	arxiv-api
 kumar2025overthink	kv	1	2025	OverThink: Slowdown Attacks on Reasoning LLMs	arXiv (cs.LG, cs.CR)	arxiv:2502.02542	R01:L61	arxiv-api
 huang2025repetitioncurse	kv	1	2025	RepetitionCurse: Measuring and Understanding Router Imbalance in Mixture-of-Experts LLMs under DoS Stress	ICML 2026 (arXiv comment)	arxiv:2512.23995	R01:L66	arxiv-api
 li2025thinktrap	kv	1	2025	ThinkTrap: Denial-of-Service Attacks against Black-box LLM Services via Infinite Thinking	NDSS 2026 (arXiv comment)	arxiv:2512.07086	R01:L67	arxiv-api
-	kv	1	2025	KVCache Cache in the Wild: Characterizing and Optimizing KVCache Cache at a Large Cloud Provider	USENIX ATC 2025	https://www.usenix.org/conference/atc25/presentation/wang-jiahao	R01:L76	UNCHECKED
 shafran2025rerouting	kv	1	2025	Rerouting LLM Routers	arXiv cs.CR	arxiv:2501.01818	R01:L77	arxiv-api
 li2025loopllm	kv	1	2025	LoopLLM: Transferable Energy-Latency Attacks in LLMs via Repetitive Generation	AAAI 2026 (arXiv comment)	arxiv:2511.07876	R01:L81	arxiv-api
 yang2025lserve	kv	1	2025	LServe: Efficient Long-sequence LLM Serving with Unified Sparse Attention	MLSys 2025 (arXiv 2502.14866)	arxiv:2502.14866	R01:L145	arxiv-api
@@ -203,13 +199,11 @@ zhang2025jenga	kv	1	2025	Jenga: Effective Memory Management for Serving LLM with
 xu2025ellm	kv	1	2025	eLLM: Elastic Memory Management Framework for Efficient LLM Serving	arXiv 2506.15155 (accepted DAC'2026)	arxiv:2506.15155	R03:L66	arxiv-api
 shen2025mitigating	kv	1	2025	Mitigating KV Cache Competition to Enhance User Experience in LLM Inference	arXiv 2503.13773	arxiv:2503.13773	R03:L84	arxiv-api
 chen2025reasoncache	kv	1	2025	ReasonCache: Accelerating Large Reasoning Model Serving through KV Cache Sharing	arXiv 2507.21433	arxiv:2507.21433	R03:L179	arxiv-api
-openai2025model	kv	1	2025	gpt-oss-120b & gpt-oss-20b Model Card	arXiv 2508.10925 (OpenAI)	arxiv:2508.10925	R03:L193	arxiv-api
 zhang2025kvswap	kv	1	2025	KVSwap: Disk-aware KV Cache Offloading for Long-Context On-device Inference	arXiv 2511.11907	arxiv:2511.11907	R03:L200	arxiv-api
 wang2025dynakv	kv	1	2025	DynaKV: Enabling Accurate and Efficient Long-Sequence LLM Decoding on Smartphones	arXiv 2511.07427	arxiv:2511.07427	R03:L201	arxiv-api
 wu2026cacheprune	kv	1	2026	CachePrune: Privacy-Aware and Fine-Grained KV Cache Sharing for Efficient LLM Inference	arXiv 2605.23640	arxiv:2605.23640	R01:L6	arxiv-api
 sun2026agent	kv	1	2026	Agent-Assisted Side-Channel Attacks on Non-Prefix KV Cache in RAG	arXiv 2606.21842	arxiv:2606.21842	R01:L10	arxiv-api
 wang2026optileak	kv	1	2026	OptiLeak: Efficient Prompt Reconstruction via Reinforcement Learning in Multi-tenant LLM Services	arXiv 2602.20595	arxiv:2602.20595	R01:L11	arxiv-api
-	kv	1	2026	The Pitfalls of KV Cache Compression	ACL 2026 (Long Papers)	https://aclanthology.org/2026.acl-long.1926/	R01:L21	UNCHECKED
 	kv	1	2026	When Efficiency Meets Safety: A Benchmark Security Analysis of KV Cache Compression in Large Language Models	ACL 2026 (Long Papers)	https://aclanthology.org/2026.acl-long.1123/	R01:L26	UNCHECKED
 	kv	1	2026	AnchorKV: Safety-Aware KV Cache Compression via Soft Penalty with a Refusal Anchor	arXiv preprint 2606.17872	https://www.alphaxiv.org/abs/2606.17872	R01:L27	UNCHECKED
 wang2026rethinking	kv	1	2026	Rethinking Latency Denial-of-Service: Attacking the LLM Serving Framework, Not the Model	NeurIPS 2026 (per arXiv comments)	arxiv:2602.07878	R01:L33	arxiv-api
@@ -270,7 +264,8 @@ sadhukhan2024magicdec	kv+spec	5	2024	MagicDec: Breaking the Latency-Throughput T
 kwon2023efficient	kv+spec	3	2023	Efficient Memory Management for Large Language Model Serving with PagedAttention	SOSP 2023	arxiv:2309.06180	R01:L74;R03:L1;R03:L2;R03:L61;R05:L72	arxiv-api
 song2024early	kv+spec	3	2024	The Early Bird Catches the Leak: Unveiling Timing Side Channels in LLM Serving Systems	arXiv 2409.20002; arXiv comment says accepted by IEEE TIFS	arxiv:2409.20002	R01:L1;R03:L57;R05:L289	arxiv-api
 wei2024when	kv+spec	3	2024	When Speculation Spills Secrets: Side Channels via Speculative Decoding In LLMs	arXiv 2411.01076	arxiv:2411.01076	R01:L12;R04:L115;R05:L183;R05:L184;R05:L271;R05:L272	arxiv-api
-sun2024llumnix	kv+spec	3	2024	Llumnix: Dynamic Scheduling for Large Language Model Serving	OSDI '24 (arXiv comment)	arxiv:2406.03243	R01:L212;R03:L5;R04:L59	arxiv-api
+li2024scbench	kv+spec	3	2024	SCBench: A KV Cache-Centric Analysis of Long-Context Methods	ICLR 2025	arxiv:2412.10319	R01:L55;R03:L99;R07:L14	arxiv-api
+sun2024llumnix	kv+spec	3	2024	Llumnix: Dynamic Scheduling for Large Language Model Serving	OSDI '24 (arXiv comment)	arxiv:2406.03243	R01:L212;R03:L5;R03:L6;R04:L59	arxiv-api
 tiwari2025quantspec	kv+spec	3	2025	QuantSpec: Self-Speculative Decoding with Hierarchical Quantized KV Cache	arXiv preprint	arxiv:2502.10424	R03:L130;R04:L116;R08:L109	arxiv-api
 wu2025stree	kv+spec	3	2025	STree: Speculative Tree Decoding for Hybrid State-Space Models	arXiv 2505.14969 (NeurIPS 2025 per search listing)	arxiv:2505.14969	R03:L196;R04:L90;R04:L166;R08:L130	arxiv-api
 wang2026adversarial	kv+spec	3	2026	Adversarial Prompts for Acceptance Collapse in Speculative Decoding	arXiv cs.CR	arxiv:2607.21804	R01:L64;R05:L187;R06:L112	arxiv-api
@@ -279,8 +274,10 @@ carlini2024remote	kv+spec	2	2024	Remote Timing Attacks on Efficient Language Mod
 gu2025auditing	kv+spec	2	2025	Auditing Prompt Caching in Language Model APIs	ICML 2025 (arXiv 2502.07776)	arxiv:2502.07776	R01:L3;R05:L241	arxiv-api
 chu2025selective	kv+spec	2	2025	Selective KV-Cache Sharing to Mitigate Timing Side-Channels in LLM Inference	arXiv 2508.08438	arxiv:2508.08438	R01:L5;R05:L243	arxiv-api
 mcdonald2025whisper	kv+spec	2	2025	Whisper Leak: a side-channel attack on Large Language Models	arXiv 2511.03675	arxiv:2511.03675	R01:L15;R05:L186	arxiv-api
+ancucki2025inference	kv+spec	2	2025	Inference-Time Hyper-Scaling with KV Cache Compression	NeurIPS 2025	arxiv:2506.05345	R01:L50;R07:L3	arxiv-api
 devoto2025expected	kv+spec	2	2025	Expected Attention: KV Cache Compression by Estimating Attention from Future Queries Distribution	arXiv 2510.00636 (no venue on page)	arxiv:2510.00636	R01:L53;R07:L1	arxiv-api
 wei2025equinox	kv+spec	2	2025	Equinox: Holistic Fair Scheduling in Serving Large Language Models	arXiv cs.DC	arxiv:2508.16646	R01:L79;R08:L297	arxiv-api
+openai2025model	kv+spec	2	2025	gpt-oss-120b & gpt-oss-20b Model Card	arXiv 2508.10925 (OpenAI)	arxiv:2508.10925	R03:L193;R07:L48	arxiv-api
 yildirim2025specmemo	kv+spec	2	2025	SpecMemo: Speculative Decoding is in Your Pocket	arXiv 2506.01986	arxiv:2506.01986	R03:L198;R05:L66	arxiv-api
 pennas2026cachesolidarity	kv+spec	2	2026	CacheSolidarity: Preventing Prefix Caching Side Channels in Multi-Tenant LLM Serving Systems	arXiv 2603.10726	arxiv:2603.10726	R01:L7;R05:L288	arxiv-api
 addagada2026governing	kv+spec	2	2026	Governing the KV Cache: Preventing Timing Side-Channel Leakage in Multi-Tenant LLM Inference	arXiv 2608.09225	arxiv:2608.09225	R01:L8;R05:L195	arxiv-api
@@ -293,6 +290,7 @@ kim2026tangram	kv+spec	2	2026	Tangram: Unlocking Non-Uniform KV Cache Compressio
 bali2026token	kv+spec	2	2026	Token Latency Fairness: Performance Isolation for Multi-Tenant LLM Serving	arXiv	arxiv:2609.18112	R01:L226;R05:L266	arxiv-api
 liu2024turbospec	spec	4	2024	TurboSpec: Closed-loop Speculation Control System for Optimizing LLM Serving Goodput	arXiv	arxiv:2406.14066	R04:L24;R04:L31;R04:L32;R05:L121;R05:L169;R06:L40;R08:L50	arxiv-api
 liu2025speculative	spec	4	2025	Speculative Decoding: Performance or Illusion?	arXiv preprint (v2 Mar 2026; MLSys 2026 per search, venue not on abs page)	arxiv:2601.11580	R04:L33;R04:L125;R04:L162;R05:L62;R05:L135;R06:L46;R06:L213;R08:L20;R08:L172	arxiv-api
+li2025adaserve	spec	4	2025	AdaServe: Accelerating Multi-SLO LLM Serving with SLO-Customized Speculative Decoding	EuroSys 2026	arxiv:2501.12162	R04:L36;R05:L69;R05:L211;R06:L43;R08:L52	arxiv-api
 huang2025adaspec	spec	4	2025	AdaSpec: Adaptive Speculative Decoding for Fast, SLO-Aware Large Language Model Serving	arXiv preprint (v2 Jan 2026)	arxiv:2503.05096	R04:L37;R04:L106;R05:L265;R06:L44;R08:L58	arxiv-api
 li2025nightjar	spec	4	2025	Nightjar: Dynamic Adaptive Speculative Decoding for Large Language Models Serving	arXiv preprint (v5 Jun 2026)	arxiv:2512.22420	R04:L42;R04:L61;R04:L105;R04:L202;R04:L203;R05:L61;R05:L103;R05:L130;R05:L168;R06:L45;R06:L181;R06:L289;R08:L26	arxiv-api
 saxena2025utility	spec	4	2025	Utility-Driven Speculative Decoding for Mixture-of-Experts	arXiv 2506.20675	arxiv:2506.20675	R04:L180;R04:L259;R05:L161;R06:L118;R08:L17;R08:L62	arxiv-api
@@ -315,8 +313,7 @@ zhang2025correctness	spec	3	2025	Correctness Forensics for Batch Speculative Dec
 zhang2025swiftspec	spec	3	2025	SwiftSpec: Ultra-Low Latency LLM Decoding by Scaling Asynchronous Speculative Decoding	arXiv preprint (cs.DC)	arxiv:2506.11309	R05:L1;R05:L2;R05:L78;R06:L63;R06:L90;R06:L125;R08:L19;R08:L57	arxiv-api
 lv2025duodecoding	spec	3	2025	DuoDecoding: Hardware-aware Heterogeneous Speculative Decoding with Dynamic Multi-Sequence Drafting	arXiv preprint	arxiv:2503.00784	R05:L13;R06:L154;R08:L60	arxiv-api
 bhendawade2025mirror	spec	3	2025	Mirror Speculative Decoding: Breaking the Serial Barrier in LLM Inference	arXiv preprint	arxiv:2510.13161	R05:L14;R06:L153;R08:L75	arxiv-api
-tang2025efficient	spec	3	2025	Efficient Speculative Decoding for Llama at Scale: Challenges and Solutions	arXiv 2508.08192	arxiv:2508.08192	R05:L65;R05:L172;R06:L73;R08:L67	arxiv-api
-li2025adaserve	spec	3	2025	AdaServe: Accelerating Multi-SLO LLM Serving with SLO-Customized Speculative Decoding	arXiv 2501.12162v2	arxiv:2501.12162	R05:L69;R05:L211;R06:L43;R08:L52	arxiv-api
+tang2025efficient	spec	3	2025	Efficient Speculative Decoding for Llama at Scale: Challenges and Solutions	arXiv 2508.08192	arxiv:2508.08192	R05:L65;R05:L172;R06:L73;R08:L67;R08:L175	arxiv-api
 agrawal2025evaluating	spec	3	2025	On Evaluating Performance of LLM Inference Serving Systems	arXiv	arxiv:2507.09019	R05:L177;R06:L288;R08:L174	arxiv-api
 chen2026dflash	spec	3	2026	DFlash: Block Diffusion for Flash Speculative Decoding	arXiv	arxiv:2602.06036	R04:L16;R04:L193;R04:L232;R05:L226;R08:L12	arxiv-api
 hu2026echo	spec	3	2026	ECHO: Elastic Speculative Decoding with Sparse Gating for High-Concurrency Scenarios	arXiv preprint (v2 May 2026)	arxiv:2604.09603	R04:L48;R05:L70;R06:L64	arxiv-api
@@ -332,6 +329,7 @@ kumar2026speculative	spec	3	2026	Speculative Speculative Decoding	ICLR 2026	arxi
 zhang2026heteroreason	spec	3	2026	HeteroReason: Heterogeneous FPGA-GPU Acceleration for Disaggregated Speculative Reasoning	arXiv preprint (cs.AR)	arxiv:2609.28717	R05:L15;R05:L84;R06:L172;R08:L117	arxiv-api
 vankov2026xshare	spec	3	2026	XShare: Collaborative in-Batch Expert Sharing for Faster MoE Inference	arXiv	arxiv:2602.07265	R05:L165;R06:L292;R08:L72	arxiv-api
 he2026starsd	spec	3	2026	StarSD: One-for-Many Speculative Decoding	arXiv preprint	arxiv:2601.21622	R05:L233;R06:L173;R08:L66	arxiv-api
+leviathan2022fast	spec	2	2022	Fast Inference from Transformers via Speculative Decoding	ICML 2023 (Oral)	arxiv:2211.17192	R04:L1;R07:L15	arxiv-api
 miao2023specinfer	spec	2	2023	SpecInfer: Accelerating Generative Large Language Model Serving with Tree-based Speculative Inference and Verification	ASPLOS'24	arxiv:2305.09781	R04:L2;R08:L53	arxiv-api
 zhang2023draft	spec	2	2023	Draft & Verify: Lossless Large Language Model Acceleration via Self-Speculative Decoding	ACL 2024	arxiv:2309.08168	R04:L15;R08:L104	arxiv-api
 he2023rest	spec	2	2023	REST: Retrieval-Based Speculative Decoding	NAACL 2024	arxiv:2311.08252	R04:L111;R08:L101	arxiv-api
@@ -348,9 +346,9 @@ chen2024sequoia	spec	2	2024	Sequoia: Scalable, Robust, and Hardware-aware Specul
 li2025semi	spec	2	2025	Semi-Clairvoyant Scheduling of Speculative Decoding Requests to Minimize LLM Inference Latency	arXiv preprint	arxiv:2505.17074	R04:L49;R05:L179	arxiv-api
 zhang2025fastgrpo	spec	2	2025	FastGRPO: Accelerating Policy Optimization via Concurrency-aware Speculative Decoding and Online Draft Learning	arXiv preprint (ICLR 2026 per search)	arxiv:2509.21792	R04:L51;R05:L117	arxiv-api
 he2025history	spec	2	2025	History Rhymes: Accelerating LLM Reinforcement Learning with RhymeRL	arXiv preprint (ASPLOS 26 per search, not on abs page)	arxiv:2508.18588	R04:L54;R05:L118	arxiv-api
-fu2025scaling	spec	2	2025	Scaling Speculative Decoding with Lookahead Reasoning	arXiv 2506.19830	arxiv:2506.19830	R04:L185;R08:L115	arxiv-api
+fu2025scaling	spec	2	2025	Scaling Speculative Decoding with Lookahead Reasoning	arXiv 2506.19830	arxiv:2506.19830	R04:L185;R08:L115;R08:L329	arxiv-api
 ye2025speculative	spec	2	2025	Speculative Actions: A Lossless Framework for Faster Agentic Systems	arXiv 2510.04371 (ICLR 2026 per search listing)	arxiv:2510.04371	R04:L191;R05:L85	arxiv-api
-zhao2025accelerating	spec	2	2025	Accelerating Large-Scale Reasoning Model Inference with Sparse Self-Speculative Decoding	arXiv 2512.01278	arxiv:2512.01278	R04:L200;R08:L118;R08:L331	arxiv-api
+zhao2025accelerating	spec	2	2025	Accelerating Large-Scale Reasoning Model Inference with Sparse Self-Speculative Decoding	arXiv 2512.01278	arxiv:2512.01278	R04:L200;R08:L118;R08:L260;R08:L331	arxiv-api
 yang2025longspec	spec	2	2025	LongSpec: Long-Context Lossless Speculative Decoding with Efficient Drafting and Verification	arXiv 2502.17421v2 (ICML-format)	arxiv:2502.17421	R04:L221;R08:L14;R08:L112	arxiv-api
 ramakrishnan2025omnidraft	spec	2	2025	OmniDraft: A Cross-vocabulary, Online Adaptive Drafter for On-device Speculative Decoding	arXiv 2507.02659v3	arxiv:2507.02659	R04:L238;R05:L215	arxiv-api
 park2025specedge	spec	2	2025	SpecEdge: Scalable Edge-Assisted Serving Framework for Interactive LLMs	NeurIPS 2025 (arXiv page lists none)	arxiv:2505.17052	R05:L8;R05:L132;R08:L59	arxiv-api
@@ -374,6 +372,7 @@ ghantasala2026treewy	spec	2	2026	TreeWY: Speculative Verification for Gated Delt
 lee2026agspec	spec	2	2026	AgSpec: Pushing the Limits of Retrieval-Based Speculative Decoding in Coding Agent Pipelines	arXiv 2610.01108	arxiv:2610.01108	R04:L190;R08:L128	arxiv-api
 kim2026memspec	spec	2	2026	MemSpec: Memory-Aware Runtime for Adaptive Draft Scheduling in Speculative Decoding on Edge Devices	Proc. ACM LCTES 2026 (arXiv 2608.10362)	arxiv:2608.10362	R04:L197;R06:L211	arxiv-api
 zhao2026continuous	spec	2	2026	Continuous Discovery of Vulnerabilities in LLM Serving Systems with Fuzzing	arXiv 2605.11202v1 (under double-blind review)	arxiv:2605.11202	R04:L249;R06:L116	arxiv-api
+gond2026enabling	spec	2	2026	LLM-42: Enabling Determinism in LLM Inference with Verified Speculation	arXiv 2601.17768v1	arxiv:2601.17768	R04:L257;R07:L19	arxiv-api
 gu2026ekka	spec	2	2026	Ekka: Automated Diagnosis of Silent Errors in LLM Inference	arXiv preprint 2606.04594	arxiv:2606.04594	R04:L291;R06:L280	arxiv-api
 kumar2026streamserve	spec	2	2026	StreamServe: Adaptive Speculative Flows for Low-Latency Disaggregated LLM Serving	arXiv preprint 2604.09562	arxiv:2604.09562	R04:L296;R05:L38	arxiv-api
 lyu2026speculation	spec	2	2026	Speculation at a Distance: Where Edge-Cloud Speculative Decoding Actually Pays Off	arXiv preprint (cs.DC)	arxiv:2606.25091	R05:L9;R06:L212	arxiv-api
@@ -382,12 +381,14 @@ liu2026when3	spec	2	2026	When Parallel Drafter Meets Parallel Speculative Decodi
 zhou2026treespark	spec	2	2026	TreeSpark: Calibrated, Load-Adaptive Draft Trees for Semi-Autoregressive Speculative Decoding	arXiv 2609.22098	arxiv:2609.22098	R05:L71;R06:L65	arxiv-api
 ziashahabi2026aspire	spec	2	2026	ASPIRE: Asynchronous Batched Self-Speculative Decoding for Long-Context LLM Inference	COLM 2026 (arXiv 2609.17943)	arxiv:2609.17943	R05:L80;R08:L119	arxiv-api
 iso2026accelerating	spec	2	2026	Accelerating RL Post-Training Rollouts via System-Integrated Speculative Decoding	arXiv 2604.26779	arxiv:2604.26779	R05:L134;R06:L10	arxiv-api
+kim2026efficientrollout	spec	2	2026	EfficientRollout: System-Aware Self-Speculative Decoding for RL Rollouts	arXiv 2606.18967 (NeurIPS 2026 link on page)	arxiv:2606.18967	R06:L13;R08:L126	arxiv-api
+ranjan2026speculative	spec	2	2026	Why Speculative Decoding Works Better Than Predicted on Sparse MoE Models	NeurIPS 2026 poster	arxiv:2610.38981	R06:L123;R08:L240	arxiv-api
+yemets2026evaluating	spec	2	2026	Evaluating the Applicability of LLM Inference Optimizations on Apple Silicon	NeurIPS 2026 workshop SLM-Agents	arxiv:2610.31479	R06:L175;R08:L255	arxiv-api
 	spec	1		Disaggregated Speculative Decoding and Fused Kernels (SwiftSpec, ACM)	ACM DL (search snippet said ASPLOS '26)	https://dl.acm.org/doi/pdf/10.1145/3779212.3790246	R05:L42	UNCHECKED
 	spec	1		approximate DMR mixed-precision (IEICE ken 20240301Jcb7)	IEICE	https://ken.ieice.org/ken/paper/20240301Jcb7/eng/	R06:L297	UNCHECKED
 	spec	1	2011	Efficient Testing of Recovery Code Using Fault Injection	ACM Transactions on Computer Systems 29(4), Article 11	https://dslab.epfl.ch/pubs/faultInjection.pdf	R04:L276	UNCHECKED
 	spec	1	2017	Understanding Error Propagation in Deep Learning Neural Network (DNN) Accelerators and Applications	SC17	https://blogs.ubc.ca/karthik/files/2017/12/DNN-SC17.pdf	R06:L224	UNCHECKED
 	spec	1	2018	Finding Crash-Consistency Bugs with Bounded Black-Box Crash Testing	OSDI '18	https://www.usenix.org/conference/osdi18/presentation/mohan	R04:L265	UNCHECKED
-leviathan2022fast	spec	1	2022	Fast Inference from Transformers via Speculative Decoding	ICML 2023 (Oral)	arxiv:2211.17192	R04:L1	arxiv-api
 	spec	1	2022	Remote Memory-Deduplication Attacks	NDSS Symposium 2022	https://www.ndss-symposium.org/ndss-paper/auto-draft-235/	R05:L275	UNCHECKED
 xia2022speculative	spec	1	2022	Speculative Decoding: Exploiting Speculative Execution for Accelerating Seq2seq Generation	arXiv	arxiv:2203.16487	R06:L209	arxiv-api
 chen2023cascade	spec	1	2023	Cascade Speculative Drafting for Even Faster LLM Inference	NeurIPS 2024 (arXiv 2312.11462)	arxiv:2312.11462	R05:L81	arxiv-api
@@ -395,7 +396,6 @@ liu2023cachegen	spec	1	2023	CacheGen: KV Cache Compression and Streaming for Fas
 miao2023spotserve	spec	1	2023	SpotServe: Serving Generative Large Language Models on Preemptible Instances	ASPLOS 2024 (per arXiv comments)	arxiv:2311.15566	R06:L144	arxiv-api
 patel2023polca	spec	1	2023	POLCA: Power Oversubscription in LLM Cloud Providers	arXiv	arxiv:2308.12908	R06:L193	arxiv-api
 team2023gemini	spec	1	2023	Gemini: A Family of Highly Capable Multimodal Models	arXiv 2312.11805	arxiv:2312.11805	R06:L222	arxiv-api
-	spec	1	2023	Fast Inference from Transformers via Speculative Decoding	ICML	https://proceedings.mlr.press/v202/leviathan23a/leviathan23a.pdf	R07:L15	UNCHECKED
 chen2023accelerating	spec	1	2023	Accelerating Large Language Model Decoding with Speculative Sampling	arXiv	arxiv:2302.01318	R07:L16	arxiv-api
 zhou2023distillspec	spec	1	2023	DistillSpec: Improving Speculative Decoding via Knowledge Distillation	arXiv	arxiv:2310.08461	R08:L9	arxiv-api
 	spec	1	2024	Snakes and Ladders: Accelerating SSM Inference with Speculative Decoding	NeurIPS 2024 ENLSP-IV workshop	https://neurips.cc/virtual/2024/106435	R04:L26	UNCHECKED
@@ -465,20 +465,15 @@ fernandez2025energy	spec	1	2025	Energy Considerations of Large Language Model In
 park2025energy	spec	1	2025	Energy-Efficient Wireless LLM Inference via Uncertainty and Importance-Aware Speculative Decoding	arXiv	arxiv:2508.12590	R06:L214	arxiv-api
 zhang2025speculative	spec	1	2025	Speculative Decoding Meets Quantization: Compatibility Evaluation and Hierarchical Framework Design	arXiv 2505.22179	arxiv:2505.22179	R06:L264	arxiv-api
 ye2025agft	spec	1	2025	AGFT: An Adaptive GPU Frequency Tuner for Real-Time LLM Inference Optimization	arXiv	arxiv:2508.01744	R06:L284	arxiv-api
-	spec	1	2025	Inference-Time Hyper-Scaling with KV Cache Compression	NeurIPS	https://proceedings.neurips.cc/paper_files/paper/2025/file/0d781fa5f639bf2caf728a68e9678362-Paper-Conference.pdf	R07:L3	UNCHECKED
 	spec	1	2025	KV Prediction for Improved Time to First Token	SCOPE at ICLR	https://openreview.net/pdf?id=Bni1wy49vY	R07:L4	UNCHECKED
 zandieh2025turboquant	spec	1	2025	TurboQuant: Online Vector Quantization with Near-optimal Distortion Rate	arXiv v1	arxiv:2504.19874	R07:L5	arxiv-api
-	spec	1	2025	SCBench: A KV Cache-Centric Analysis of Long-Context Methods	ICLR	https://proceedings.iclr.cc/paper_files/paper/2025/file/a540b17fb2295c736d5afd6c507acf66-Paper-Conference.pdf	R07:L14	UNCHECKED
 ye2025flashinfer	spec	1	2025	FlashInfer: Efficient and Customizable Attention Engine for LLM Inference Serving	arXiv	arxiv:2501.01005	R07:L27	arxiv-api
-	spec	1	2025	POD-Attention: Unlocking Full Prefill-Decode Overlap for Faster LLM Inference	ASPLOS	https://www.microsoft.com/en-us/research/wp-content/uploads/2025/03/POD-Attention-ASPLOS25.pdf	R07:L30	UNCHECKED
-	spec	1	2025	gpt-oss-120b & gpt-oss-20b Model Card	OpenAI model card	https://cdn.openai.com/pdf/419b6906-9da6-406c-a19d-1bb078ac7637/oai_gpt-oss_model_card.pdf	R07:L48	UNCHECKED
 an2025pard	spec	1	2025	PARD: Accelerating LLM Inference with Low-Cost PARallel Draft Model Adaptation	arXiv	arxiv:2504.18583	R08:L10	arxiv-api
 yang2025speculative	spec	1	2025	Speculative Thinking: Enhancing Small-Model Reasoning with Large Model Guidance at Inference Time	arXiv	arxiv:2504.12329	R08:L114	arxiv-api
 tan2025specpv	spec	1	2025	SpecPV: Improving Self-Speculative Decoding for Long-Context Generation via Partial Verification	arXiv	arxiv:2512.02337	R08:L120	arxiv-api
 liu2025batched	spec	1	2025	Batched Early-Exit LLM Inference Done Right with DREX	arXiv	arxiv:2512.15705	R08:L137	arxiv-api
 chen2025clasp	spec	1	2025	CLaSp: In-Context Layer Skip for Self-Speculative Decoding	ACL 2025 (per arXiv comment)	arxiv:2505.24196	R08:L138	arxiv-api
 georganas2025specqd	spec	1	2025	ML-SpecQD: Multi-Level Speculative Decoding with Quantized Drafts	arXiv	arxiv:2503.13565	R08:L140	arxiv-api
-	spec	1	2025	Efficient Speculative Decoding for Llama at Scale: Challenges and Solutions	Meta AI research publication (arXiv)	https://ai.meta.com/research/publications/efficient-speculative-decoding-for-llama-at-scale-challenges-and-solutions/	R08:L175	UNCHECKED
 	spec	1	2025	Efficient MoE Serving in the Memory-Bound Regime: Balance Activated Experts, Not Tokens	arXiv	https://doi.org/10.48550/arxiv.2512.09277	R08:L243	UNCHECKED
 nair2025matryoshka	spec	1	2025	Matryoshka Quantization	arXiv	arxiv:2502.06786	R08:L254	arxiv-api
 kumar2025hispec	spec	1	2025	HiSpec: Hierarchical Speculative Decoding for LLMs	arXiv	arxiv:2510.01336	R08:L261	arxiv-api
@@ -486,9 +481,7 @@ mohri2025fast	spec	1	2025	Fast Inference via Hierarchical Speculative Decoding	a
 greenewald2025activated	spec	1	2025	Activated LoRA: Fine-tuned LLMs for Intrinsics	arXiv	arxiv:2504.12397	R08:L280	arxiv-api
 li2025efficient	spec	1	2025	Efficient Multi-Adapter LLM Serving via Cross-Model KV-Cache Reuse with Activated LoRA	arXiv	arxiv:2512.17910	R08:L281	arxiv-api
 sandler2025disparate	spec	1	2025	The Disparate Impacts of Speculative Decoding	arXiv	arxiv:2510.02128	R08:L299	arxiv-api
-	spec	1	2025	Scaling Speculative Decoding with Lookahead Reasoning	NeurIPS 2025	https://proceedings.neurips.cc/paper_files/paper/2025/file/fb65f4aed3027871f349dbc91cd27ae4-Paper-Conference.pdf	R08:L329	UNCHECKED
 hui2026eagle	spec	1	2026	P-EAGLE: Parallel-Drafting EAGLE with Scalable Training	arXiv	arxiv:2602.01469	R04:L18	arxiv-api
-	spec	1	2026	AdaServe: Accelerating Multi-SLO LLM Serving with SLO-Customized Speculative Decoding	EuroSys 2026	https://www.cs.cmu.edu/~zhihaoj2/papers/AdaServe_EuroSys26.pdf	R04:L36	UNCHECKED
 chang2026accelerating	spec	1	2026	SRT: Accelerating Reinforcement Learning via Speculative Rollout with Tree-Structured Cache	arXiv preprint	arxiv:2601.09083	R04:L57	arxiv-api
 yuan2026strong	spec	1	2026	Strong Drafts Need Compact Memories: Long-Context Speculative Decoding with Compressed KV Cache	arXiv 2608.30252	arxiv:2608.30252	R04:L94	arxiv-api
 liu2026when2	spec	1	2026	When Hidden States Drift: Can KV Caches Rescue Long-Range Speculative Decoding?	arXiv 2604.26412	arxiv:2604.26412	R04:L95	arxiv-api
@@ -497,7 +490,6 @@ liu2026sparse	spec	1	2026	A Sparse Glimpse of the Whole: Train-Free Self-Specula
 huang2026enabling	spec	1	2026	S2-MoE: Enabling Efficient Self-Speculative Decoding for Mixture-of-Experts on Edge Devices	arXiv 2608.15018	arxiv:2608.15018	R04:L183	arxiv-api
 	spec	1	2026	Transactional KV Caching for Speculative Decoding under Paged KV Memory (TransKV)	TechRxiv	https://www.techrxiv.org/doi/pdf/10.36227/techrxiv.177101038.80960856/v1	R04:L212	UNCHECKED
 	spec	1	2026	MorphCloud-LLM: Elastic Spot-Instance-Aware LLM Serving with Transparent Preemption Recovery and Speculative Decoding Continuity	Electronics (MDPI) 15(17):3865	https://www.mdpi.com/2079-9292/15/17/3865	R04:L235	UNCHECKED
-gond2026enabling	spec	1	2026	LLM-42: Enabling Determinism in LLM Inference with Verified Speculation	arXiv 2601.17768v1	arxiv:2601.17768	R04:L257	arxiv-api
 eldenk2026attention	spec	1	2026	Attention Drift: What Autoregressive Speculative Decoding Models Learn	arXiv 2605.09992	arxiv:2605.09992	R04:L272	arxiv-api
 kumar2026test	spec	1	2026	Test-Time Speculation	arXiv 2605.09329	arxiv:2605.09329	R04:L273	arxiv-api
 he2026budgetdraft	spec	1	2026	BudgetDraft: Acceptance-Aware Multi-View Training for Sparse-KV Speculative Decoding	arXiv preprint 2606.00144	arxiv:2606.00144	R04:L294	arxiv-api
@@ -524,7 +516,6 @@ jones2026speedbumps	spec	1	2026	Speedbumps: Rejection Attacks on Speculative Dec
 javat2026accepted	spec	1	2026	Accepted Prefixes Are Not All You Need: A Negative Result on PEFT-Based Block-Diffusion Drafting	arXiv 2607.12422	arxiv:2607.12422	R05:L259	arxiv-api
 parij2026cascadia	spec	1	2026	Cascadia: A Control-Plane-Free Alternative to Hyperconverged AI Infrastructure	arXiv 2609.38697	arxiv:2609.38697	R05:L264	arxiv-api
 mohite2026fusionml	spec	1	2026	FusionML: Prefill, Not Decode - Mechanism and Boundaries of CPU+GPU Co-Execution on Unified-Memory Apple Silicon	arXiv 2607.22785	arxiv:2607.22785	R05:L267	arxiv-api
-	spec	1	2026	EfficientRollout: System-Aware Self-Speculative Decoding for RL Rollouts	arXiv 2606.18967 (NeurIPS 2026 link on page)	https://www.alphaxiv.org/abs/2606.18967	R06:L13	UNCHECKED
 qian2026when	spec	1	2026	When Drafts Evolve: Speculative Decoding Meets Online Learning	arXiv 2603.12617 (comments: ICML 2026)	arxiv:2603.12617	R06:L15	arxiv-api
 atinafu2026improving	spec	1	2026	Improving LLM Performance Through Black-Box Online Tuning: A Case for Adding System Specs to Factsheets for Trusted AI	arXiv 2603.11340	arxiv:2603.11340	R06:L42	arxiv-api
 	spec	1	2026	Adaptive Resource Allocation for Low-Latency LLM Serving (RIKEN AIP AI Computing Team poster)	RIKEN AIP symposium poster (FY2025, file dated 20260313)	https://aip.riken.jp/uploads/20260313symposium_38_poster.pdf	R06:L47	UNCHECKED
@@ -532,7 +523,6 @@ huang2026errors	spec	1	2026	Not All Errors Are Equal: A Systematic Study of Erro
 napolean2026syndrome	spec	1	2026	Syndrome Decoding for Silent Data Corruption in Quantized Integer GPU Arithmetic	arXiv 2609.19743 (cs.DC)	arxiv:2609.19743	R06:L105	arxiv-api
 	spec	1	2026	FailSafe: High-performance Resilient Serving	MLSys 2026 (per search)	https://mast.stanford.edu/pubs/failsafe	R06:L117	UNCHECKED
 amankulov2026limits	spec	1	2026	The Limits of Speculation: Bounding Speculative Decoding in Mixture-of-Experts	arXiv 2609.22156	arxiv:2609.22156	R06:L119	arxiv-api
-	spec	1	2026	Why Speculative Decoding Works Better Than Predicted on Sparse MoE Models	NeurIPS 2026 poster	https://neurips.cc/virtual/2026/poster/150811	R06:L123	UNCHECKED
 	spec	1	2026	Approaching the Acceptance-Limited Ideal Speedup: Speculative Decoding on Tenstorrent Galaxy	NeurIPS 2026 workshop poster	https://neurips.cc/virtual/2026/162423	R06:L127	UNCHECKED
 jeong2026shuntserve	spec	1	2026	ShuntServe: Cost-Efficient LLM Serving on Heterogeneous Spot GPU Clusters	arXiv 2606.18600	arxiv:2606.18600	R06:L145	arxiv-api
 zhang2026pipelined	spec	1	2026	A Pipelined Collaborative Speculative Decoding Framework for Efficient Edge-Cloud LLM Inference	arXiv 2603.19133	arxiv:2603.19133	R06:L146	arxiv-api
@@ -541,7 +531,6 @@ pan2026trajectory	spec	1	2026	Trajectory-Level Speculative Decoding for Diffusio
 zirui2026ahasd	spec	1	2026	AHASD: Asynchronous Heterogeneous Architecture for LLM Adaptive Drafting Speculative Decoding on Mobile Devices	arXiv 2604.25326 (DAC 2026)	arxiv:2604.25326	R06:L159	arxiv-api
 yang2026pelm	spec	1	2026	PELM: Power Efficient On-Device LLM Inference with Speculative Decoding and Dynamic Voltage Frequency Scaling	arXiv 2609.09662 (SenSys 2026)	arxiv:2609.09662	R06:L160;R06:L189;R06:L282	arxiv-api
 tombesi2026spectra	spec	1	2026	SPECTRA: Adaptive Execution of Speculative Decoding on a Runtime-Reconfigurable Tiled Architecture	arXiv 2609.24847 (ICCAD 2026)	arxiv:2609.24847	R06:L167	arxiv-api
-	spec	1	2026	Evaluating the Applicability of LLM Inference Optimizations on Apple Silicon	NeurIPS 2026 workshop SLM-Agents	https://neurips.cc/virtual/2026/171267	R06:L175	UNCHECKED
 kumaresan2026orion	spec	1	2026	Orion: Characterizing and Programming Apple's Neural Engine for LLM Training and Inference	arXiv 2603.06728	arxiv:2603.06728	R06:L177	arxiv-api
 dai2026accelerating	spec	1	2026	Accelerating OpenPangu Inference on NPU via Speculative Decoding	arXiv 2603.03383	arxiv:2603.03383	R06:L184	arxiv-api
 bryngelson2026apple	spec	1	2026	Apple Neural Engine: Architecture, Programming, and Performance	arXiv 2606.22283 (v2 Oct 2026)	arxiv:2606.22283	R06:L185	arxiv-api
@@ -571,7 +560,6 @@ wang2026actkv	spec	1	2026	ActKV: Efficient LLM Agents through Action-Guided KV C
 	spec	1	2026	Constrained Decoding Can Reverse Which Inputs Look Uncertain	UncertaiNLP	https://aclanthology.org/2026.uncertainlp-main.26/	R07:L8	UNCHECKED
 wang2026metakv	spec	1	2026	MetaKV: Adaptive KV Cache Compression for Constrained LLM Inference	arXiv	arxiv:2609.07966	R07:L13	arxiv-api
 williams2026speculative	spec	1	2026	Speculative Decoding with a Speculative Vocabulary	arXiv v1	arxiv:2602.13836	R07:L18	arxiv-api
-	spec	1	2026	LLM-42: Enabling Determinism in LLM Inference with Verified Speculation	Microsoft Research author copy	https://www.microsoft.com/en-us/research/wp-content/uploads/2026/03/2601.17768v2.pdf	R07:L19	UNCHECKED
 su2026factorspec	spec	1	2026	FactorSpec: Serving Exact Relational Constraints as Speculative Drafts	arXiv	arxiv:2611.02297	R07:L20	arxiv-api
 zadouri2026flashattention	spec	1	2026	FlashAttention-4: Algorithm and Kernel Pipelining Co-Design for Asymmetric Hardware Scaling	arXiv	arxiv:2603.05451	R07:L26	arxiv-api
 ahmed2026persistentkv	spec	1	2026	PersistentKV: Page-Aware Decode Scheduling for Long-Context LLM Serving on Commodity GPUs	arXiv	arxiv:2606.26666	R07:L32	arxiv-api
@@ -587,8 +575,7 @@ zhang2026blockpilot	spec	1	2026	BlockPilot: Instance-Adaptive Policy Learning fo
 liang2026acceptmoe	spec	1	2026	AcceptMoE: Commitment-Weighted Self-Sizing Verifier Expert Sets for Efficient MoE Speculative Decoding	arXiv	arxiv:2608.02989	R08:L64	arxiv-api
 ou2026callo	spec	1	2026	Callo: Serving Cache-Miss Requests with Speculative Decoding on Invalidated KV under Prefill-Decode Disaggregation	arXiv	arxiv:2611.18459	R08:L65	arxiv-api
 rajput2026shared	spec	1	2026	Shared-Prefix KV Reuse Across Standard LoRA Adapters: Quality and Serving Tradeoffs	arXiv	arxiv:2609.17109	R08:L76	arxiv-api
-liu2026confspec	spec	1	2026	ConfSpec: Efficient Step-Level Speculative Reasoning via Confidence-Gated Verification	arXiv	arxiv:2602.18447	R08:L116	arxiv-api
-kim2026efficientrollout	spec	1	2026	EfficientRollout: System-Aware Self-Speculative Decoding for RL Rollouts	NeurIPS 2026 (per arXiv comment)	arxiv:2606.18967	R08:L126	arxiv-api
+liu2026confspec	spec	1	2026	ConfSpec: Efficient Step-Level Speculative Reasoning via Confidence-Gated Verification	arXiv	arxiv:2602.18447	R08:L116;R08:L295	arxiv-api
 song2026specmem	spec	1	2026	SPECMEM: Accelerating Agentic Tool Calling via Live Memory Management	Findings of EACL 2027 (per arXiv comment)	arxiv:2610.31840	R08:L129	arxiv-api
 wang2026specla	spec	1	2026	SpecLA: Efficient Speculative Decoding for Linear-Attention Models	arXiv	arxiv:2607.16673	R08:L131	arxiv-api
 wang2026hybridspec	spec	1	2026	HybridSpec: Throughput-Aware Speculative Decoding for Hybrid GDN-MoE Models	arXiv	arxiv:2611.04055	R08:L132	arxiv-api
@@ -601,9 +588,8 @@ yildirim2026specsearch	spec	1	2026	SpecSearch: Towards Hardware-Aware Efficient 
 wei2026reciprocal	spec	1	2026	Reciprocal Guidance: Orchestrating Draft and Verify Budgets for Advancing the Diffusion-AR Self-Speculation Frontier	arXiv	arxiv:2609.34388	R08:L201	arxiv-api
 liu2026adaptive	spec	1	2026	D-cut: Adaptive Verification Depth Pruning for Batched Speculative Decoding	arXiv	arxiv:2607.14647	R08:L202	arxiv-api
 gupta2026memory	spec	1	2026	Memory-Efficient Speculative Decoding with Quantized Draft KV Cache	arXiv	arxiv:2611.20565	R08:L210	arxiv-api
-alazhar2026adaptive	spec	1	2026	Adaptive DHiSparse: Speculative Decoding over a Load-Adaptive KV Hierarchy	arXiv	arxiv:2610.13708	R08:L211	arxiv-api
+alazhar2026adaptive	spec	1	2026	Adaptive DHiSparse: Speculative Decoding over a Load-Adaptive KV Hierarchy	arXiv	arxiv:2610.13708	R08:L211;R08:L265	arxiv-api
 bhansali2026specrouter	spec	1	2026	SpecRouter: Reusable Payoff Prediction for Cost-Aware Speculative Decoding	arXiv	arxiv:2612.00644	R08:L218	arxiv-api
-ranjan2026speculative	spec	1	2026	Why Speculative Decoding Works Better Than Predicted on Sparse MoE Models	arXiv	arxiv:2610.38981	R08:L240	arxiv-api
 	spec	1	2026	Speculative Decoding for Mixture-of-Experts Models: Expert Bytes, Kernel Bandwidth and the Best Draft Length	arXiv	https://doi.org/10.48550/arxiv.2610.34440	R08:L241	UNCHECKED
 choi2026rethinking	spec	1	2026	Rethinking Network Topologies for Cost-Effective Mixture-of-Experts LLM Serving	arXiv	arxiv:2605.00254	R08:L242	arxiv-api
 bambhaniya2026scaling	spec	1	2026	Scaling Multi-Node Mixture-of-Experts Inference Using Expert Activation Patterns	arXiv	arxiv:2604.23150	R08:L244	arxiv-api
@@ -611,16 +597,11 @@ yang2026bitnest	spec	1	2026	BitNest: Bit-Nested Speculative Decoding for Memory-
 kim2026spec	spec	1	2026	BS-Spec: BFP-Based Bit-Sharing for Self-Speculative LLM Decoding with LUT-Driven Mixed-Precision Acceleration	arXiv	arxiv:2610.22877	R08:L250	arxiv-api
 choi2026elmoe	spec	1	2026	ELMoE-3D: Leveraging Intrinsic Elasticity of MoE for Hybrid-Bonding-Enabled Self-Speculative Decoding in On-Premises Serving	arXiv	arxiv:2604.14626	R08:L251	arxiv-api
 	spec	1	2026	Any-Rate: Half-Bit Multi-Precision LLM Quantization with Coded Bit-Planes	arXiv	https://doi.org/10.48550/arxiv.2611.34402	R08:L252	UNCHECKED
-yemets2026evaluating	spec	1	2026	Evaluating the Applicability of LLM Inference Optimizations on Apple Silicon	arXiv	arxiv:2610.31479	R08:L255	arxiv-api
-	spec	1	2026	Accelerating Large-Scale Reasoning Model Inference: Self-Speculative Decoding with Sparse Attention (SparseSpec, MLSys version)	MLSys 2026 (per proceedings URL)	https://proceedings.mlsys.org/paper_files/paper/2026/file/66a026c0d17040889b50f0dfa650e5e0-Paper-Conference.pdf	R08:L260	UNCHECKED
 lee2026dustin	spec	1	2026	Dustin: Draft-Augmented Sparse Verification for Efficient Long-Context Generation with Speculative Decoding	arXiv	arxiv:2606.24957	R08:L263	arxiv-api
-	spec	1	2026	Adaptive DHiSparse: Speculative Decoding over a Load-Adaptive KV Hierarchy	arXiv	https://doi.org/10.48550/arxiv.2610.13708	R08:L265	UNCHECKED
 	spec	1	2026	ECHO: Early-layer Collaborative Hierarchical Orchestration with Bonus Logits in Speculative Decoding	EMNLP 2026 (per ACL Anthology URL)	https://aclanthology.org/2026.emnlp-main.177.pdf	R08:L268	UNCHECKED
 he2026fast	spec	1	2026	S$^3$R: Fast and Faithful RL Rollouts via Self-Sparse Speculative Decoding	arXiv	arxiv:2610.13202	R08:L269	arxiv-api
 loos2026cache	spec	1	2026	KV-Cache Patching: Tracing How and Where Fine-Tuned Behaviors Arise	arXiv	arxiv:2610.41480	R08:L284	arxiv-api
 jeong2026taming	spec	1	2026	Taming Speculative Search for Test-Time Scaling in LLM Serving	arXiv	arxiv:2609.39334	R08:L290	arxiv-api
-	spec	1	2026	Prism: Cost-Efficient Multi-LLM Serving via GPU Memory Ballooning	OSDI	https://www.usenix.org/system/files/osdi26-yu-shan.pdf	R08:L292	UNCHECKED
-	spec	1	2026	ConfSpec: Efficient Step-Level Speculative Reasoning via Confidence-Gated Verification (ACL 2026 version of L116)	ACL	https://aclanthology.org/2026.acl-long.1221.pdf	R08:L295	UNCHECKED
 xie2026spectre	spec	1	2026	SPECTRE: Hybrid Ordinary-Parallel Speculative Serving for Resource-Efficient LLM Inference	arXiv	arxiv:2605.08151	R08:L296	arxiv-api
 	spec	1	2026	Kairos: SLO-Aware Scheduling and a Benchmark for Multi-Tenant LLM Inference Serving under Bursty, Heterogeneous Load	ICERA	https://doi.org/10.1109/icera72709.2026.11666706	R08:L298	UNCHECKED
 	spec	1	2026	CrossServe: Cross-Layer Scheduling for SLO Optimization in Multi-Tenant LLM Serving	ICPP	https://dl.acm.org/doi/full/10.1145/3832810.3832859	R08:L301	UNCHECKED
