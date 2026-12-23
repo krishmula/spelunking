@@ -1,7 +1,7 @@
 # E06 Shared-prefix compression on recorded arrivals
 
 Candidate: foundation
-Status: initial sweep complete, held-out replication prepared
+Status: complete, parked
 
 ## Question
 
@@ -48,6 +48,8 @@ See replay.py. Supply a checkout of microsoft/Zipage at 3cf00ad547e5fe084fa640f4
 | Run | Trace requests | Completed |
 |---|---|---|
 | 20261122-011017-trace | 1 through 256 | 256 in all 24 scenarios |
+| 20261130-054834-trace | 6,001 through 6,256 (held-out) | 256 in all 24 scenarios |
+| 20261130-054849-trace | 6,001 through 6,256, lower load | 256 in all 12 scenarios |
 
 ## Result
 
@@ -60,6 +62,21 @@ For the first window, both service costs gave the same preemption counts through
 
 At 1,417 pages the modeled p95 TTFT stayed unchanged. Modeled p95 completion latency fell by 38 ms at 10 ms per decode step and by 30.5 ms at 5 ms per decode step. The abnormally long modeled queues reflect the assumed prefill rate. These are scheduler results under an assumed service clock.
 
+### Held-out window
+
+Both service costs gave the same counts. Deferral saved no preemption at any capacity and added none.
+
+| Capacity in pages | 514 | 611 | 733 | 977 | 1,465 | 12,661 |
+|---|---:|---:|---:|---:|---:|---:|
+| Immediate | 0 | 1 | 1 | 0 | 0 | 0 |
+| Deferred | 0 | 1 | 1 | 0 | 0 | 0 |
+
+Each preemption came after the last arrival, with 254 or 255 requests still outstanding. Modeled time spent serving requests was 100%. At 733 pages the deferred arm paused twice and then preempted anyway. Modeled p95 TTFT and completion latency rose by 1 ms there. The prediction of fewer than two saving capacities held.
+
+### Held-out window, lower load
+
+At 100,000 prefill tokens/s and 1 ms per decode step, neither arm preempted at any capacity and neither arm paused. Six requests were outstanding at the last arrival, and modeled time spent serving requests was 57% to 58%. Both arms gave identical p95 TTFT. The prediction that this run misses the advancement threshold held.
+
 ## Why
 
 At 1,417 pages, request 225 needed two new pages with one available. Immediate compression preempted request 254. Deferral let request 210 finish during the two-tick pause and all requests drained without preemption. At 591 and 709 pages, both pauses expired and the scheduler still preempted a request. IDs here are zero-based within the window.
@@ -67,3 +84,5 @@ At 1,417 pages, request 225 needed two new pages with one available. Immediate c
 ## Verdict
 
 The first window misses the prespecified two-capacity threshold. Park the CUDA timing run on this evidence.
+
+The held-out window saved a preemption at none of six capacities, and the lower-load run created no pressure at all. Across 12 capacities on two windows, bounded deferral saved one preemption. Park the idea. The one saving in the first window depended on an unrelated request happening to finish during the pause.

@@ -148,3 +148,9 @@ The expanded runner and instrumentation have not been implemented, and no expand
 **Surprise:** Saving a preemption survived the change from a scripted example to the Zipage scheduler on recorded arrivals, but only at one of six capacities. Both policies finished all 256 requests at both modeled service costs.
 
 **Decision (Codex, 2026-11-22):** Park the CUDA timing run. The first window missed the two-capacity threshold. Run a held-out window to check how much this depended on request mix. [E06](E06-prefix-deferral-trace/README.md)
+
+## E06 held-out and lower-load checks
+
+**Surprise:** None. On held-out requests 6,001 to 6,256, deferral saved a preemption at none of six capacities. At 733 pages it paused twice and then preempted anyway. With faster assumed service, neither arm came under pool pressure.
+
+**Decision (Claude, 2026-11-30):** Park bounded deferral of shared-prefix compression. Across 12 capacities on two windows, it saved one preemption, and that one depended on an unrelated request finishing during the pause. [E06](E06-prefix-deferral-trace/README.md)

@@ -1,0 +1,16 @@
+ts	phase	decision	why	evidence	result
+2026-12-02	scope	Open R09 on T-04 GPU underutilization	User asked for a research-gap run on GPU utilization	constraints.md	Open
+2026-12-02	scope	Select lenses L-04 L-06 L-10 L-11 L-17	User supplied no lenses; these cover temporal idle, phase/model co-location, fleet elasticity and power limits	constraints.md	Recorded before candidate generation
+2026-12-02	scope	Inference serving only; training as baseline source	Project engine is vLLM; prior records are inference	constraints.md	Recorded
+2026-12-02	pass1	KILL C1	Async already supports structured outputs and EAGLE [L63 L64]; batch-1 idle 2.6% [L66]; oracle on host idle below margin	frontier/p1-c1c3.tsv	KILL; survivor folded into C2'
+2026-12-02	pass1	Reformulate C2 as C2'	Oracle for kernel-boundary removal at batch 8-32 on NVIDIA dense model unmeasured; AMD evidence says gain vanishes [L72]	candidates.md C2'	Open
+2026-12-02	pass1	Narrow C3 to C3'	No opened comparison with overlap scheduling on; MuxWise tuned chunk budget [L16]	candidates.md C3'	Open
+2026-12-02	pass1	KILL C4	ConServe, Echo, OmniServe, HyGen do per-step offline admission [L28 L80 L81 L26]	frontier/p1-c4c8.tsv	KILL
+2026-12-02	pass1	KILL C5	SpotGPU [L42], shadow engines and 0.27 s wake [L88 L90]	frontier/p1-c4c8.tsv	KILL
+2026-12-02	pass1	KILL C6	OpScale compares signals head to head with oracle gap [L95]; PACO vs clairvoyant [L94]	frontier/p1-c4c8.tsv	KILL
+2026-12-02	pass1	KILL C7	Iteration DVFS published [L104 L105]; static lock gets most [L102 L103]	frontier/p1-c4c8.tsv	KILL
+2026-12-02	pass1	KILL C8	JigSLO pairs complementary instances [L106]	frontier/p1-c4c8.tsv	KILL
+2026-12-02	pass2	Run panel without codex:gpt-6.1-sol and cursor:grok-4.7	codex child failed: codex-code-mode-host not found; cursor provider disabled in T3	orchestrator_capabilities; codex task result	Panel = claude-fable-5-1, claude-opus-5-5@medium; no cross-family reviewer
+2026-12-02	pass2	KILL C2'	Public sweep gives launch share 10.1% at batch 8, 7.4% at batch 32 for Qwen3-8B vLLM 0.30 H100 [L119]; PDL recovers 98% of megakernel at batch 1 [L120]; raised by Fable and Opus	ledger L113-L126; dl of cells.csv	KILL
+2026-12-02	pass2	KILL C3'	DuetServe on 1 H100 with Azure traces [L117]; MuxWise tuned budget [L118]; adaptive chunking baseline [L124]; residual is A vs B benchmark; raised by Fable and Opus	candidates.md Pass 2	KILL
+2026-12-02	dossier	No survivor; no experiment recommended	All eight candidates and both reformulations failed a gate with fetched evidence	dossier.md	R09 closed at literature review

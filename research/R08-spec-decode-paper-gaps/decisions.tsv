@@ -1,0 +1,22 @@
+ts	phase	decision	why	evidence	result
+2026-12-02	scope	Open R08	User asked for a speculative decoding run mined from author-stated gaps, future work and evaluation limits	constraints.md	Open
+2026-12-02	scope	Select lenses L-04 L-05 L-08 L-10 L-16	User supplied no lenses; these cover the evaluation-scope gaps the user named (batch and load, memory, verification, scale-out, hardware)	constraints.md	Recorded before candidate generation
+2026-12-02	pass2-setup	Resolve interrogate-reviewers panel	models.md t3 panel: fable-5-1, gpt-6.1-sol, grok-4.7, opus-5-5@medium; cursor provider disabled	orchestrator_capabilities	Panel runs with three members; grok-4.7 missing, disclosed
+2026-12-02	frontier	Merge four frontier slices into ledger (L1-L26, L50-L76, L100-L142, L150-L180)	skill step 2, one subagent per evidence class	frontier/*.md	127 sources, 0 unverified, checker 0 problems (Python port; bun absent)
+2026-12-02	frontier	Screen out 9 author-stated gaps before cards	Closed by later work or reduce to R04 kills; see candidates.md header	L19 L68 L69 L70 L66 L71 L150 L152 L153 L154 L133 L166 L167 L159 L160	not carded
+2026-12-02	prior	Flag R05 C5'' as weakened	SpecMem measures cross-user draft leakage from a global store and fixes it with per-user scoping	L129	R05 survivor needs recheck against L129; not part of R08
+2026-12-02	candidates	Write ten cards C1-C10	skill step 3, within L-04 L-05 L-08 L-10 L-16	candidates.md	to pass 1
+2026-12-02	pass1	Kill C1 C2 C6 C7 C8 C10	Each fails novelty, simplicity, oracle or relevance with fetched sources; see candidates.md Pass 1	L211 L208 L202 L204 L249 L250 L200 L297 L132 L215	6 killed
+2026-12-02	pass1	Narrow C3 C4 C5 C9 to C3p C4p C5p C9p	Each keeps an unanswered core; Oracle or Simplicity Open so MEASURE-FIRST at best	L240 L65 L290 L260	4 to pass 2; C4p strongest
+2026-12-02	ledger	Reopen subagent rows read only from search text	Reviewer quote is a lead, not a read	L204 L205 L206 L207 L220	L204 requoted; L220 marked unverified
+2026-12-02	pass2	Send C3p C4p C5p C9p to the three-model panel (fable-5-1, gpt-6.1-sol, opus-5-5@medium)	Skill requires multi-model pass 2; grok-4.7 unavailable (cursor provider disabled)	pass2/brief.md	dispatched via delegate_task
+2026-12-02	pass2	Run panel without gpt-6.1-sol	Codex child could not start its tool host (codex-code-mode-host not found), so it could read no file or page	child thread report	Panel is fable-5-1 and opus-5-5 only; no non-Anthropic reviewer, disclosed
+2026-12-02	pass2	Reopen every source the pass-2 verdicts rest on	Reviewer quote is a lead, not a read	L320-L331	12 rows added; Opus reading of the hiSparse maintainer comment not visible in my fetch, not used
+2026-12-02	pass2	KILL C3p	Both reviewers: per-step balancers absorb residue, production decode moe_lb 1.090, arithmetic gives 0.7-3 points	L320 L321 L322 L323	killed; compute blocker not the reason
+2026-12-02	pass2	KILL C5p	Both reviewers: step and token speculation compose; prefill-invariance bound about 1.47x matches EAGLE-3	L329 L172	killed
+2026-12-02	pass2	Narrow C4p to C4pp	Both reviewers: lossy and exact cross-adapter sharing exists; only acceptance on pairs where lossy sharing fails remains	L324 L325 L326 L327 L328 L65	MEASURE-FIRST, gap confidence low
+2026-12-02	pass2	Narrow C9p to C9pp	No rejection on merit; comparator becomes ASPIRE; new coupling is MTP acceptance on sparse-pass hidden states	L119 L331 L330 L261	MEASURE-FIRST, gap confidence medium (same-family panel); strongest survivor
+2026-12-02	validation	Fix C9pp kill-test thresholds before any run (heuristics)	Lab rule: thresholds and Krishna's prediction before the first run	dossier.md Validation plan	KILL if tokens per sparse pass < 1.5 or bound < 1.10x over ASPIRE at batch 8-32; PIVOT if only batch 8 or < 16k; GO if >= 1.10x over ASPIRE at batch 16 32k and >= 1.10x over EAGLE-3
+2026-12-02	validation	Fix C4pp thresholds before any run (heuristics)	Same lab rule	dossier.md Second survivor	KILL if acceptance on pairs where lossy sharing loses >3 points is under half the exact-KV ceiling; continue if >= 0.8
+2026-12-02	resource	C9pp decisive test blocked on an 80 GB GPU	KV for batch 16 at 32k on a 7-8B target about 77 GB	dossier.md Compute	Steps A and B runnable on Colab; access to 80 GB unconfirmed
+2026-12-02	dossier	Write dossier for C9pp as MEASURE-FIRST, gap confidence medium	Strongest survivor; both reviewers ranked it first; same-family panel disclosed	dossier.md	no experiment run; awaiting Krishna prediction
