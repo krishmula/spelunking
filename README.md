@@ -1,15 +1,59 @@
 # spelunking
 
-Hands-on inference engineering on a MacBook Air M5 (8-core GPU, 16 GB, fanless), toward a masters-thesis
-direction. Questions come from the research-gap search in `research/`; each is tested by a one-change experiment
-against vLLM 0.31.0 with the vllm-metal plugin.
+Hands-on inference engineering toward a masters-thesis direction: what a decode step costs, and which ideas for
+making it cheaper hold up. Most experiments run on a MacBook Air M5 (8-core GPU, 16 GB, fanless) with vLLM 0.31.0 and
+the vllm-metal plugin. Some are CPU replays of a scheduler. `colab/` serves a model on a CUDA GPU.
 
-| Folder | What |
-|---|---|
-| `experiments/` | the experiments, their raw runs, the ledger, and the plain-language journal. Start at `experiments/README.md`. |
-| `research/` | research-gap-dossier artifacts: source ledger, candidate cards, dossier, decisions. The candidates decide which experiments run. |
+Questions come from the research-gap searches in `research/`, from papers, or from earlier results. Each
+experiment changes one thing and records its prediction before the first run.
 
-The engine lives outside this folder, at `~/dev/vllm-lab/`:
+| Folder | What | Start at |
+|---|---|---|
+| `experiments/` | the experiments, their raw runs, the ledger, and the plain-language journal | [JOURNAL.md](experiments/JOURNAL.md) for the story, [README.md](experiments/README.md) for the rules |
+| `research/` | one R record per research-gap search: source ledger, candidate cards, dossier, decisions | [CATALOG.md](research/CATALOG.md) for topics and lenses, [README.md](research/README.md) for the files |
+| `paper/` | the CS 297 review paper on KV cache management, speculative decoding, and GPU underutilization, with its extraction notes and reviews | [main.pdf](paper/main.pdf) |
+| `colab/` | sets up a Colab VM that serves a model through vLLM behind a tunnel | [lab.ipynb](colab/lab.ipynb) |
+| `.audit/` | implementation and review records for E02 | |
+
+[AGENTS.md](AGENTS.md) holds the glossary. Every document here uses its terms.
+
+## Status
+
+As of 2026-12-23.
+
+### Experiments
+
+| E record | Question | Status |
+|---|---|---|
+| [E00](experiments/E00-serving-cost/README.md) | What does serving Qwen3-4B 4-bit on this Air cost, and where does step time go? | Done. A 1k prompt, batch 1 step is 24.2 ms: 17.6 weights matmul, 1.5 attention, 5.1 small kernels, 0.03 idle. |
+| [E01](experiments/E01-small-batch-step/README.md) | Why does a batch 8 step cost about 87 ms when the parts predict 34? | Planned, nothing run |
+| [E02](experiments/E02-preemption-rehit/README.md) | Which request does vLLM preempt, and how much of its KV does the prefix cache recover? | Pilots passed. The main sweep, forecast at 84 hours, has not started. |
+| [E04](experiments/E04-prefix-deferral/README.md) | Can a two-tick wait before shared-prefix compression avoid a preemption? | Done, CPU replay. Saved one in 52 of 216 constructed settings, which led to E06. |
+| [E05](experiments/E05-metal-page-layout/README.md) | Does the physical order of KV pages change attention time? | Parked. No layout beat the noise threshold. |
+| [E06](experiments/E06-prefix-deferral-trace/README.md) | Does E04's wait help on recorded arrivals? | Parked. One preemption saved across 12 capacities on two windows. |
+| [E07](experiments/E07-speculative-depth/README.md) | Does the best speculative depth depend on which requests get the deeper drafts? | Three runs recorded, write-up pending |
+
+E03 is reserved for a victim-selection policy that would follow E02.
+
+### Research
+
+| R record | Topic | Outcome |
+|---|---|---|
+| [R01](research/R01-kv-cache-robustness/dossier.md) | KV cache | Measure first: can a shared KV pool hold a server in a slow, low-hit state? |
+| [R03](research/R03-kv-cache-design-space/dossier.md) | KV cache | Measure first: how much of a preemption does the prefix cache already save? Tested by E02. |
+| [R04](research/R04-spec-decode-systems-lenses/dossier.md) | Speculative decoding | No surviving candidate |
+| [R05](research/R05-spec-decode-resource-lenses/dossier.md) | Speculative decoding | Measure first: does a shared suffix draft cache leak one tenant's outputs to another? |
+| [R06](research/R06-spec-decode-ops-lenses/dossier.md) | Speculative decoding | Measure first: does an independent draft model notice a faulty GPU? |
+| [R07](research/R07-lab-paper-assumptions/dossier.md) | All four topics | Measure first: what do tokens missing from a draft vocabulary cost on tool calls? |
+| [R08](research/R08-spec-decode-paper-gaps/dossier.md) | Speculative decoding | Measure first: can an MTP head draft on top of sparse self-speculation? |
+| [R09](research/R09-gpu-underutilization/dossier.md) | GPU underutilization | No surviving candidate |
+
+"Measure first" means one candidate survived review and needs a cheap test before any commitment. Only R03's has an
+experiment so far. R02 was deleted; older notes still cite its candidate C8.
+
+## Engine
+
+The engine for the Metal experiments lives outside this repo, at `~/dev/vllm-lab/`:
 
 | Path | What | Branch |
 |---|---|---|
@@ -33,7 +77,9 @@ edits to `.metal` shaders or `paged_ops.cpp` need `VLLM_METAL_BUILD_FROM_SOURCE=
 ## Commands
 
 ```sh
-cd ~/dev/spelunking/experiments
-python lab.py check                                    # lint the filing
+python experiments/lab.py check          # lint the filing, from the repo root
+python experiments/lab.py new <slug>     # scaffold an experiment
 cd ~/dev/vllm-lab/vllm-metal && python tools/check_parity.py --model Qwen/Qwen3-0.6B --top-k 5   # correctness vs mlx_lm
 ```
+
+`lab.py check` currently reports three problems, all E07 runs missing from its Runs table.
