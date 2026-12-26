@@ -1,0 +1,939 @@
+key	openalex	abstract_words	matches	disposition
+D0	https://openalex.org/W4416249188	152	control=3 inference=1 measurement=4 production=2	prioritize
+D4	https://openalex.org/W4412875469	240	control=3 inference=8 measurement=2 production=4 limits=2	prioritize
+D2	https://openalex.org/W4400267057	155	control=3 inference=6 measurement=2 production=1	prioritize
+D8	https://openalex.org/W4400104234	106	control=3 inference=2	defer
+D20	https://openalex.org/W4394839034	134	control=7 inference=8 measurement=1 production=3	prioritize
+D25	https://openalex.org/W4392488876	104	control=3 inference=1 measurement=2 production=2 limits=1	prioritize
+D59	https://openalex.org/W4409537475	128	control=2 inference=7 measurement=6 production=1	prioritize
+D35	https://openalex.org/W4399911469	189	control=1 inference=6 measurement=2 production=3 limits=1	prioritize
+D36	https://openalex.org/W4392974063	180	control=2 inference=4 measurement=3 limits=1	prioritize
+D5	https://openalex.org/W7166707533	162	inference=2 measurement=2 production=5	defer
+D62	https://openalex.org/W7155545501	148	control=2 inference=4 measurement=12 limits=1	prioritize
+D21	https://openalex.org/W4408894144	228	control=10 inference=8 measurement=6 production=1 limits=2	prioritize
+D22	https://openalex.org/W4417167300	206	control=2 inference=4 measurement=12	prioritize
+D76	https://openalex.org/W4411486537	93	control=3 inference=2 measurement=1 limits=2	prioritize
+D29	https://openalex.org/W7134958818	137	control=1 inference=3 measurement=6	prioritize
+D32	https://openalex.org/W7161545122	152	control=1 inference=8	defer
+D63	https://openalex.org/W7162458303	244	control=8 inference=10 production=2	defer
+D34	https://openalex.org/W7160657682	249	control=2 inference=2 measurement=1 production=2	prioritize
+D67	https://openalex.org/W7203655755	177	inference=5 measurement=1 production=11	defer
+D27	https://openalex.org/W7215036434	188	control=6 inference=4 measurement=5 production=1	prioritize
+D19	https://openalex.org/W4404432441	235	inference=6 measurement=1	defer
+D60	https://openalex.org/W4408893361	211	control=2 inference=3 measurement=7 limits=2	prioritize
+D10	https://openalex.org/W4406840894	181	control=3 inference=5 measurement=6 limits=1	prioritize
+D79	https://openalex.org/W7169840187	251	control=6 inference=5 measurement=11 production=6	prioritize
+D28	https://openalex.org/W4416679473	183	control=3 inference=2 measurement=4	prioritize
+D52	https://openalex.org/W4416445263	203	control=5 inference=3 measurement=13 production=4	prioritize
+D68	https://openalex.org/W7161244528	216	inference=5 measurement=4 production=2	defer
+D64	https://openalex.org/W7225138385	197	inference=1 production=1	defer
+D85	https://openalex.org/W7125206360	197	control=11 inference=2 measurement=7 production=1 limits=2	prioritize
+D84	https://openalex.org/W7215107836	239	inference=4 measurement=1 production=1	defer
+D80	https://openalex.org/W7138868248	200	control=6 inference=3 measurement=4 limits=1	prioritize
+D74	https://openalex.org/W7162686460	223	inference=1 measurement=3 production=1	defer
+D72	https://openalex.org/W4414738498	185	control=2 inference=5 measurement=4 production=1	prioritize
+D82	https://openalex.org/W7214203319	187	control=3 inference=1 measurement=2 production=2	prioritize
+D18	https://openalex.org/W7164912522	219	control=8 inference=5 measurement=1	prioritize
+D40	https://openalex.org/W4396913050	183	control=1 inference=3 measurement=10	prioritize
+D11	https://openalex.org/W4414442491	127	control=3 inference=2 measurement=10 production=1	prioritize
+D23	https://openalex.org/W7160851357	194	control=4 inference=1 measurement=4 production=1 limits=1	prioritize
+D49	https://openalex.org/W7113900182	260	control=6 inference=6 measurement=3 production=3 limits=1	prioritize
+D57	https://openalex.org/W4415968362	128	control=2 inference=4 measurement=4 production=1	prioritize
+D42	https://openalex.org/W7211893686	200	control=4 inference=2 measurement=3 production=1	prioritize
+D38	https://openalex.org/W4404987014	163	control=1 inference=5 measurement=5 production=5	prioritize
+D61	https://openalex.org/W4413767888	120	control=1 inference=2 measurement=1 limits=1	prioritize
+D73	https://openalex.org/W4415330563	159	control=3 inference=4 measurement=1 production=2 limits=1	prioritize
+D12	https://openalex.org/W4404650186	225	inference=6	defer
+D15	https://openalex.org/W7130494138	243	inference=5 measurement=3 production=1	defer
+D26	https://openalex.org/W7221336051	123	inference=2 measurement=1 production=4	defer
+D88	https://openalex.org/W7223233813	177	control=1 inference=3 production=4	defer
+D56	https://openalex.org/W7248880457	185	inference=3 measurement=2	defer
+D54	https://openalex.org/W7254365326	191	control=5 inference=4 measurement=3 limits=1	prioritize
+D150	https://openalex.org/W4411487104	153	control=1 inference=3 measurement=4 limits=2	prioritize
+D154	https://openalex.org/W4414629895	244	control=2 inference=2 measurement=1 production=1 limits=3	prioritize
+D132	https://openalex.org/W4414786459	153	inference=5 measurement=5 production=1	defer
+D158	https://openalex.org/W7150971697	0		no abstract
+D140	https://openalex.org/W4417029031	184	control=3 inference=2 measurement=7 production=2	prioritize
+D142	https://openalex.org/W7160240083	246	control=2 inference=3 measurement=3 production=1 limits=1	prioritize
+D148	https://openalex.org/W7138268496	224	control=5 inference=2 measurement=4 production=1 limits=1	prioritize
+D166	https://openalex.org/W7128483310	193	control=3 inference=3 measurement=8 limits=2	prioritize
+D161	https://openalex.org/W7157540377	142	control=1 inference=2 measurement=1 production=2 limits=2	prioritize
+D103	https://openalex.org/W4415333510	192	control=1 inference=7 measurement=6 limits=3	prioritize
+D162	https://openalex.org/W7128779120	151	control=1 inference=3 production=7	defer
+D125	https://openalex.org/W4417101736	254	control=9 inference=3 measurement=15	prioritize
+D107	https://openalex.org/W4414760881	250	inference=7 measurement=8 production=2	defer
+D119	https://openalex.org/W4406450021	181	inference=4 measurement=3 limits=2	defer
+D134	https://openalex.org/W7166700060	209	control=8 inference=4 measurement=17	prioritize
+D144	https://openalex.org/W7167278146	197	control=8 inference=2 measurement=6 production=3	prioritize
+D139	https://openalex.org/W7204135284	157	inference=4 measurement=2 production=2 limits=1	defer
+D145	https://openalex.org/W7162036542	175	control=2 inference=6 measurement=8	prioritize
+D156	https://openalex.org/W7172415443	251	control=4 inference=3 measurement=12 production=1	prioritize
+D149	https://openalex.org/W7116107563	273	inference=3 measurement=1	defer
+D89	https://openalex.org/W7162468881	207	control=1 inference=7 measurement=6	prioritize
+D100	https://openalex.org/W7169845090	199	control=2 inference=2 measurement=5 limits=1	prioritize
+D164	https://openalex.org/W7214709051	245	control=4 measurement=3	defer
+D101	https://openalex.org/W7224817081	270	control=1 inference=2 measurement=2 production=4 limits=1	prioritize
+D94	https://openalex.org/W4416569636	184	control=1 inference=2 measurement=4 production=1	prioritize
+D159	https://openalex.org/W7167635693	156	control=3 inference=1 measurement=8 limits=1	prioritize
+D104	https://openalex.org/W7169857721	178	control=2 inference=6 measurement=13 production=1	prioritize
+D165	https://openalex.org/W7204237409	210	control=1 inference=4 measurement=2 production=2	prioritize
+D92	https://openalex.org/W7213245805	147	control=3 inference=2 measurement=5 production=1	prioritize
+D90	https://openalex.org/W7221505506	248	inference=2 measurement=1	defer
+D130	https://openalex.org/W4412828027	201	control=1 inference=4 measurement=8 production=4	prioritize
+D143	https://openalex.org/W4399912858	217	control=10 inference=3 measurement=3 limits=1	prioritize
+D106	https://openalex.org/W7158152164	138	inference=3 measurement=4 production=2	defer
+D167	https://openalex.org/W7164390448	135	inference=3 measurement=1 production=3	defer
+D98	https://openalex.org/W7168174688	181	inference=4 measurement=4 limits=1	defer
+D97	https://openalex.org/W7212078720	210	control=3 inference=1 measurement=2 production=6	prioritize
+D152	https://openalex.org/W4414756496	239	control=3 inference=3 measurement=13	prioritize
+D147	https://openalex.org/W4410609306	230	control=3 inference=4 measurement=9 production=7 limits=2	prioritize
+D168	https://openalex.org/W4417452946	215	control=7 inference=3 measurement=5 production=1 limits=1	prioritize
+D108	https://openalex.org/W7165071354	201	inference=2 measurement=2	defer
+D127	https://openalex.org/W7169928180	326	inference=4 measurement=3	defer
+D137	https://openalex.org/W7208791967	223	control=3 inference=5 measurement=1 production=2	prioritize
+D115	https://openalex.org/W7214207629	1149	control=7 inference=2 measurement=23 production=2 limits=2	prioritize
+D109	https://openalex.org/W7221835434	176	control=3 inference=1 measurement=2 production=1	prioritize
+D116	https://openalex.org/W7225163108	181	control=3 inference=1 measurement=2	prioritize
+D128	https://openalex.org/W7235193192	207	control=7 inference=1 measurement=1	prioritize
+D111	https://openalex.org/W7236691069	243	control=8 inference=4 measurement=19	prioritize
+D112	https://openalex.org/W7242543850	200	inference=3	defer
+D136	https://openalex.org/W7247340485	212	control=3 inference=2 measurement=1 production=2 limits=1	prioritize
+D122	https://openalex.org/W7253787108	154	inference=1 measurement=3 limits=1	defer
+D208	https://openalex.org/W7133235396	135	control=1 inference=7 measurement=2 production=1	prioritize
+D209	https://openalex.org/W4395020691	164	control=3 inference=3 measurement=7	prioritize
+D212	https://openalex.org/W4408894415	196	inference=6 measurement=1 limits=2	defer
+D215	https://openalex.org/W4398841363	179	control=3 inference=11 measurement=5 production=1	prioritize
+D216	https://openalex.org/W4409215440	0		no abstract
+D211	https://openalex.org/W4407424128	244	control=5 inference=7 measurement=5 production=2	prioritize
+D170	https://openalex.org/W7128373965	268	control=10 inference=2 measurement=5 production=2 limits=3	prioritize
+D218	https://openalex.org/W7148542712	199	control=4 inference=2 measurement=5	prioritize
+D189	https://openalex.org/W7167617352	146	control=4 inference=3 measurement=1	prioritize
+D223	https://openalex.org/W4415294970	91	control=1 inference=4 production=1	defer
+D222	https://openalex.org/W4409248659	193	control=4 inference=7 measurement=2	prioritize
+D213	https://openalex.org/W4416927400	249	control=6 inference=6 measurement=7	prioritize
+D227	https://openalex.org/W7127101090	0		no abstract
+D220	https://openalex.org/W7165138716	154	control=5 inference=3 measurement=4 production=2	prioritize
+D221	https://openalex.org/W4416020937	149	control=4 inference=3 measurement=3 production=2	prioritize
+D228	https://openalex.org/W7154207919	149	inference=4 measurement=4	defer
+D230	https://openalex.org/W4412623478	138	control=6 inference=2 measurement=9	prioritize
+D194	https://openalex.org/W7118852110	152	inference=5 measurement=3 production=1 limits=2	defer
+D224	https://openalex.org/W7208741298	67	control=3 inference=2 measurement=4 production=2 limits=2	prioritize
+D183	https://openalex.org/W7215109094	158	inference=2 measurement=3 limits=1	defer
+D174	https://openalex.org/W7225154462	178	inference=2 measurement=4	defer
+D229	https://openalex.org/W7117682392	198	control=1 inference=5 measurement=3 production=3	prioritize
+D201	https://openalex.org/W7138833646	191	control=2 inference=1 production=2	defer
+D180	https://openalex.org/W7166874293	144	control=3 inference=3 measurement=5 limits=1	prioritize
+D204	https://openalex.org/W7204474351	168	control=6 inference=2 measurement=3 limits=1	prioritize
+D181	https://openalex.org/W7216560670	164	inference=3 measurement=11 production=2	defer
+D195	https://openalex.org/W7221822577	252	control=8 inference=4 measurement=11	prioritize
+D203	https://openalex.org/W7225246422	267	control=6 inference=5 measurement=4 production=1 limits=1	prioritize
+D199	https://openalex.org/W4415937934	151	control=7 inference=5 measurement=9 production=1	prioritize
+D210	https://openalex.org/W4415111110	148	control=8 inference=3 measurement=3	prioritize
+D172	https://openalex.org/W7123842037	112	inference=2 measurement=4 limits=1	defer
+D187	https://openalex.org/W7129044631	136	inference=4 measurement=13 limits=1	defer
+D225	https://openalex.org/W7140143421	0		no abstract
+D206	https://openalex.org/W7154222079	135	control=2 inference=1 production=2	defer
+D205	https://openalex.org/W7162324238	0		no abstract
+D190	https://openalex.org/W7165670011	186	inference=2 measurement=8 production=1	defer
+D214	https://openalex.org/W7168036615	0		no abstract
+D202	https://openalex.org/W7204053428	0		no abstract
+D207	https://openalex.org/W7213052369	142	control=2 inference=3 measurement=5 production=1	prioritize
+D217	https://openalex.org/W7214784545	125	control=1 inference=2 limits=1	defer
+D197	https://openalex.org/W7221011940	223	control=4 inference=5 measurement=1 production=2	prioritize
+D226	https://openalex.org/W7221750819	190	control=5 inference=5 measurement=9 production=1	prioritize
+D178	https://openalex.org/W7221769096	161	control=9 inference=2 measurement=9 production=2	prioritize
+D200	https://openalex.org/W7225097640	197	control=3 inference=1 measurement=4 limits=1	prioritize
+D173	https://openalex.org/W7236857759	254	control=2 inference=1 measurement=10	prioritize
+D186	https://openalex.org/W7239787477	238	control=11 inference=4 measurement=1 limits=1	prioritize
+D191	https://openalex.org/W7250142514	185	control=9 inference=1 measurement=5	prioritize
+D219	https://openalex.org/W7252388052	109	control=3 inference=4 measurement=7 production=3	prioritize
+D185	https://openalex.org/W7254050110	154	inference=4 measurement=2 production=2 limits=1	defer
+D188	https://openalex.org/W7254197459	249	control=2 inference=1 measurement=4 production=2	prioritize
+D259	https://openalex.org/W7161556515	157	control=2 inference=2 measurement=10 production=2 limits=1	prioritize
+D232	https://openalex.org/W4415933363	200	control=4 inference=6 measurement=5 production=4	prioritize
+D239	https://openalex.org/W7126023365	169	control=3 inference=5 measurement=7 limits=1	prioritize
+D277	https://openalex.org/W7137832503	159	control=3 inference=5 measurement=4 production=1	prioritize
+D233	https://openalex.org/W4411403202	211	control=3 inference=6 measurement=7 production=1 limits=1	prioritize
+D253	https://openalex.org/W7155513110	182	control=5 inference=3 measurement=7 production=1	prioritize
+D275	https://openalex.org/W7126263173	115	control=2 inference=4 production=1	defer
+D237	https://openalex.org/W7160263846	214	control=6 inference=3 measurement=14 production=1	prioritize
+D254	https://openalex.org/W7163638510	217	control=3 inference=4 measurement=10	prioritize
+D256	https://openalex.org/W7212011818	209	control=3 inference=9 measurement=13 production=1 limits=2	prioritize
+D257	https://openalex.org/W7166571930	124	control=2 inference=3 measurement=1 production=2	prioritize
+D238	https://openalex.org/W7168020287	227	control=9 inference=1 measurement=6 limits=1	prioritize
+D252	https://openalex.org/W4413019612	293	control=5 inference=4 measurement=5 production=1 limits=2	prioritize
+D260	https://openalex.org/W7123339250	0		no abstract
+D241	https://openalex.org/W7126203586	168	control=6 inference=5 measurement=8	prioritize
+D240	https://openalex.org/W7134979991	228	control=8 inference=5 measurement=12 limits=1	prioritize
+D258	https://openalex.org/W7168284362	178	control=6 inference=2 measurement=3 production=1	prioritize
+D263	https://openalex.org/W7220853871	203	control=8 inference=4 measurement=6 production=2	prioritize
+D231	https://openalex.org/W4414196925	230	control=2 inference=6 measurement=7	prioritize
+D265	https://openalex.org/W7117769016	209	control=9 inference=4 measurement=5 production=1 limits=1	prioritize
+D266	https://openalex.org/W7155515463	218	control=4 inference=4 measurement=10 production=3	prioritize
+D276	https://openalex.org/W7203481771	0		no abstract
+D249	https://openalex.org/W7204783155	246	control=5 inference=1 measurement=8 limits=1	prioritize
+D243	https://openalex.org/W7233706606	262	control=8 inference=1 measurement=16	prioritize
+D255	https://openalex.org/W4414359318	190	control=8 inference=5 measurement=2	prioritize
+D236	https://openalex.org/W4403781014	223	control=10 inference=7 measurement=3 production=2 limits=1	prioritize
+D268	https://openalex.org/W4416429879	213	control=1 inference=5 measurement=3 limits=2	prioritize
+D242	https://openalex.org/W4416439776	218	control=3 inference=4 measurement=10 limits=1	prioritize
+D261	https://openalex.org/W4417250987	151	control=5 production=1	defer
+D250	https://openalex.org/W7124983701	170	control=2 inference=2 measurement=3 production=1 limits=2	prioritize
+D245	https://openalex.org/W7128698050	116	control=3 inference=1 measurement=4 limits=1	prioritize
+D235	https://openalex.org/W7152673404	233	control=3 inference=1 measurement=8 limits=3	prioritize
+D264	https://openalex.org/W7153146897	0		no abstract
+D279	https://openalex.org/W7155073312	231	control=1 inference=3 measurement=10 production=1 limits=1	prioritize
+D274	https://openalex.org/W7160426487	134	control=5 inference=1 measurement=6 production=1 limits=1	prioritize
+D269	https://openalex.org/W7162262479	208	control=6 inference=4 measurement=4	prioritize
+D244	https://openalex.org/W7163639941	145	control=2 inference=3 measurement=1 limits=1	prioritize
+D267	https://openalex.org/W7166672918	0		no abstract
+D270	https://openalex.org/W7166716432	106	control=1 inference=7 measurement=4 limits=1	prioritize
+D251	https://openalex.org/W7171655919	176	control=1 inference=8 measurement=5	prioritize
+D248	https://openalex.org/W7213439195	205	control=3 inference=1 measurement=8 production=1 limits=1	prioritize
+D278	https://openalex.org/W7213941714	208	control=6 inference=2 measurement=7 limits=5	prioritize
+D246	https://openalex.org/W7221824611	208	control=6 inference=3 production=2	defer
+D273	https://openalex.org/W7225307095	146	control=1 inference=5 measurement=1 production=1 limits=1	prioritize
+D280	https://openalex.org/W7239370970	168	control=5 inference=5 measurement=1	prioritize
+D234	https://openalex.org/W7241620961	0		no abstract
+D262	https://openalex.org/W7242027702	247	control=6 inference=7 measurement=4 production=2 limits=3	prioritize
+D272	https://openalex.org/W7242273011	0		no abstract
+D247	https://openalex.org/W7252735759	0		no abstract
+D271	https://openalex.org/W7253967244	143	control=4 inference=4 measurement=1 limits=2	prioritize
+D331	https://openalex.org/W4409248734	192	inference=8 measurement=11 limits=1	defer
+D326	https://openalex.org/W4386365401	255	control=1 measurement=8 production=3	defer
+D325	https://openalex.org/W4417035257	221	control=6 inference=6 measurement=9 limits=2	prioritize
+D282	https://openalex.org/W7128304361	110	control=2 inference=3 measurement=4	prioritize
+D298	https://openalex.org/W7166527910	233	control=10 inference=6 measurement=7 production=2	prioritize
+D299	https://openalex.org/W7171629011	160	control=6 inference=3 measurement=1	prioritize
+D321	https://openalex.org/W3165292244	203	control=7 measurement=8 production=1 limits=5	defer
+D309	https://openalex.org/W7168089701	221	control=7 inference=4 measurement=17	prioritize
+D300	https://openalex.org/W7212397394	177	inference=3 measurement=3 production=1	defer
+D284	https://openalex.org/W7213262409	218	control=2 inference=3 measurement=13 production=1	prioritize
+D322	https://openalex.org/W4399320016	240	control=6 measurement=3 production=2	defer
+D286	https://openalex.org/W7151303169	157	control=2 inference=2 measurement=10 production=2 limits=1	prioritize
+D315	https://openalex.org/W7167590791	297	control=5 inference=1 measurement=5	prioritize
+D287	https://openalex.org/W7172408880	268	control=1 inference=2 measurement=2 production=5 limits=1	prioritize
+D310	https://openalex.org/W7213399287	208	control=2 inference=5 measurement=7 production=1	prioritize
+D308	https://openalex.org/W4413792188	174	control=2 inference=3 measurement=4	prioritize
+D328	https://openalex.org/W4399168608	185	control=3 measurement=3 production=1	defer
+D283	https://openalex.org/W4414727549	0		no abstract
+D324	https://openalex.org/W7123836324	189	control=5 measurement=3 production=3 limits=1	defer
+D301	https://openalex.org/W4417529849	141	control=7 inference=2 measurement=3 production=3 limits=1	prioritize
+D285	https://openalex.org/W4415948882	151	control=3 inference=1	defer
+D327	https://openalex.org/W4414898558	192	control=4 inference=2 measurement=2	prioritize
+D329	https://openalex.org/W4412038617	213	control=3 measurement=8	defer
+D330	https://openalex.org/W4413436944	0		no abstract
+D296	https://openalex.org/W7116913133	155	control=2 inference=5 measurement=3	prioritize
+D318	https://openalex.org/W7126246762	0		no abstract
+D295	https://openalex.org/W7127247745	97	control=2 inference=2 measurement=3	prioritize
+D313	https://openalex.org/W7134815866	181	inference=6 measurement=8	defer
+D305	https://openalex.org/W7136861562	174	control=5 inference=4 measurement=5	prioritize
+D306	https://openalex.org/W7162371121	211	inference=7 measurement=3 limits=2	defer
+D291	https://openalex.org/W7164183337	188	control=6 inference=6 measurement=1 production=4 limits=1	prioritize
+D312	https://openalex.org/W7165475763	323	control=13 inference=3 measurement=4	prioritize
+D304	https://openalex.org/W7167512921	0		no abstract
+D289	https://openalex.org/W7171990844	275	control=5 measurement=6 production=3 limits=1	defer
+D314	https://openalex.org/W7213514500	297	control=9 inference=8 measurement=2 production=1 limits=4	prioritize
+D317	https://openalex.org/W7222941562	254	control=6 inference=3 measurement=1 production=1 limits=3	prioritize
+D323	https://openalex.org/W7224747003	186	control=1 measurement=6 production=1 limits=1	defer
+D307	https://openalex.org/W7225914373	83	control=3 inference=3 measurement=1 production=1 limits=2	prioritize
+D281	https://openalex.org/W7235245946	137	control=5 inference=2 measurement=2 production=1	prioritize
+D320	https://openalex.org/W7235666380	350	control=4 inference=5 measurement=4 production=1	prioritize
+D290	https://openalex.org/W7236050277	44	control=1 inference=1	defer
+D297	https://openalex.org/W7237344044	0		no abstract
+D319	https://openalex.org/W7237392390	209	control=3 measurement=8	defer
+D302	https://openalex.org/W7238816367	0		no abstract
+D294	https://openalex.org/W7241570824	0		no abstract
+D293	https://openalex.org/W7241992263	133	control=6 inference=4 measurement=6 production=2 limits=1	prioritize
+D311	https://openalex.org/W7244337946	297	control=8 inference=6 measurement=8 limits=1	prioritize
+D288	https://openalex.org/W7247975319	69	control=1 inference=1	defer
+D292	https://openalex.org/W7250277201	141	control=1 inference=3 measurement=4	prioritize
+D303	https://openalex.org/W7252728354	139	control=4 inference=2 measurement=5 production=2 limits=1	prioritize
+D375	https://openalex.org/W4406450001	147	inference=4 measurement=4	defer
+D347	https://openalex.org/W6966766056	164	control=2 inference=3 measurement=2	prioritize
+D345	https://openalex.org/W4415068608	196	inference=3 measurement=1 production=1	defer
+D341	https://openalex.org/W4400446017	129	control=1 inference=5 measurement=7	prioritize
+D344	https://openalex.org/W7169871645	176	control=2 inference=3 measurement=4	prioritize
+D332	https://openalex.org/W4401506404	158	measurement=6 production=2	defer
+D360	https://openalex.org/W7196935512	182	control=1 inference=2 measurement=3	prioritize
+D333	https://openalex.org/W7227370941	184	inference=4 measurement=1 production=7 limits=1	defer
+D366	https://openalex.org/W7126013424	134	inference=5 measurement=4 production=1	defer
+D349	https://openalex.org/W7167220169	243	inference=2 measurement=5 limits=3	defer
+D348	https://openalex.org/W4407375966	178	inference=3 measurement=1	defer
+D350	https://openalex.org/W7157246873	167	control=5 inference=3 measurement=10 production=1	prioritize
+D338	https://openalex.org/W4392822280	171	inference=4 measurement=1	defer
+D352	https://openalex.org/W7133227954	234	inference=4 measurement=2	defer
+D346	https://openalex.org/W7147425260	19	inference=1 measurement=2	defer
+D339	https://openalex.org/W4414630328	191	control=3 inference=4 measurement=5 production=2	prioritize
+D361	https://openalex.org/W4415254273	165	control=3 inference=3 measurement=2 production=1	prioritize
+D342	https://openalex.org/W7114893864	177	control=2 inference=3 measurement=10 limits=3	prioritize
+D364	https://openalex.org/W4410153353	132	inference=4 measurement=1	defer
+D351	https://openalex.org/W4413917890	215	measurement=6	defer
+D370	https://openalex.org/W4415317747	147	control=2 inference=5 measurement=3	prioritize
+D368	https://openalex.org/W4415251119	134	control=2 inference=3 measurement=2 limits=1	prioritize
+D343	https://openalex.org/W4417002931	181	control=1 measurement=2 limits=2	defer
+D372	https://openalex.org/W7130718531	315	control=3 inference=2	defer
+D362	https://openalex.org/W7163038601	409	control=5 inference=2 measurement=8 production=4 limits=1	prioritize
+D373	https://openalex.org/W7163193975	188	inference=1 measurement=4 limits=1	defer
+D367	https://openalex.org/W7163580630	113	inference=1	defer
+D381	https://openalex.org/W7164308339	168	inference=2 measurement=6	defer
+D374	https://openalex.org/W7165363793	35	inference=2 measurement=2	defer
+D365	https://openalex.org/W7168401935	15	inference=1 measurement=1	defer
+D340	https://openalex.org/W7169948474	190	inference=3 measurement=1	defer
+D377	https://openalex.org/W7170696119	114	inference=1 measurement=2	defer
+D335	https://openalex.org/W7220963164	99	inference=2 production=8	defer
+D334	https://openalex.org/W7221795376	156	inference=1 measurement=5 production=1	defer
+D376	https://openalex.org/W7222842440	0		no abstract
+D355	https://openalex.org/W7224007147	87	control=1 inference=4 measurement=3 limits=1	prioritize
+D356	https://openalex.org/W7224954337	123	control=5 inference=1 measurement=1	prioritize
+D353	https://openalex.org/W7235688432	223	control=2 inference=1 measurement=8 production=2	prioritize
+D336	https://openalex.org/W7236292736	65	control=1 inference=1 production=1	defer
+D380	https://openalex.org/W7236399666	22	control=1 inference=1 measurement=1	prioritize
+D358	https://openalex.org/W7239840825	172	control=2 inference=2 measurement=3 production=2 limits=1	prioritize
+D379	https://openalex.org/W7242281653	410	control=1 inference=8 measurement=20 production=1 limits=1	prioritize
+D378	https://openalex.org/W7242361856	0		no abstract
+D369	https://openalex.org/W7242513679	279	control=3 measurement=2 limits=1	defer
+D359	https://openalex.org/W7242609312	158	inference=4 measurement=1 limits=1	defer
+D357	https://openalex.org/W7249418783	200	inference=4 measurement=1	defer
+D363	https://openalex.org/W7249582645	0		no abstract
+D354	https://openalex.org/W7252572392	163	control=1 measurement=5 limits=3	defer
+D371	https://openalex.org/W7254165283	261	inference=5 measurement=2 production=1	defer
+D337	https://openalex.org/W7254255528	0		no abstract
+D389	https://openalex.org/W4415137654	163	inference=1 measurement=3 production=1	defer
+D388	https://openalex.org/W4414290345	177	inference=7 measurement=6 production=5 limits=2	defer
+D387	https://openalex.org/W4393399908	159	inference=6 measurement=9 production=2 limits=2	defer
+D391	https://openalex.org/W4409248836	175	inference=4 measurement=10 production=1	defer
+D397	https://openalex.org/W4413019871	144	inference=5 measurement=5 limits=1	defer
+D398	https://openalex.org/W4414946431	0		no abstract
+D403	https://openalex.org/W4417280485	199	inference=5 measurement=9	defer
+D425	https://openalex.org/W7154158908	176	inference=7 measurement=7 production=3 limits=1	defer
+D399	https://openalex.org/W7155413969	202	inference=5 measurement=6 production=1	defer
+D410	https://openalex.org/W7127953631	227	inference=4 measurement=14	defer
+D417	https://openalex.org/W7204823529	227	control=3 inference=3 measurement=20	prioritize
+D429	https://openalex.org/W7125813100	210	control=3 inference=4 measurement=4 production=1 limits=1	prioritize
+D392	https://openalex.org/W4399074329	148	control=1 inference=6 measurement=8 production=1	prioritize
+D393	https://openalex.org/W4416156613	148	inference=3 measurement=7 production=1	defer
+D414	https://openalex.org/W4409047589	190	control=1 inference=4 measurement=9 production=2 limits=2	prioritize
+D426	https://openalex.org/W7214318978	269	control=2 inference=2 measurement=12	prioritize
+D382	https://openalex.org/W7139098945	244	control=2 measurement=2 production=1	defer
+D390	https://openalex.org/W7122613293	104	inference=4 measurement=4	defer
+D408	https://openalex.org/W7164959781	179	inference=4 measurement=9 production=2 limits=2	defer
+D394	https://openalex.org/W7165628411	218	control=1 inference=6 measurement=10 production=3 limits=1	prioritize
+D409	https://openalex.org/W7161008126	206	control=1 inference=1 measurement=11 production=3	prioritize
+D427	https://openalex.org/W7161249719	185	inference=4 measurement=11 production=2 limits=1	defer
+D428	https://openalex.org/W7160913662	206	inference=2 measurement=13 production=2 limits=1	defer
+D430	https://openalex.org/W7163366670	0		no abstract
+D396	https://openalex.org/W7225160122	241	inference=6 measurement=14 production=1	defer
+D395	https://openalex.org/W4408324844	134	control=1 inference=1 measurement=6 production=1 limits=1	prioritize
+D415	https://openalex.org/W4413361501	310	inference=6 measurement=11 production=2	defer
+D432	https://openalex.org/W7140632280	176	inference=1 measurement=6 production=1	defer
+D416	https://openalex.org/W7165560974	229	inference=7 measurement=6 production=1	defer
+D404	https://openalex.org/W7165672824	191	inference=3 measurement=13 production=3	defer
+D418	https://openalex.org/W4417452288	174	inference=6 measurement=9	defer
+D412	https://openalex.org/W7125143085	119	inference=2 measurement=3	defer
+D421	https://openalex.org/W7128618022	246	inference=6 measurement=8 production=2	defer
+D419	https://openalex.org/W7159610481	200	inference=7 measurement=5 production=1	defer
+D423	https://openalex.org/W7165807940	193	inference=3 measurement=6 production=2	defer
+D420	https://openalex.org/W7168426856	198	inference=6 measurement=5 production=1	defer
+D384	https://openalex.org/W7203869940	903	control=2 inference=2 measurement=15 limits=1	prioritize
+D413	https://openalex.org/W7213486671	280	control=1 inference=3 measurement=14 production=1	prioritize
+D383	https://openalex.org/W7213747028	326	inference=1 measurement=6 limits=4	defer
+D386	https://openalex.org/W7214330689	885	control=2 inference=1 measurement=10 production=2 limits=1	prioritize
+D407	https://openalex.org/W7214375363	122	inference=1	defer
+D401	https://openalex.org/W7215038666	124	control=6 inference=4 measurement=10 limits=2	prioritize
+D411	https://openalex.org/W7220863298	155	inference=2 measurement=3 limits=1	defer
+D422	https://openalex.org/W7221779388	232	inference=4 measurement=7 limits=1	defer
+D424	https://openalex.org/W7225291662	290	control=1 inference=2 measurement=9 production=1	prioritize
+D400	https://openalex.org/W7233531281	341	control=4 inference=5 measurement=17 production=2	prioritize
+D431	https://openalex.org/W7240093018	192	inference=7 measurement=5	defer
+D402	https://openalex.org/W7248853911	209	inference=4 measurement=7 production=1	defer
+D406	https://openalex.org/W7252674140	0		no abstract
+D385	https://openalex.org/W7253020459	299	control=1 measurement=7 production=1	defer
+D444	https://openalex.org/W7171813800	177	inference=5 measurement=6 production=1	defer
+D435	https://openalex.org/W4406033135	175	inference=3 measurement=3	defer
+D446	https://openalex.org/W7133328570	192	inference=3 measurement=5 production=1	defer
+D467	https://openalex.org/W7165152889	193	control=2 inference=7 measurement=7 limits=1	prioritize
+D454	https://openalex.org/W7204961119	246	inference=5 measurement=11 production=2	defer
+D456	https://openalex.org/W7221825422	190	inference=1 measurement=9 limits=1	defer
+D455	https://openalex.org/W7128428047	156	measurement=5	defer
+D448	https://openalex.org/W7168414276	181	control=3 inference=2 measurement=1 production=1	prioritize
+D459	https://openalex.org/W7212049333	227	control=4 inference=5 measurement=10 production=1	prioritize
+D450	https://openalex.org/W4414489014	151	inference=4 measurement=9 production=1	defer
+D471	https://openalex.org/W7161597184	174	control=1 inference=1 measurement=3	prioritize
+D434	https://openalex.org/W7166665576	169	inference=5 measurement=4 production=1	defer
+D482	https://openalex.org/W7166718247	0		no abstract
+D457	https://openalex.org/W7167503558	258	control=1 inference=7 measurement=7 production=2 limits=2	prioritize
+D458	https://openalex.org/W7170149634	192	inference=4 measurement=5	defer
+D462	https://openalex.org/W7171956111	194	inference=2 measurement=7 limits=2	defer
+D470	https://openalex.org/W7202263584	0		no abstract
+D433	https://openalex.org/W4409132068	92	inference=1 measurement=7	defer
+D468	https://openalex.org/W4411345920	74	inference=2 measurement=1 production=1	defer
+D445	https://openalex.org/W4411447158	198	control=1 inference=4 measurement=3	prioritize
+D469	https://openalex.org/W4416550155	154	measurement=1 production=1	defer
+D449	https://openalex.org/W7130687618	318	inference=7 measurement=14 production=3	defer
+D472	https://openalex.org/W7134955531	125	inference=2 measurement=2 limits=1	defer
+D481	https://openalex.org/W7135377824	300	inference=5 measurement=8 production=3 limits=1	defer
+D453	https://openalex.org/W7151359657	179	inference=4 measurement=5 production=1	defer
+D452	https://openalex.org/W7153000899	136	inference=3 measurement=2	defer
+D440	https://openalex.org/W7155083305	144	inference=2 measurement=3 production=1	defer
+D478	https://openalex.org/W7158171213	152	inference=3 measurement=4 production=3	defer
+D474	https://openalex.org/W7160443924	177	inference=5 measurement=5 production=3 limits=1	defer
+D484	https://openalex.org/W7160967278	264	inference=1 production=1	defer
+D476	https://openalex.org/W7168246156	754	inference=20 measurement=3	defer
+D483	https://openalex.org/W7172399664	0		no abstract
+D439	https://openalex.org/W7203826518	198	inference=2 measurement=9 production=2 limits=2	defer
+D480	https://openalex.org/W7203971338	0		no abstract
+D466	https://openalex.org/W7204659816	142	inference=1 measurement=6 production=1	defer
+D441	https://openalex.org/W7208820377	0		no abstract
+D465	https://openalex.org/W7212036685	147	control=4 inference=3 measurement=7 production=1	prioritize
+D461	https://openalex.org/W7213032849	0		no abstract
+D436	https://openalex.org/W7214364132	358	measurement=6 limits=1	defer
+D477	https://openalex.org/W7214901659	0		no abstract
+D464	https://openalex.org/W7220904997	59	inference=1 measurement=1 limits=1	defer
+D479	https://openalex.org/W7221835407	183	inference=3 measurement=3	defer
+D460	https://openalex.org/W7222663930	139	inference=3 measurement=1	defer
+D451	https://openalex.org/W7223667681	0		no abstract
+D443	https://openalex.org/W7224306523	0		no abstract
+D475	https://openalex.org/W7224444594	165	inference=1 measurement=7	defer
+D442	https://openalex.org/W7225095404	280	control=1 inference=4 measurement=6 production=1	prioritize
+D438	https://openalex.org/W7225317866	194	inference=4 measurement=9 limits=2	defer
+D473	https://openalex.org/W7225660825	0		no abstract
+D437	https://openalex.org/W7251927433	222	inference=1 measurement=7 production=2	defer
+D521	https://openalex.org/W4386395487	251	control=1 inference=3 measurement=8	prioritize
+D494	https://openalex.org/W4409963643	161	control=4 inference=4 production=1	defer
+D523	https://openalex.org/W4408903522	144	control=1 inference=2 measurement=4	prioritize
+D496	https://openalex.org/W7203728158	235	control=2 inference=4 measurement=5 production=7 limits=2	prioritize
+D506	https://openalex.org/W4414878473	198	control=1 inference=3 measurement=6	prioritize
+D502	https://openalex.org/W7134918311	218	inference=3 measurement=14 production=3 limits=1	defer
+D492	https://openalex.org/W4412987189	211	control=1 inference=3 measurement=6 production=1 limits=1	prioritize
+D512	https://openalex.org/W7127603034	204	control=5 inference=5 measurement=2	prioritize
+D519	https://openalex.org/W7140227643	240	control=11 inference=3 measurement=2	prioritize
+D518	https://openalex.org/W7204486309	193	inference=4 measurement=7 production=3	defer
+D522	https://openalex.org/W4413014945	145	control=4 inference=2 measurement=7 production=1	prioritize
+D535	https://openalex.org/W7172503556	223	control=7 inference=2 measurement=2	prioritize
+D536	https://openalex.org/W7225759709	265	control=1 inference=2 measurement=2 limits=1	prioritize
+D532	https://openalex.org/W7134032903	177	control=2 inference=3 measurement=9 production=1	prioritize
+D528	https://openalex.org/W7165045749	190	control=2 inference=4 measurement=4 production=2	prioritize
+D525	https://openalex.org/W4416386163	251	control=1 inference=4 measurement=9 production=2	prioritize
+D520	https://openalex.org/W7111190969	272	control=3 inference=5 measurement=4 production=1	prioritize
+D498	https://openalex.org/W7155528434	190	control=4 inference=6 measurement=5 production=1	prioritize
+D534	https://openalex.org/W7204552775	190	control=2 inference=3 measurement=4	prioritize
+D493	https://openalex.org/W7213276968	0		no abstract
+D530	https://openalex.org/W7164837420	141	inference=1 measurement=2 limits=1	defer
+D511	https://openalex.org/W7224935868	177	control=5 inference=2 measurement=9 production=4 limits=1	prioritize
+D509	https://openalex.org/W7226023581	183	control=4 inference=3 measurement=1	prioritize
+D517	https://openalex.org/W4404405709	221	control=3 inference=4	defer
+D524	https://openalex.org/W4409047782	137	control=1 inference=5 measurement=2 production=1	prioritize
+D495	https://openalex.org/W4394952072	179	control=1 inference=6 measurement=4 production=1	prioritize
+D533	https://openalex.org/W4413360469	115	inference=3 measurement=2 production=2	defer
+D491	https://openalex.org/W4405766252	183	control=3 inference=3 measurement=1 production=1	prioritize
+D529	https://openalex.org/W4415745039	199	control=3 inference=5 measurement=11 production=1 limits=2	prioritize
+D516	https://openalex.org/W7125902324	186	control=2 inference=6 measurement=5 production=2	prioritize
+D527	https://openalex.org/W4415428898	296	inference=4 measurement=1 limits=4	defer
+D510	https://openalex.org/W7129068641	180	control=1 inference=4 measurement=2 production=1	prioritize
+D504	https://openalex.org/W7160806994	158	control=1 inference=3 measurement=1 production=2	prioritize
+D513	https://openalex.org/W7162194745	162	inference=4 measurement=4 production=1	defer
+D526	https://openalex.org/W7167721613	189	inference=6 measurement=4 production=2 limits=3	defer
+D505	https://openalex.org/W7201855024	138	control=1 inference=3 measurement=4 production=1 limits=1	prioritize
+D497	https://openalex.org/W7203831259	140	inference=5 measurement=2	defer
+D490	https://openalex.org/W7208755116	222	inference=2 measurement=5 production=2	defer
+D507	https://openalex.org/W7222895773	0		no abstract
+D503	https://openalex.org/W7225266882	133	control=1 inference=1 measurement=2 production=2	prioritize
+D485	https://openalex.org/W7225749928	177	inference=1 measurement=4	defer
+D499	https://openalex.org/W7236531017	324	inference=1 measurement=2	defer
+D500	https://openalex.org/W7237137122	196	inference=3 measurement=1 production=6	defer
+D514	https://openalex.org/W7239370362	214	control=8 inference=2 measurement=3	prioritize
+D487	https://openalex.org/W7242018826	127	inference=1 measurement=2	defer
+D508	https://openalex.org/W7246288764	224	inference=1 measurement=3	defer
+D488	https://openalex.org/W7247705076	40	control=2 inference=1 measurement=1	prioritize
+D531	https://openalex.org/W7250141816	241	inference=4 measurement=2 production=1	defer
+D489	https://openalex.org/W7250271680	79	production=1 limits=1	defer
+D515	https://openalex.org/W7252691435	224	inference=5 measurement=5 production=1 limits=1	defer
+D548	https://openalex.org/W4391045969	232	control=3 inference=6 measurement=7	prioritize
+D554	https://openalex.org/W4395112660	144	control=1 inference=9 measurement=1	prioritize
+D551	https://openalex.org/W4401176373	195	inference=6	defer
+D547	https://openalex.org/W4404401018	191	inference=4	defer
+D545	https://openalex.org/W4399453677	205	control=7 inference=6 measurement=7	prioritize
+D553	https://openalex.org/W4393853379	231	control=2 inference=3 measurement=5	prioritize
+D558	https://openalex.org/W4412915583	144	inference=5 measurement=2 production=2	defer
+D549	https://openalex.org/W4402698921	210	inference=6 measurement=6	defer
+D555	https://openalex.org/W4404386015	206	control=6 inference=7 measurement=10 production=2	prioritize
+D559	https://openalex.org/W4416130616	174	control=1 inference=6 production=2 limits=1	defer
+D585	https://openalex.org/W4415159602	113	control=2 inference=7 measurement=3	prioritize
+D577	https://openalex.org/W7123863483	163	inference=6 measurement=5 production=2 limits=1	defer
+D574	https://openalex.org/W7164407938	0		no abstract
+D580	https://openalex.org/W7125816356	182	control=5 inference=1 measurement=2 production=1	prioritize
+D610	https://openalex.org/W7106683035	190	inference=3 measurement=2 production=2 limits=2	defer
+D569	https://openalex.org/W7167052865	179	control=2 inference=3 measurement=6 production=2	prioritize
+D562	https://openalex.org/W4395444122	256	inference=8 measurement=11 production=2	defer
+D575	https://openalex.org/W4403928597	174	control=4 inference=2 measurement=5	prioritize
+D570	https://openalex.org/W4417301662	209	control=5 inference=5 measurement=6 limits=2	prioritize
+D542	https://openalex.org/W7115591864	228	control=2 inference=4 measurement=6 production=1	prioritize
+D586	https://openalex.org/W7157740106	264	control=5 inference=5 measurement=13	prioritize
+D599	https://openalex.org/W7212074851	203	control=2 inference=3 measurement=12	prioritize
+D590	https://openalex.org/W7162668942	83	inference=3	defer
+D609	https://openalex.org/W7206180829	232	control=3 inference=4 measurement=13	prioritize
+D537	https://openalex.org/W7213242885	227	control=3 inference=2 measurement=7 production=1 limits=1	prioritize
+D601	https://openalex.org/W7213306050	147	control=6 inference=4 measurement=6 production=1	prioritize
+D594	https://openalex.org/W4405955708	176	control=2 inference=7 measurement=5 production=1	prioritize
+D591	https://openalex.org/W4417358291	146	control=2 inference=8 measurement=1 production=2	prioritize
+D573	https://openalex.org/W4394945030	135	control=3 inference=3 measurement=2	prioritize
+D611	https://openalex.org/W4416123699	225	control=7 inference=1 measurement=8 production=3 limits=1	prioritize
+D538	https://openalex.org/W7165636259	0		no abstract
+D541	https://openalex.org/W7222796706	0		no abstract
+D564	https://openalex.org/W4394007410	118	control=1 inference=3 measurement=3	prioritize
+D613	https://openalex.org/W7117706198	161	control=3 inference=2 measurement=6 production=1 limits=1	prioritize
+D598	https://openalex.org/W4404995266	211	control=3 inference=4 measurement=10	prioritize
+D614	https://openalex.org/W4415254670	227	control=2 inference=3 measurement=4 production=3	prioritize
+D566	https://openalex.org/W4409282468	176	control=3 inference=7 measurement=4	prioritize
+D608	https://openalex.org/W4413921941	140	control=1 inference=3 measurement=4 production=1 limits=2	prioritize
+D587	https://openalex.org/W4398191894	185	inference=4 measurement=1 production=1 limits=1	defer
+D588	https://openalex.org/W4416204966	240	control=2 inference=3 measurement=7 production=3	prioritize
+D592	https://openalex.org/W7124748741	0		no abstract
+D602	https://openalex.org/W7125712293	0		no abstract
+D596	https://openalex.org/W7130335064	235	control=3 inference=5 measurement=2	prioritize
+D603	https://openalex.org/W7155467103	228	control=2 inference=7 measurement=5	prioritize
+D539	https://openalex.org/W7163188541	183	control=2 inference=4 measurement=3 production=2	prioritize
+D612	https://openalex.org/W7203721869	225	control=6 inference=4 measurement=8 production=3	prioritize
+D595	https://openalex.org/W7220406492	185	measurement=2 production=2	defer
+D605	https://openalex.org/W7220651972	296	control=1 inference=2 measurement=1 production=2 limits=2	prioritize
+D540	https://openalex.org/W7222730985	243	inference=4 measurement=5 production=1	defer
+D607	https://openalex.org/W7224388053	153	control=1 inference=4 measurement=4 production=4	prioritize
+D639	https://openalex.org/W4404401017	161	control=1 inference=4 measurement=1 production=1	prioritize
+D637	https://openalex.org/W4394998727	291	control=10 inference=9 measurement=9 production=1 limits=1	prioritize
+D634	https://openalex.org/W4390529219	204	control=6 inference=4 measurement=6	prioritize
+D643	https://openalex.org/W4407218342	147	control=2 inference=5 measurement=4	prioritize
+D642	https://openalex.org/W4406023746	257	control=5 inference=3 measurement=4 production=1 limits=1	prioritize
+D617	https://openalex.org/W7163377493	206	control=1 inference=3 measurement=4	prioritize
+D615	https://openalex.org/W7140701946	166	inference=5 measurement=4 production=1	defer
+D683	https://openalex.org/W7133492435	122	control=5 inference=3 measurement=2 production=1 limits=2	prioritize
+D684	https://openalex.org/W7225268175	268	control=2 measurement=6	defer
+D651	https://openalex.org/W7166714548	165	control=1 inference=1 measurement=8 production=2	prioritize
+D671	https://openalex.org/W7169842850	211	control=3 inference=3 measurement=11 production=3	prioritize
+D652	https://openalex.org/W4416056890	207	inference=13 measurement=1 production=4 limits=1	defer
+D616	https://openalex.org/W7213943289	235	control=1 inference=4 measurement=5 production=2 limits=1	prioritize
+D641	https://openalex.org/W4388092893	149	control=1 inference=5 measurement=2	prioritize
+D697	https://openalex.org/W4416010209	142	inference=2 measurement=1 limits=1	defer
+D625	https://openalex.org/W7152479166	159	control=2 measurement=6 production=2	defer
+D655	https://openalex.org/W7152553091	108	control=2 inference=1 measurement=7	prioritize
+D689	https://openalex.org/W7162305569	226	control=1 measurement=7 production=4	defer
+D677	https://openalex.org/W7214804350	207	control=2 inference=1 measurement=5 production=1	prioritize
+D650	https://openalex.org/W4396570435	188	control=2 inference=9 measurement=3 production=1	prioritize
+D679	https://openalex.org/W7160984310	183	inference=2 measurement=2 production=1 limits=1	defer
+D619	https://openalex.org/W7214235551	167	control=2 inference=6 measurement=7 production=3	prioritize
+D665	https://openalex.org/W7252441431	176	control=6 inference=4 measurement=3 production=1	prioritize
+D618	https://openalex.org/W4416681926	185	control=1 inference=4 measurement=1 limits=1	prioritize
+D682	https://openalex.org/W7116442584	147	control=2 inference=3 measurement=5 limits=1	prioritize
+D687	https://openalex.org/W4402813517	109	inference=3 production=1	defer
+D694	https://openalex.org/W7133354015	0		no abstract
+D626	https://openalex.org/W7151369874	0		no abstract
+D664	https://openalex.org/W7157547649	222	control=3 measurement=5 limits=1	defer
+D681	https://openalex.org/W7163526492	127	control=1 inference=1 measurement=4 limits=1	prioritize
+D685	https://openalex.org/W7165115141	0		no abstract
+D702	https://openalex.org/W7166131982	0		no abstract
+D627	https://openalex.org/W7172414975	182	control=5 inference=4 measurement=5	prioritize
+D691	https://openalex.org/W7172428300	234	inference=1	defer
+D670	https://openalex.org/W7199433487	1297	control=8 limits=1	defer
+D657	https://openalex.org/W7214027159	165	control=1 inference=1 measurement=8 production=2	prioritize
+D668	https://openalex.org/W7214611284	300	control=5 inference=5 measurement=4	prioritize
+D621	https://openalex.org/W7216279703	194	control=5 inference=2 measurement=9 production=3 limits=1	prioritize
+D623	https://openalex.org/W7223210730	96	control=4 inference=1	defer
+D701	https://openalex.org/W7223744381	50	inference=1 measurement=1	defer
+D695	https://openalex.org/W7226057823	257	control=3 inference=3 measurement=9	prioritize
+D620	https://openalex.org/W7234603782	45	inference=1 measurement=1 production=1	defer
+D706	https://openalex.org/W7236071528	248	control=5 measurement=8 production=1 limits=1	defer
+D628	https://openalex.org/W7236784481	282	control=5 measurement=7	defer
+D631	https://openalex.org/W7238846139	218	control=1 inference=2 measurement=5	prioritize
+D624	https://openalex.org/W7241572001	210	control=1 inference=6 measurement=6	prioritize
+D673	https://openalex.org/W7242001293	203	control=2 measurement=1 production=1 limits=1	defer
+D703	https://openalex.org/W7251902400	0		no abstract
+D709	https://openalex.org/W7252703784	108	inference=2 measurement=1 limits=1	defer
+D622	https://openalex.org/W7252904983	175	control=3 inference=2 measurement=2	prioritize
+D720	https://openalex.org/W4383604511	264	control=1 inference=4 measurement=3	prioritize
+D726	https://openalex.org/W4413360549	160	control=3 inference=2 measurement=6 limits=1	prioritize
+D725	https://openalex.org/W4411485931	76	inference=4	defer
+D742	https://openalex.org/W7127147162	178	control=3 inference=4 measurement=11 production=3	prioritize
+D740	https://openalex.org/W7162801735	189	inference=3 measurement=2	defer
+D727	https://openalex.org/W4405173146	180	control=9 inference=5 measurement=5 production=1	prioritize
+D797	https://openalex.org/W7118199371	213	control=1 inference=4 measurement=5 production=4	prioritize
+D757	https://openalex.org/W7225760003	240	inference=2 measurement=2 production=3	defer
+D721	https://openalex.org/W4405096465	263	control=3 inference=11 measurement=2 limits=2	prioritize
+D762	https://openalex.org/W7138101385	208	control=2 inference=5 measurement=2	prioritize
+D751	https://openalex.org/W4415435760	329	inference=12 measurement=8 production=3 limits=1	defer
+D734	https://openalex.org/W7225432080	207	inference=2 measurement=2 production=2	defer
+D770	https://openalex.org/W7168160883	114	control=5 inference=4 measurement=5	prioritize
+D752	https://openalex.org/W7128376127	153	control=1 inference=3 measurement=4 production=2	prioritize
+D760	https://openalex.org/W7214631093	171	inference=3 measurement=3 production=4	defer
+D748	https://openalex.org/W7117876068	194	control=3 inference=8 measurement=8	prioritize
+D756	https://openalex.org/W7162626604	210	control=3 inference=2	defer
+D779	https://openalex.org/W7213563761	184	control=2 inference=2 measurement=2 limits=1	prioritize
+D803	https://openalex.org/W7221054667	244	control=2 inference=4 measurement=4 production=2	prioritize
+D775	https://openalex.org/W7160203323	88	control=2 inference=1 measurement=1 production=1 limits=2	prioritize
+D730	https://openalex.org/W7163215988	189	control=4 inference=2 measurement=4	prioritize
+D794	https://openalex.org/W7169785612	40	measurement=2	defer
+D761	https://openalex.org/W7169810816	33	control=1 inference=1 measurement=3	prioritize
+D778	https://openalex.org/W7172211945	0		no abstract
+D798	https://openalex.org/W7222998834	231	control=7 inference=4 measurement=7 production=6 limits=1	prioritize
+D795	https://openalex.org/W7224614586	0		no abstract
+D777	https://openalex.org/W7247811873	235	inference=1 measurement=3	defer
+D728	https://openalex.org/W4414198863	212	control=1 inference=8 measurement=5 production=1 limits=1	prioritize
+D743	https://openalex.org/W7116040269	288	control=2 inference=2 measurement=1	prioritize
+D746	https://openalex.org/W4407953495	35	inference=4	defer
+D716	https://openalex.org/W4404782733	140	inference=4 measurement=1 limits=1	defer
+D722	https://openalex.org/W4405272689	187	control=2 inference=6 measurement=4	prioritize
+D741	https://openalex.org/W4405253360	88	measurement=1	defer
+D768	https://openalex.org/W4414499694	172	control=1 inference=4 measurement=4	prioritize
+D786	https://openalex.org/W7117258492	267	control=2 inference=6 measurement=5 limits=2	prioritize
+D764	https://openalex.org/W7128723494	0		no abstract
+D783	https://openalex.org/W7138927244	149	inference=6 measurement=4 production=2	defer
+D785	https://openalex.org/W7154628430	164	control=4 inference=2 measurement=5	prioritize
+D787	https://openalex.org/W7162105669	194	control=6 inference=3 measurement=4	prioritize
+D782	https://openalex.org/W7202268954	383	control=6 inference=4 measurement=8 production=2	prioritize
+D710	https://openalex.org/W7208818919	0		no abstract
+D758	https://openalex.org/W7212361308	197	control=3 inference=1 measurement=15 production=1 limits=2	prioritize
+D759	https://openalex.org/W7213257839	267	control=4 inference=7 measurement=4 production=1 limits=1	prioritize
+D723	https://openalex.org/W7220914775	106	inference=1	defer
+D788	https://openalex.org/W7221815260	150	control=9 inference=2 measurement=5 production=1	prioritize
+D712	https://openalex.org/W7225650057	135	control=1 inference=1 production=1	defer
+D729	https://openalex.org/W7247812398	166	control=3 inference=4 measurement=4	prioritize
+D784	https://openalex.org/W7252681025	0		no abstract
+D771	https://openalex.org/W7253815764	239	control=7 inference=3 measurement=5	prioritize
+D732	https://openalex.org/W7254223831	10		defer
+D894	https://openalex.org/W7104000765	247	control=3 inference=2 measurement=4 production=1	prioritize
+D1009	https://openalex.org/W7129366143	168	control=3 inference=4 measurement=3 production=1	prioritize
+D857	https://openalex.org/W7167886447	293	control=15 inference=1 measurement=6 production=2 limits=1	prioritize
+D1000	https://openalex.org/W7172404678	155	control=4 inference=1 measurement=4 limits=1	prioritize
+D912	https://openalex.org/W7171516088	213	control=1 inference=3 measurement=5 production=3 limits=1	prioritize
+D1003	https://openalex.org/W4406879595	168	control=4 inference=4 measurement=3	prioritize
+D835	https://openalex.org/W7162798286	189	control=2 inference=5 measurement=2 limits=1	prioritize
+D809	https://openalex.org/W7163065829	287	inference=2 measurement=4 production=1	defer
+D822	https://openalex.org/W7154973447	200	control=8 inference=3 measurement=18 production=2	prioritize
+D830	https://openalex.org/W7220468565	154	inference=3 measurement=1	defer
+D1001	https://openalex.org/W4416123858	173	control=4 inference=1 measurement=5	prioritize
+D956	https://openalex.org/W7206181811	169	control=5 inference=2 measurement=7	prioritize
+D957	https://openalex.org/W7224113925	133	control=4 inference=1 measurement=2	prioritize
+D823	https://openalex.org/W7161542822	288	control=5 inference=2 measurement=5 limits=1	prioritize
+D967	https://openalex.org/W7164046970	188	control=5 inference=3 measurement=11 production=2 limits=2	prioritize
+D980	https://openalex.org/W4415939118	197	control=5 inference=6 measurement=8 production=2	prioritize
+D1007	https://openalex.org/W4417469594	189	control=5 measurement=8 production=1 limits=1	defer
+D973	https://openalex.org/W7167270207	202	control=4 inference=3 measurement=2 production=1	prioritize
+D1004	https://openalex.org/W2093908039	0		no abstract
+D998	https://openalex.org/W7165035654	258	control=5 measurement=3	defer
+D1011	https://openalex.org/W7172350053	236	control=2 inference=1 measurement=3 production=1	prioritize
+D982	https://openalex.org/W7214772395	179	control=6 inference=3 measurement=10 production=3	prioritize
+D853	https://openalex.org/W7223240645	90	inference=2 measurement=2	defer
+D974	https://openalex.org/W7225178322	239	control=9 inference=1 measurement=4	prioritize
+D833	https://openalex.org/W7242145776	313	production=1	defer
+D1008	https://openalex.org/W2765363058	154	measurement=1	defer
+D966	https://openalex.org/W4409908207	0		no abstract
+D1010	https://openalex.org/W3121779841	40		defer
+D1012	https://openalex.org/W4408355721	142	inference=1 measurement=3	defer
+D970	https://openalex.org/W4408795303	166	control=4 inference=7 measurement=2 limits=1	prioritize
+D1014	https://openalex.org/W1987008320	0		no abstract
+D1006	https://openalex.org/W3126435409	19	control=1	defer
+D810	https://openalex.org/W4415981641	276	inference=6 measurement=3	defer
+D836	https://openalex.org/W7127225950	61	control=1 inference=2 measurement=2 production=2 limits=1	prioritize
+D999	https://openalex.org/W7138994111	119	measurement=1 production=1	defer
+D926	https://openalex.org/W7155704535	228	control=4 inference=3 measurement=1 production=6 limits=7	prioritize
+D816	https://openalex.org/W7160605856	249	control=6 inference=2 measurement=2	prioritize
+D1015	https://openalex.org/W7165631078	165	control=2 inference=1 measurement=3 limits=1	prioritize
+D995	https://openalex.org/W7171625853	220	control=6 inference=2 measurement=6 production=4 limits=1	prioritize
+D825	https://openalex.org/W7172488040	93	inference=1 measurement=4 limits=1	defer
+D994	https://openalex.org/W7204097925	156	control=4 inference=3 measurement=8	prioritize
+D808	https://openalex.org/W7220115163	164	control=6 inference=4 measurement=6 production=2	prioritize
+D865	https://openalex.org/W7222681451	0		no abstract
+D813	https://openalex.org/W7223874383	222	control=5 inference=2 measurement=3	prioritize
+D996	https://openalex.org/W7223999171	223	control=9 inference=5 measurement=5	prioritize
+D846	https://openalex.org/W7225189684	243	control=4 inference=1 measurement=3 limits=1	prioritize
+D1016	https://openalex.org/W7234743110	191	control=4 inference=3 measurement=1 production=1	prioritize
+D817	https://openalex.org/W7248831727	107	inference=1 limits=2	defer
+D948	https://openalex.org/W7250277504	237	control=3 inference=2 measurement=7 production=4 limits=1	prioritize
+D1013	https://openalex.org/W7253065352	208	control=3 inference=2 measurement=4 production=3	prioritize
+D1060	https://openalex.org/W4415799217	226	inference=1 limits=2	defer
+D1057	https://openalex.org/W4417150458	278	control=3 inference=5 measurement=1 production=1	prioritize
+D1058	https://openalex.org/W4406071672	155	inference=1	defer
+D1061	https://openalex.org/W4404340748	220	control=2 inference=4 measurement=6 production=1 limits=1	prioritize
+D1059	https://openalex.org/W4402670433	155	inference=2 measurement=1	defer
+D1068	https://openalex.org/W4407123430	185	inference=3 measurement=1 limits=2	defer
+D1062	https://openalex.org/W7161003197	168	inference=3 production=1 limits=1	defer
+D1064	https://openalex.org/W4416440225	174	control=1 inference=3	defer
+D1030	https://openalex.org/W7202171793	176	control=2 inference=1 measurement=5 production=1 limits=1	prioritize
+D1069	https://openalex.org/W4417287129	180	inference=2 measurement=1 production=2 limits=1	defer
+D1020	https://openalex.org/W7134898416	197	control=1 inference=1 measurement=3 limits=1	prioritize
+D1065	https://openalex.org/W4415275681	203	inference=1 production=1	defer
+D1022	https://openalex.org/W7164545641	230	control=3 inference=2 measurement=3 production=1	prioritize
+D1028	https://openalex.org/W7134902181	207		defer
+D1023	https://openalex.org/W7171978102	216	control=3 inference=5 production=1 limits=1	defer
+D1029	https://openalex.org/W7116368391	230	control=3 inference=3 measurement=3	prioritize
+D1066	https://openalex.org/W7117482383	157	inference=3 limits=3	defer
+D1032	https://openalex.org/W4413756934	167	control=3 inference=4 measurement=3 production=1 limits=2	prioritize
+D1067	https://openalex.org/W4416035932	158	limits=1	defer
+D1026	https://openalex.org/W7163396649	159	control=5 inference=1 measurement=2 production=1	prioritize
+D1024	https://openalex.org/W7214040615	208	control=10 measurement=1 production=3	defer
+D1054	https://openalex.org/W7125642105	230	control=1 inference=1 measurement=5 production=6 limits=1	prioritize
+D1049	https://openalex.org/W7167041913	255	control=4 inference=4 measurement=5	prioritize
+D1035	https://openalex.org/W7202212155	143	control=1 inference=1 measurement=1	prioritize
+D1048	https://openalex.org/W7214505269	69	control=1 inference=2	defer
+D1051	https://openalex.org/W7223249590	261	control=1 inference=3 measurement=2	prioritize
+D1047	https://openalex.org/W7116918470	225	inference=7 measurement=11 production=1 limits=2	defer
+D1025	https://openalex.org/W7117572630	131	control=4 measurement=2	defer
+D1033	https://openalex.org/W92034713	202	measurement=1	defer
+D1055	https://openalex.org/W4394642061	249	control=2 measurement=3	defer
+D1031	https://openalex.org/W4309375081	236	control=5 measurement=1 production=2	defer
+D1056	https://openalex.org/W2794081270	131		defer
+D1050	https://openalex.org/W4416954980	201	control=1 inference=2 measurement=3 production=1 limits=1	prioritize
+D1041	https://openalex.org/W2022304750	151	control=4	defer
+D1052	https://openalex.org/W4206760012	151	control=2	defer
+D1042	https://openalex.org/W4200299134	228	control=4 measurement=1 production=1	defer
+D1019	https://openalex.org/W2550518666	164	control=1	defer
+D1044	https://openalex.org/W614135946	0		no abstract
+D1034	https://openalex.org/W7135229044	175	inference=1	defer
+D1053	https://openalex.org/W7136125456	159	control=2 inference=4 measurement=3 production=5 limits=1	prioritize
+D1038	https://openalex.org/W7162086992	145	control=2 inference=2 measurement=6 limits=2	prioritize
+D1036	https://openalex.org/W7162109966	122	control=2 inference=1 measurement=3 limits=1	prioritize
+D1018	https://openalex.org/W7201951679	0		no abstract
+D1040	https://openalex.org/W7204021752	0		no abstract
+D1037	https://openalex.org/W7225982952	149	control=2 inference=2 measurement=3 limits=1	prioritize
+D1017	https://openalex.org/W7235088010	23	control=1 inference=1 production=1	defer
+D1043	https://openalex.org/W7236585218	0		no abstract
+D1021	https://openalex.org/W7239434864	162	inference=3 measurement=3	defer
+D1045	https://openalex.org/W7248755718	116	control=1 inference=1 measurement=2	prioritize
+D1027	https://openalex.org/W7250277609	195	control=2 inference=4 measurement=1 production=4	prioritize
+D1071	https://openalex.org/W4391871644	154	inference=1 production=1 limits=1	defer
+D1094	https://openalex.org/W7196977676	172	inference=1 measurement=1	defer
+D1079	https://openalex.org/W4407806278	193	inference=1	defer
+D1075	https://openalex.org/W4416858267	184	inference=4 measurement=1	defer
+D1080	https://openalex.org/W7138266528	182	inference=3 measurement=1 limits=1	defer
+D1113	https://openalex.org/W4405035770	183	inference=2 production=1	defer
+D1114	https://openalex.org/W7212325991	168	control=4 inference=5 measurement=1 production=2	prioritize
+D1073	https://openalex.org/W7161735677	250	inference=1 measurement=2 limits=3	defer
+D1117	https://openalex.org/W4416398147	175	inference=2	defer
+D1074	https://openalex.org/W7140172034	192	inference=5 measurement=3 production=4 limits=2	defer
+D1081	https://openalex.org/W7170093618	203	inference=3 measurement=3 limits=2	defer
+D1106	https://openalex.org/W7168255689	227	inference=2 limits=2	defer
+D1072	https://openalex.org/W4402671799	185	inference=2 measurement=1	defer
+D1086	https://openalex.org/W4412887830	275	control=2 inference=3 measurement=5 limits=1	prioritize
+D1109	https://openalex.org/W4394661753	234	inference=3 measurement=3	defer
+D1112	https://openalex.org/W7214147113	265	control=2 inference=4 production=4 limits=1	defer
+D1093	https://openalex.org/W7138342478	138	control=1 inference=4 measurement=3 limits=1	prioritize
+D1082	https://openalex.org/W7152191060	202	control=2 inference=4 measurement=2 limits=1	prioritize
+D1116	https://openalex.org/W7203667656	230	control=1 inference=4 measurement=1	prioritize
+D1118	https://openalex.org/W7156628940	153	inference=3 measurement=1 limits=1	defer
+D1078	https://openalex.org/W4414898386	246	control=6 inference=2 measurement=5	prioritize
+D1077	https://openalex.org/W4416020955	190	inference=1 measurement=1 limits=1	defer
+D1092	https://openalex.org/W4415957662	184	inference=4 measurement=2	defer
+D1098	https://openalex.org/W7155398280	175	inference=2 measurement=4 limits=1	defer
+D1120	https://openalex.org/W7212395600	205	control=3 inference=5 limits=1	defer
+D1083	https://openalex.org/W4403965514	188	inference=2 measurement=1	defer
+D1084	https://openalex.org/W7238670484	222	inference=5 measurement=2	defer
+D1119	https://openalex.org/W7197051966	193	inference=4 measurement=1 limits=1	defer
+D1111	https://openalex.org/W7155164613	137	inference=1 limits=2	defer
+D1123	https://openalex.org/W7223020526	471	control=7 inference=7 measurement=5 production=1 limits=1	prioritize
+D1100	https://openalex.org/W4415748216	237	control=2 inference=4 measurement=6 production=1	prioritize
+D1088	https://openalex.org/W7139954209	192	inference=1 limits=1	defer
+D1099	https://openalex.org/W7160848795	183	inference=2	defer
+D1087	https://openalex.org/W7172429072	194	inference=6 production=2 limits=2	defer
+D1089	https://openalex.org/W7212073839	208	inference=2 measurement=7 limits=1	defer
+D1097	https://openalex.org/W4415003901	228	control=2 inference=4 measurement=1	prioritize
+D1115	https://openalex.org/W4405253638	241	inference=4 measurement=1 production=1	defer
+D1105	https://openalex.org/W7124152561	198	control=1 inference=3 measurement=2	prioritize
+D1103	https://openalex.org/W7167931604	281	control=3 inference=1 measurement=2 limits=1	prioritize
+D1102	https://openalex.org/W7168133848	0		no abstract
+D1090	https://openalex.org/W7170484602	280	inference=3 measurement=2	defer
+D1104	https://openalex.org/W7170714343	6		defer
+D1076	https://openalex.org/W7171505711	147	inference=6 limits=1	defer
+D1107	https://openalex.org/W7211956120	168	inference=4 measurement=1 production=1 limits=2	defer
+D1095	https://openalex.org/W7223227356	189	inference=2 production=1	defer
+D1101	https://openalex.org/W7223763151	103	inference=3 measurement=1 limits=2	defer
+D1091	https://openalex.org/W7224935776	106	control=2 inference=2 measurement=1 limits=2	prioritize
+D1121	https://openalex.org/W7237316909	331	measurement=1 limits=2	defer
+D1108	https://openalex.org/W7252707913	0		no abstract
+D1110	https://openalex.org/W7254221923	10		defer
+D1126	https://openalex.org/W4407308523	203	inference=5 measurement=4	defer
+D1140	https://openalex.org/W4416035984	172	inference=3 measurement=1 limits=1	defer
+D1141	https://openalex.org/W4404343019	206	inference=4 production=1	defer
+D1167	https://openalex.org/W4414981984	170	inference=2 measurement=2 production=1 limits=1	defer
+D1169	https://openalex.org/W7161537040	217	control=3 inference=2 measurement=3 limits=1	prioritize
+D1152	https://openalex.org/W7202173108	258	control=2 inference=4 measurement=2 production=2	prioritize
+D1153	https://openalex.org/W7172399949	160	control=1 inference=2 measurement=4 production=1 limits=1	prioritize
+D1154	https://openalex.org/W4415101136	179	inference=5 measurement=1 limits=1	defer
+D1143	https://openalex.org/W7162302835	205	inference=3	defer
+D1145	https://openalex.org/W7166850384	180	inference=2 measurement=1 limits=1	defer
+D1163	https://openalex.org/W7166829496	227	control=2 inference=2 measurement=1	prioritize
+D1165	https://openalex.org/W7166844924	176	inference=1 measurement=2 limits=3	defer
+D1146	https://openalex.org/W7172381811	218	inference=6 measurement=2 production=2	defer
+D1166	https://openalex.org/W7125772905	183	control=1 inference=3 measurement=1 production=1 limits=2	prioritize
+D1168	https://openalex.org/W4415060521	0		no abstract
+D1125	https://openalex.org/W7161972225	140	control=1 inference=3 measurement=5 production=2	prioritize
+D1148	https://openalex.org/W7168946987	190	measurement=3 production=1 limits=1	defer
+D1124	https://openalex.org/W7225750582	260	control=1 inference=2 measurement=1	prioritize
+D1127	https://openalex.org/W7197048018	170	inference=2 measurement=1 limits=1	defer
+D1132	https://openalex.org/W7197043250	214	control=1 inference=2 measurement=9 limits=2	prioritize
+D1128	https://openalex.org/W4406093145	185	control=2 inference=4 measurement=6 limits=1	prioritize
+D1133	https://openalex.org/W7158258849	218	control=1 inference=2 measurement=2 limits=2	prioritize
+D1130	https://openalex.org/W7171875176	146	inference=1 measurement=2 production=1	defer
+D1155	https://openalex.org/W7202188789	197	inference=3 measurement=1 limits=2	defer
+D1159	https://openalex.org/W7239411652	147	control=2 inference=4 measurement=2 production=1 limits=1	prioritize
+D1172	https://openalex.org/W7239832345	178	control=5 inference=3 measurement=2 limits=1	prioritize
+D1131	https://openalex.org/W7252862900	284	inference=5 measurement=2 limits=1	defer
+D1142	https://openalex.org/W4416034604	151	inference=1 measurement=2	defer
+D1164	https://openalex.org/W4416541269	211	control=1 inference=6 measurement=5	prioritize
+D1144	https://openalex.org/W4415284284	145	control=4 inference=3 measurement=1	prioritize
+D1150	https://openalex.org/W4405029395	125	inference=2 limits=1	defer
+D1147	https://openalex.org/W4413360487	123	control=3 inference=2 measurement=6	prioritize
+D1151	https://openalex.org/W7124451264	151	inference=3 production=1	defer
+D1149	https://openalex.org/W7137046120	273	inference=2 measurement=3 production=2 limits=2	defer
+D1129	https://openalex.org/W4407693606	138	measurement=1 production=1	defer
+D1135	https://openalex.org/W7220801807	126	inference=2 measurement=2 production=1 limits=1	defer
+D1161	https://openalex.org/W7160381472	0		no abstract
+D1162	https://openalex.org/W7162449816	180	inference=2 limits=2	defer
+D1170	https://openalex.org/W7163397566	333	inference=4 measurement=1 limits=2	defer
+D1173	https://openalex.org/W7165008562	354	inference=2 measurement=1 limits=2	defer
+D1171	https://openalex.org/W7165130601	304	inference=3 measurement=1	defer
+D1157	https://openalex.org/W7169556799	0		no abstract
+D1136	https://openalex.org/W7172427218	153	inference=1 measurement=4	defer
+D1158	https://openalex.org/W7221781382	199	inference=4 measurement=5 limits=1	defer
+D1160	https://openalex.org/W7225123882	189	inference=2 measurement=3 limits=2	defer
+D1137	https://openalex.org/W7241964919	206	inference=1 measurement=4 production=1 limits=1	defer
+D1138	https://openalex.org/W7248876470	195	control=1 inference=2 measurement=2 limits=1	prioritize
+D1134	https://openalex.org/W7252714654	128	inference=1 production=1 limits=1	defer
+D1139	https://openalex.org/W7253927497	251	control=4 inference=3 measurement=3	prioritize
+D1156	https://openalex.org/W7254159454	211	control=1 inference=3 measurement=2	prioritize
+D1187	https://openalex.org/W7134067181	223	inference=1	defer
+D1195	https://openalex.org/W7138355746	259	inference=7 limits=1	defer
+D1215	https://openalex.org/W4409657546	199	inference=8 measurement=3 production=1	defer
+D1217	https://openalex.org/W4416608652	161	control=5 inference=4 measurement=11	prioritize
+D1184	https://openalex.org/W7147287851	158	control=3 inference=2 measurement=1 limits=1	prioritize
+D1185	https://openalex.org/W7165737623	202	inference=6 measurement=1 production=1 limits=2	defer
+D1203	https://openalex.org/W7171982617	229	inference=3 measurement=1 production=2 limits=1	defer
+D1224	https://openalex.org/W7153207160	239	control=3 inference=5 measurement=9 production=1 limits=2	prioritize
+D1196	https://openalex.org/W7165673528	257	control=5 inference=10 measurement=3 limits=2	prioritize
+D1218	https://openalex.org/W7213934318	251	control=4 inference=1 measurement=8	prioritize
+D1176	https://openalex.org/W4412944794	171	inference=6 measurement=1 production=3	defer
+D1219	https://openalex.org/W7124355445	195	inference=2 measurement=14 production=2 limits=2	defer
+D1216	https://openalex.org/W4415201029	155	control=1 inference=8 measurement=5	prioritize
+D1206	https://openalex.org/W4417403290	205	control=3 inference=5 measurement=5 limits=1	prioritize
+D1198	https://openalex.org/W7139065137	220	inference=3 measurement=2 limits=1	defer
+D1189	https://openalex.org/W7167702318	157	inference=1 measurement=2	defer
+D1174	https://openalex.org/W7172313221	176	control=1 inference=2 measurement=2	prioritize
+D1190	https://openalex.org/W7204592938	230	measurement=1	defer
+D1197	https://openalex.org/W7214026635	295	inference=3 measurement=5 production=3	defer
+D1222	https://openalex.org/W7223660428	232	control=6 inference=3 measurement=4 production=3 limits=1	prioritize
+D1220	https://openalex.org/W7252632513	220	control=5 inference=3 measurement=10 production=5 limits=1	prioritize
+D1201	https://openalex.org/W4414198682	252	inference=5 measurement=3 limits=1	defer
+D1214	https://openalex.org/W7126184620	185	inference=3 measurement=2	defer
+D1188	https://openalex.org/W4413360541	156	control=1 inference=5 measurement=3	prioritize
+D1223	https://openalex.org/W4403420540	145	control=4 inference=4 measurement=6	prioritize
+D1207	https://openalex.org/W4413014966	197	inference=3 measurement=2 limits=1	defer
+D1182	https://openalex.org/W7124883033	184	inference=3 measurement=3 limits=1	defer
+D1200	https://openalex.org/W7125638798	86	inference=3 measurement=1 production=1	defer
+D1211	https://openalex.org/W7131673746	143	inference=1	defer
+D1177	https://openalex.org/W7161741481	164	inference=3 measurement=1 production=1	defer
+D1192	https://openalex.org/W7164181074	172	inference=3	defer
+D1213	https://openalex.org/W7164841477	84	measurement=2	defer
+D1205	https://openalex.org/W7165192505	354	inference=2 measurement=1	defer
+D1178	https://openalex.org/W7165393706	340	inference=2 measurement=1	defer
+D1212	https://openalex.org/W7165448260	299	inference=3 measurement=1 limits=1	defer
+D1183	https://openalex.org/W7167472459	173	inference=3 measurement=2 limits=1	defer
+D1193	https://openalex.org/W7167643368	317	control=1 inference=1 measurement=2 limits=1	prioritize
+D1194	https://openalex.org/W7169784242	0		no abstract
+D1208	https://openalex.org/W7203587862	0		no abstract
+D1202	https://openalex.org/W7203645032	197	inference=2 measurement=4	defer
+D1199	https://openalex.org/W7204930987	193	inference=2 production=1 limits=2	defer
+D1175	https://openalex.org/W7214061462	183	measurement=2 limits=1	defer
+D1210	https://openalex.org/W7225168544	86	control=1 inference=1 limits=1	defer
+D1180	https://openalex.org/W7226001398	242	inference=2 measurement=1	defer
+D1186	https://openalex.org/W7236912896	356	inference=1	defer
+D1181	https://openalex.org/W7237215732	244	inference=2 measurement=3 production=2	defer
+D1191	https://openalex.org/W7242029014	169	control=1 inference=2 measurement=5	prioritize
+D1221	https://openalex.org/W7242582171	298	inference=3 measurement=9 limits=3	defer
+D1209	https://openalex.org/W7247836008	74	control=1 inference=1	defer
+D1179	https://openalex.org/W7254332404	211	control=1 inference=2 measurement=3	prioritize
+D1233	https://openalex.org/W7139942924	194	control=3 inference=7 measurement=1 production=1	prioritize
+D1300	https://openalex.org/W4415909411	164	control=4 inference=3 measurement=4 production=1	prioritize
+D1318	https://openalex.org/W7164912580	131	control=1 inference=4 production=3	defer
+D1326	https://openalex.org/W7150785606	165	control=1 inference=2 measurement=2 limits=1	prioritize
+D1316	https://openalex.org/W7160648549	191	inference=1 limits=1	defer
+D1232	https://openalex.org/W7203662383	224	inference=4 measurement=4 production=1	defer
+D1299	https://openalex.org/W7160595858	208	control=3 inference=1 measurement=5 production=1	prioritize
+D1264	https://openalex.org/W7159591345	210	control=5 inference=1 measurement=4 limits=1	prioritize
+D1244	https://openalex.org/W7140169695	176	control=5 inference=5 measurement=5 production=2 limits=1	prioritize
+D1253	https://openalex.org/W7172273744	161	inference=1 measurement=1 production=3 limits=1	defer
+D1246	https://openalex.org/W7172406871	215	inference=1 measurement=6 limits=1	defer
+D1304	https://openalex.org/W7164030167	209	control=2 inference=3 production=1	defer
+D1225	https://openalex.org/W7202127685	204	control=3 inference=5 measurement=12 production=2	prioritize
+D1245	https://openalex.org/W7225801479	232	control=2 inference=2 measurement=3 production=1 limits=2	prioritize
+D1257	https://openalex.org/W4416179383	164	control=4 inference=5 measurement=4	prioritize
+D1312	https://openalex.org/W7172333720	295	inference=2 production=1 limits=1	defer
+D1262	https://openalex.org/W7152390509	224	control=1 inference=2 measurement=2 limits=2	prioritize
+D1292	https://openalex.org/W7214102074	238	production=7	defer
+D1251	https://openalex.org/W7162140002	182	inference=2 limits=1	defer
+D1238	https://openalex.org/W7163219657	231	control=7 inference=1 measurement=9	prioritize
+D1319	https://openalex.org/W7160639578	191	inference=1 measurement=3 production=2	defer
+D1293	https://openalex.org/W7167583644	222	control=4 inference=1 measurement=6 production=1 limits=2	prioritize
+D1239	https://openalex.org/W7214725213	156	inference=2 production=4	defer
+D1272	https://openalex.org/W7220936524	288	control=2 measurement=4 production=2	defer
+D1230	https://openalex.org/W7118342605	76	inference=1 limits=1	defer
+D1297	https://openalex.org/W7154717353	201	control=2 inference=9 measurement=9	prioritize
+D1320	https://openalex.org/W7213529265	194	inference=2 limits=1	defer
+D1240	https://openalex.org/W7222962263	197	limits=1	defer
+D1278	https://openalex.org/W2396163010	86	inference=1	defer
+D1235	https://openalex.org/W7220448574	214	control=9 inference=3 measurement=3 production=2	prioritize
+D1256	https://openalex.org/W7225647444	328	inference=1 measurement=3	defer
+D1241	https://openalex.org/W7238728701	248	inference=1 measurement=6	defer
+D1302	https://openalex.org/W7214599318	169	inference=1 measurement=1 production=1	defer
+D1227	https://openalex.org/W7223658500	214	control=4 inference=4 measurement=5 production=2 limits=2	prioritize
+D1273	https://openalex.org/W7250142203	246	control=3 inference=1 measurement=4	prioritize
+D1260	https://openalex.org/W7252889532	161	control=3 inference=1 measurement=1	prioritize
+D1311	https://openalex.org/W4416757031	187	control=2 inference=2 measurement=4	prioritize
+D1303	https://openalex.org/W7222355572	221	control=2 inference=1 measurement=1 production=2 limits=1	prioritize
+D1229	https://openalex.org/W7238843885	198	control=3 inference=2 measurement=6 limits=1	prioritize
+D1325	https://openalex.org/W7242345832	288	inference=5 measurement=2 production=1	defer
+D1265	https://openalex.org/W7250277715	190	control=1 inference=1 measurement=3 production=3	prioritize
+D1243	https://openalex.org/W7252458297	192	measurement=2	defer
+D1228	https://openalex.org/W4416350492	149	control=3 inference=4 measurement=7 production=1	prioritize
+D1301	https://openalex.org/W3185497668	0		no abstract
+D1281	https://openalex.org/W7213548462	129	control=1 inference=5 measurement=4 limits=2	prioritize
+D1269	https://openalex.org/W7225252732	145	control=4 measurement=2	defer
+D1247	https://openalex.org/W7239409399	227	inference=2 measurement=4 production=1 limits=1	defer
+D1255	https://openalex.org/W7241576946	155	control=1 inference=1 measurement=4	prioritize
+D1308	https://openalex.org/W7253972980	192	inference=6 measurement=5	defer
+D1254	https://openalex.org/W7254015562	147	control=4 measurement=2 limits=1	defer
+D1373	https://openalex.org/W7126190474	127	inference=3	defer
+D1345	https://openalex.org/W7161686907	201	control=6 inference=3 measurement=5	prioritize
+D1347	https://openalex.org/W7204753562	219	control=1 inference=2 measurement=4	prioritize
+D1343	https://openalex.org/W7225126969	241	inference=3 measurement=1 production=2	defer
+D1390	https://openalex.org/W7214734835	212	control=1 inference=1 measurement=2	prioritize
+D1391	https://openalex.org/W7135047864	206	inference=2 measurement=7 production=2	defer
+D1349	https://openalex.org/W7204482775	212	control=6 inference=2 measurement=1	prioritize
+D1372	https://openalex.org/W7225166465	202	control=1 inference=1 measurement=6 production=1	prioritize
+D1375	https://openalex.org/W7241638815	193	control=2 inference=3 measurement=2 production=2	prioritize
+D1378	https://openalex.org/W7155198211	214	inference=3 measurement=1	defer
+D1353	https://openalex.org/W7214969539	252	inference=4 measurement=2 production=1	defer
+D1350	https://openalex.org/W4416437602	163	inference=4 measurement=5 production=1	defer
+D1355	https://openalex.org/W7250277702	204	control=1 inference=1	defer
+D1358	https://openalex.org/W7166873955	170	control=3 inference=2 measurement=3 production=1	prioritize
+D1356	https://openalex.org/W7202357437	187	measurement=5	defer
+D1394	https://openalex.org/W7223250138	210	control=3 inference=1 measurement=4 production=2	prioritize
+D1360	https://openalex.org/W7224821686	182	inference=4 production=1 limits=1	defer
+D1357	https://openalex.org/W7250276751	188	inference=2	defer
+D1405	https://openalex.org/W4417472238	148	inference=4	defer
+D1341	https://openalex.org/W2363236327	187		defer
+D1398	https://openalex.org/W3011490640	0		no abstract
+D1382	https://openalex.org/W4297031297	83		defer
+D1337	https://openalex.org/W7163925273	192	control=3 inference=6 measurement=1 production=1 limits=1	prioritize
+D1368	https://openalex.org/W7212807804	186	inference=1	defer
+D1383	https://openalex.org/W7213425395	211	control=4 inference=3 measurement=5 production=1 limits=2	prioritize
+D1340	https://openalex.org/W7213966949	109	control=1 inference=1 measurement=2	prioritize
+D1342	https://openalex.org/W7220734587	195	control=1 inference=3 limits=1	defer
+D1364	https://openalex.org/W7225103163	71	inference=2 measurement=1	defer
+D1397	https://openalex.org/W7226004463	219	control=1 inference=4 measurement=1 limits=2	prioritize
+D1346	https://openalex.org/W7248767509	200	control=3 inference=4 measurement=5	prioritize
+D1396	https://openalex.org/W7248808584	195	inference=1 measurement=2	defer
+D1386	https://openalex.org/W7250277606	250	control=4 inference=4 measurement=4 production=2 limits=3	prioritize
+D1402	https://openalex.org/W7251523745	163	inference=1 measurement=3	defer
+D1363	https://openalex.org/W7252675773	0		no abstract
+D1380	https://openalex.org/W7252682180	302	control=4 inference=2 measurement=5	prioritize
+D1336	https://openalex.org/W7253946802	249	inference=1 measurement=7 production=1 limits=1	defer
+D1328	https://openalex.org/W7253977475	227	inference=2 measurement=3 production=1 limits=1	defer
+D1330	https://openalex.org/W7254259927	195	control=2 inference=1 measurement=3 production=2 limits=1	prioritize
