@@ -1,0 +1,33 @@
+ts	phase	decision	why	evidence	result
+2026-12-25T23:46:31+05:30	scope	Record R12 independently	Avoid anchoring on earlier candidates	constraints.md	T-02 all lenses
+2026-12-25T23:46:31+05:30	coverage	Separate discovery from screening and targeted review	Counts reflect evidence depth	coverage.md	958 indexed, 140 screened, 27 substantive
+2026-12-25T23:46:31+05:30	pass1	C4 Can a new rollback checker expose processor state errors after rejection?	KILL novelty. Branch-aware contract probes [L327], grammar failures and fixes [L333][L334][L336][L337], R04	candidates.md#screened-out-before-the-panel	KILL
+2026-12-25T23:46:31+05:30	pass1	C5 Can batch-aware draft depth prevent throughput collapse?	KILL novelty. [L34][L18][L3]. Runtime propagation matters [L30]	candidates.md#screened-out-before-the-panel	KILL
+2026-12-25T23:46:31+05:30	pass1	C6 Can a router learn to choose drafts online using acceptance?	KILL novelty. [L108][L27][L411][L55]	candidates.md#screened-out-before-the-panel	KILL
+2026-12-25T23:46:31+05:30	pass1	C7 Can compressing draft KV alone free capacity?	KILL premise of automatic conversion. Stored savings without peak relief [L328], R11-C3	candidates.md#screened-out-before-the-panel	KILL
+2026-12-25T23:46:31+05:30	pass1	C8 Can a shared draft pool balance multiple targets?	KILL novelty [L211][L15], R05	candidates.md#screened-out-before-the-panel	KILL
+2026-12-25T23:46:31+05:30	pass1	C9 Can a verifier budget protect one user from another's speculation?	KILL broad novelty [L38][L13], R05-C9′	candidates.md#screened-out-before-the-panel	KILL
+2026-12-25T23:46:31+05:30	pass1	C10 Can agent drafts retrieve a previous edit from a session index?	KILL novelty [L106][L107][L157]	candidates.md#screened-out-before-the-panel	KILL
+2026-12-25T23:46:31+05:30	pass1	C11 Can a single fused sampler accelerate mixed sampling?	KILL broad novelty [L319][L331]	candidates.md#screened-out-before-the-panel	KILL
+2026-12-25T23:46:31+05:30	pass1	C12 Can accepted work predict energy savings at fixed batch?	KILL novelty [L219]. R11-C2 already asks about service transfer	candidates.md#screened-out-before-the-panel	KILL
+2026-12-25T23:46:31+05:30	pass1	C13 Can linear-attention rollback avoid saving every recurrent state?	KILL novelty [L224], R04-C8	candidates.md#screened-out-before-the-panel	KILL
+2026-12-25T23:46:31+05:30	pass1	C14 Can hazard modeling handle full acceptance as censored feedback?	KILL novelty [L410]. C1 treats deletion of whole observations	candidates.md#screened-out-before-the-panel	KILL
+2026-12-25T23:46:31+05:30	pass1	C15 Can speculation be disabled under heavy demand?	KILL broad novelty [L209][L17], R04-C1	candidates.md#screened-out-before-the-panel	KILL
+2026-12-25T23:46:31+05:30	pass1	C16 Can a target train extra heads or predict parallel draft blocks?	KILL broad novelty [L102][L110][L105]	candidates.md#screened-out-before-the-panel	KILL
+2026-12-25T23:46:31+05:30	pass1	C17 Can joint block verification improve exact progress over local rejection?	KILL novelty [L304][L313]	candidates.md#screened-out-before-the-panel	KILL
+2026-12-25T23:46:31+05:30	pass1	C18 Can moving the draft to the edge hide network cost?	KILL generic novelty [L39][L213]	candidates.md#screened-out-before-the-panel	KILL
+2026-12-25T23:46:31+05:30	pass1	C19 Does large batch size always make speculation unattractive?	KILL universal premise [L202][L210]	candidates.md#screened-out-before-the-panel	KILL
+2026-12-25T23:46:31+05:30	pass1	C20 Can scheduling optimize agent job duration rather than isolated requests?	KILL broad novelty [L24]	candidates.md#screened-out-before-the-panel	KILL
+2026-12-25T23:46:31+05:30	pass1	C1 advance narrow question	Intentional mixed-batch omission, service effect unknown [L14][L228]	candidates.md	review
+2026-12-25T23:46:31+05:30	pass2	C1 retain conditional measurement only	Intentional mixed-batch omission, service effect unknown [L14][L228]	pass2/review.md	MEASURE-FIRST
+2026-12-25T23:46:31+05:30	access	C1 record blocker	Need paired support and compatible single GPU	proposals.md	open
+2026-12-25T23:46:31+05:30	plan	C1 freeze heuristic thresholds	GO lower bound >5% over simple controls in two families with exactness, p99 regression ≤2% and transfer. PIVOT ≥90% recovered by mask or reproducible engine-specific effect. KILL ceiling <5%, no action change or timing-only	proposals.md	unrun
+2026-12-25T23:46:31+05:30	pass1	C2 advance narrow question	Length and direct peer effects established separately [L16][L38]	candidates.md	review
+2026-12-25T23:46:31+05:30	pass2	C2 retain conditional measurement only	Length and direct peer effects established separately [L16][L38]	pass2/review.md	MEASURE-FIRST
+2026-12-25T23:46:31+05:30	access	C2 record blocker	Need opt-in traffic, quality and compatible mixed server	proposals.md	open
+2026-12-25T23:46:31+05:30	plan	C2 freeze heuristic thresholds	GO own time cut ≥5%, quality lower bound above −1 pp, strict loss lower bound >5% in two domains and prediction gain ≥5 pp. PIVOT charging suffices. KILL quality, self-speed or deployment premise fails or harm upper bound <5%	proposals.md	unrun
+2026-12-25T23:46:31+05:30	pass1	C3 advance narrow question	Contention and crossover known, incremental predictor uncertain [L15][L40]	candidates.md	review
+2026-12-25T23:46:31+05:30	pass2	C3 retain conditional measurement only	Contention and crossover known, incremental predictor uncertain [L15][L40]	pass2/review.md	MEASURE-FIRST
+2026-12-25T23:46:31+05:30	access	C3 record blocker	Need shared path and multi-host access	proposals.md	open
+2026-12-25T23:46:31+05:30	plan	C3 freeze heuristic thresholds	GO wrong choices reduced ≥10 pp and useful goodput per accelerator lower bound >5% in two mixes. PIVOT sticky placement suffices. KILL absent path, queue sufficiency or free-movement upside <5%	proposals.md	unrun
+2026-12-25T23:46:31+05:30	selection	C1 first screen, no thesis winner	Observable rule with a local falsifier, unknown impact	dossier.md	MEASURE-FIRST
