@@ -1,0 +1,31 @@
+id	title	authors	citation_date	arxiv_url	level
+L301	Fast Inference from Transformers via Speculative Decoding	Leviathan, Yaniv; Kalman, Matan; Matias, Yossi	2022/11/30	https://arxiv.org/abs/2211.17192	screened
+L302	Accelerating Large Language Model Decoding with Speculative Sampling	Chen, Charlie; Borgeaud, Sebastian; Irving, Geoffrey; Lespiau, Jean-Baptiste; Sifre, Laurent; Jumper, John	2023/02/02	https://arxiv.org/abs/2302.01318	screened
+L303	SpecInfer: Accelerating Generative Large Language Model Serving with Tree-based Speculative Inference and Verification	Miao, Xupeng; Oliaro, Gabriele; Zhang, Zhihao; Cheng, Xinhao; Wang, Zeyu; Zhang, Zhengxin; Wong, Rae Ying Yee; Zhu, Alan; Yang, Lijie; Shi, Xiaoxiang; Shi, Chunan; Chen, Zhuoming; Arfeen, Daiyaan; Abhyankar, Reyna; Jia, Zhihao	2023/05/16	https://arxiv.org/abs/2305.09781	screened
+L304	Block Verification Accelerates Speculative Decoding	Sun, Ziteng; Mendlovic, Uri; Leviathan, Yaniv; Aharoni, Asaf; Ro, Jae Hun; Beirami, Ahmad; Suresh, Ananda Theertha	2024/03/15	https://arxiv.org/abs/2403.10444	substantive
+L305	MagicDec: Breaking the Latency-Throughput Tradeoff for Long Context Generation with Speculative Decoding	Sadhukhan, Ranajoy; Chen, Jian; Chen, Zhuoming; Tiwari, Vashisth; Lai, Ruihang; Shi, Jinyuan; Yen, Ian En-Hsu; May, Avner; Chen, Tianqi; Chen, Beidi	2024/08/20	https://arxiv.org/abs/2408.11049	screened
+L306	QSpec: Speculative Decoding with Complementary Quantization Schemes	Zhao, Juntao; Lu, Wenhao; Wang, Sheng; Kong, Lingpeng; Wu, Chuan	2024/10/15	https://arxiv.org/abs/2410.11305	screened
+L307	QuantSpec: Self-Speculative Decoding with Hierarchical Quantized KV Cache	Tiwari, Rishabh; Xi, Haocheng; Tomar, Aditya; Hooper, Coleman; Kim, Sehoon; Horton, Maxwell; Najibi, Mahyar; Mahoney, Michael W.; Keutzer, Kurt; Gholami, Amir	2025/02/05	https://arxiv.org/abs/2502.10424	screened
+L308	Towards Optimal Multi-draft Speculative Decoding	Hu, Zhengmian; Zheng, Tong; Viswanathan, Vignesh; Chen, Ziyi; Rossi, Ryan A.; Wu, Yihan; Manocha, Dinesh; Huang, Heng	2025/02/26	https://arxiv.org/abs/2502.18779	screened
+L309	Accelerate Speculative Decoding with Sparse Computation in Verification	Wang, Jikai; Tan, Jianchao; Hu, Yuxuan; Qin, Jiayu; Sun, Yerui; Xie, Yuchen; Cai, Xunliang; Li, Juntao; Zhang, Min	2025/12/26	https://arxiv.org/abs/2512.21911	screened
+L310	Greedy Multi-Path Block Verification for Faster Decoding in Speculative Sampling	Thomas, Rahul; Hidary, David; Pal, Arka	2026/02/18	https://arxiv.org/abs/2602.16961	screened
+L311	Dynamic Delayed Tree Expansion For Improved Multi-Path Speculative Decoding	Thomas, Rahul; Kitanovski, Teo; Goldblum, Micah; Pal, Arka	2026/02/19	https://arxiv.org/abs/2602.16994	screened
+L312	Faster LLM Inference via Sequential Monte Carlo	Emara, Yahya; da Costa, Mauricio Barba; Chang, Chi-Chih; Freer, Cameron; Vieira, Tim; Cotterell, Ryan; Abdelfattah, Mohamed S.	2026/04/17	https://arxiv.org/abs/2604.15672	screened
+L313	SpecTr-GBV: Multi-Draft Block Verification Accelerating Speculative Decoding	Lin, Yijun; Sheng, Jinhao; Cai, Qingyue; Zhou, Feng	2026/04/01	https://arxiv.org/abs/2604.25925	screened
+L314	UniVer: A Unified Perspective for Multi-step and Multi-draft Speculative Decoding	Weng, Yepeng; Hu, Qiao; Yairi, Takehisa	2026/05/06	https://arxiv.org/abs/2605.04543	screened
+L315	VeriCache: Turning Lossy KV Cache into Lossless LLM Inference	Yao, Jiayi; Shen, Samuel; Du, Kuntai; Feng, Shaoting; Seo, Dongjoo; Zhang, Rui; Huang, Yuyang; Liu, Yuhan; Lu, Shan; Jiang, Junchen	2026/05/17	https://arxiv.org/abs/2605.17613	screened
+L316	Accelerating Speculative Diffusions via Block Verification	Soen, Alexander; Husain, Hisham; De Bortoli, Valentin; Doucet, Arnaud	2026/06/11	https://arxiv.org/abs/2606.13426	screened
+L317	When Is a Draft Accepted? A Theory of Acceptance in Speculative Decoding	Sharma, Aaryam	2026/06/29	https://arxiv.org/abs/2606.30265	screened
+L318	Lossless but Not Free: An Empirical Anatomy of Speculative Decoding on Consumer Hardware	Chordiya, Param	2026/07/19	https://arxiv.org/abs/2607.17283	screened
+L319	SonicSampler: Unified Tile-Aware Kernels for LLM Sampling and Speculative Verification	Ponnusamy, Pragaash; Sahni, Shivam; Wang, Jue; Dao, Tri	2026/05/24	https://arxiv.org/abs/2607.20475	substantive
+L320	Approximate Speculative Decoding	Feng, Yuannuo; Peng, Zegang; Xie, Yuxin; Ye, Yubing; Chen, Yizhe; Yao, Wenshuai; Zhou, Wenyong; Kang, Wang	2026/08/04	https://arxiv.org/abs/2608.03447	screened
+L321	Resource-Efficient Speculative Decoding for Long-Context LLM Serving	Li, Fei; Liu, Song; Nie, Shiqiang; Wang, Jinyu; Wu, Weiguo	2026/09/27	https://arxiv.org/abs/2609.33184	screened
+L322	Where Draft Trees Lose Target Mass: Exit-Guided Speculative Decoding	Hu, Shijing; Ren, Xuancheng; Lu, Zhihui; Zhou, Pan	2026/10/08	https://arxiv.org/abs/2610.11750	screened
+L323	Acceptance Is Not Speed: Length Inflation in Training-Free Lossy Speculative Decoding	Wang, Chiatzen; Xu, Bill; Gu, Haochen; Zhang, Hongyang	2026/10/16	https://arxiv.org/abs/2610.23818	substantive
+L324	PolyGraph: Plan-Buffered CUDA Graphs for Adaptive Speculative Decoding	Yang, Junchao	2026/08/14	https://arxiv.org/abs/2610.23861	screened
+L325	RIFT: KV Cache Compression for Draft Models with Complementary Compressibility Training	Tsur, Dor; Ashkenazi, Maor; Golub, Maximilian; Hicks, Peter; Galron, Yaniv; Abramovich, Talor; Miron, Yoav; Mitra, Tiyasa; Rouhani, Bita Darvish; Zilberstein, Ran	2026/10/22	https://arxiv.org/abs/2610.31098	screened
+L326	TVP: TV is Almost All You Need for Speculative Decoding	Sharma, Aaryam	2026/10/31	https://arxiv.org/abs/2611.00588	screened
+L327	Testing Processor Contracts in Speculative Decoding Engines	Ding, Tianyu; Tong, Yaocheng; Yang, Muzhi; Yang, Lei; Jiang, Fei	2026/11/02	https://arxiv.org/abs/2611.04042	substantive
+L328	Memory-Efficient Speculative Decoding with Quantized Draft KV Cache	Gupta, Saksham; Li, Michael	2026/11/16	https://arxiv.org/abs/2611.20565	substantive
+L329	Outlier-Preserved Quantization for Speculative Decoding	Ma, Ziyang; Zhang, Zihong; Li, Zuchao; Qi, Baoyuan	2026/12/10	https://arxiv.org/abs/2612.16478	screened
+L332	On maximal agreement couplings	Florian Völlering	2016/08/04	https://arxiv.org/abs/1608.01511	screened

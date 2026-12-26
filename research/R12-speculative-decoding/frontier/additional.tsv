@@ -1,0 +1,6 @@
+id	title	year	venue	type	url	fetched	quote	proves	does_not_prove	bearing
+L71	Awesome Speculative Decoding	2026	GitHub	secondary	https://raw.githubusercontent.com/NeuraLiying/awesome-speculative-decoding/main/README.md	2026-12-25	A curated, link-verified survey	Discovery seed a	Independent verification	map
+L72	Awesome Speculative Decoding		GitHub	secondary	https://raw.githubusercontent.com/DngBack/awesome-speculative-decoding/HEAD/README.md	2026-12-25	programmatically from OpenAlex	Discovery list	Completeness	map
+L73	Awesome Speculative Decoding		GitHub	secondary	https://raw.githubusercontent.com/LifeIsSoSolong/awesome-speculative-decoding/HEAD/README.md	2026-12-25	Companion Method Profiles	Discovery list	System comparison	map
+L74	Awesome Multi-Token Prediction (MTP!)		GitHub	secondary	https://raw.githubusercontent.com/Xiaohao-Liu/Awesome-Multi-Token-Prediction/HEAD/README.md	2026-12-25	A curated list of papers, tools, and resources	Multi-token leads	Serving utility	map
+L75	Awesome-Speculative-Decoding		GitHub	secondary	https://raw.githubusercontent.com/Geralt-Targaryen/Awesome-Speculative-Decoding/HEAD/README.md	2026-12-25	Reading list on speculative decoding	Discovery list	Quality	map
