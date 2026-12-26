@@ -1,0 +1,152 @@
+id	key	title	match	within_sample_citing_titles	within_sample_references
+L9	D925	Is the GPU Half-Empty or Half-Full? Practical Scheduling Techniques for LLMs	arXiv	4	D635,D544,D634,D545,D877,D854,D208
+L10	D599	Deadline-Aware Adaptive Prefill Chunking for Efficient Large Language Model Serving	arXiv	1	D635,D544,D548,D25,D637,D545,D551,D639,D494,D0
+L11	D128	Making Preemption Productive in Long-Output LLM Serving	arXiv	0	D544,D548,D20,D545,D877,D639,D598,D550,D854,D1057,D239
+L12		Characterizing CPU-Induced Slowdowns in Multi-GPU LLM Inference	no exact match		
+L13	D585	Towards Efficient Large Language Model Serving: A Survey on System-Aware KV Cache Optimization	title	5	D635,D544,D1,D548,D1071,D25,D1063,D338,D36,D553,D7,D8,D2,D551,D1059,D1072,D575,D584,D1061,D1141,D639,D598,D1058,D31,D119,D1079,D546,D494,D1086,D558,D1060,D1067,D1140,D0,D1057,D1066
+L14	D544	Efficient Memory Management for Large Language Model Serving with PagedAttention	title	716	
+L15	D521	SARATHI: Efficient LLM Inference by Piggybacking Decodes with Chunked Prefills	arXiv	116	D635
+L16		Taming Throughput-Latency Tradeoff in LLM Inference with Sarathi-Serve	no exact match		
+L17		SGLang: Efficient Execution of Structured Language Model Programs	no exact match		
+L18	D0	Mooncake: A KVCache-centric Disaggregated Architecture for LLM Serving	title	89	D635,D544,D548,D553,D2,D551,D639,D494,D1060
+L19		Splitwise: Efficient generative LLM inference using phase splitting	no exact match		
+L20		Andes: Defining and Enhancing Quality-of-Experience in LLM-Based Text Streaming Services	no exact match		
+L21	D635	Fast Distributed Inference Serving for Large Language Models	arXiv	130	D544,D634,D548,D639
+L22	D4	BurstGPT: A Real-world Workload Dataset to Optimize LLM Serving Systems	title	78	D635,D544,D1,D634,D548,D553,D637,D209,D554,D545,D8,D550,D21,D558,D0,D208
+L23		DeepSpeed-FastGen: High-throughput Text Generation for LLMs via MII and DeepSpeed-Inference	no exact match		
+L101	D220	Beyond Prediction: Tail-Aware Scheduling for LLM Inference	arXiv	1	D635,D544,D634,D548,D7,D20,D545,D2,D877,D555,D1276,D854,D1257,D22
+L102	D218	Scheduling LLM Inference with Uncertainty-Aware Output Length Predictions	arXiv	5	D635,D544,D548,D20,D877,D854,D208
+L103	D729	Throughput optimal batching of tokens for LLM Inference	arXiv	0	D544,D548,D216,D558,D213,D512,D1114
+L104	D634	Fairness in Serving Large Language Models	arXiv	65	D635,D544,D554
+L105		Token Latency Fairness: Performance Isolation for Multi-Tenant LLM Serving	no exact match		
+L106		Caesura: SLO-Aware Prefill Scheduling with Release-Aware Rollout for Bursty Traffic	no exact match		
+L107		Urgency: Slack-Based Request Scheduling for LLM Serving with Heterogeneous Latency SLOs	no exact match		
+L108	D788	Lightweight Scheduling Policies for Continuously Batched LLM Serving Across GPU Architectures	arXiv	0	D635,D521,D544,D548,D854
+L109	D1217	Scorpio: Serving Right Requests at the Right Time for Heterogeneous SLOs in LLM Inference	arXiv	13	D521,D544,D634,D548,D20,D877,D598,D558,D854
+L110		SLOs-Serve: Optimized Serving of Multi-SLO LLMs	no exact match		
+L111	D38	Ensuring Fair LLM Serving Amid Diverse Applications	arXiv	3	D635,D521,D544,D634,D548
+L112	D10	Locality-aware Fair Scheduling in LLM Serving	arXiv	11	D544,D634,D2
+L113	D864	Towards Multi-Model LLM Schedulers: Empirical Insights into Offloading and Preemption	title	0	D635,D521,D544,D548,D25,D7,D637,D545,D547,D598,D1060,D199,D44,D208
+L114		FlowPrefill: Decoupling Preemption from Prefill Scheduling Granularity to Mitigate Head-of-Line Blocking in LLM Serving	no exact match		
+L115		ELIS: Efficient LLM Iterative Scheduling System with Response Length Predictor	no exact match		
+L116	D877	Don't Stop Me Now: Embedding Based Scheduling for LLMs	arXiv	22	D635,D544,D20,D331,D854,D208
+L117		The Supermarket Model with Known and Predicted Service Times	no exact match		
+L118	D237	Taming Request Imbalance: SLO-Aware Scheduling for Disaggregated LLM Inference	arXiv	2	D635,D521,D544,D548,D8,D2,D877,D639,D882,D325,D58,D859
+L119	D243	VelServe: Taming Decode Jitters in LLM Inference with Tail-Calibrated Scheduling	arXiv	0	D635,D521,D544,D548,D584,D523,D216,D854,D0,D22,D649,D220,D1225,D599
+L120	D996	DualPace: Decoupled Scheduling and Cooperative GPU--CPU Decoding for LLM Serving	arXiv	0	D521,D544,D548,D36,D549,D547,D523,D331,D1086
+L121	D854	Efficient LLM Scheduling by Learning to Rank	title	64	D635,D544,D634,D548,D25,D20,D331,D494,D4,D208
+L122	D227	Competitive Non-Clairvoyant KV-Cache Scheduling for LLM Inference	title	4	D544,D548,D211,D216,D854,D1060,D28,D208
+L123	D246	Approximation Algorithms for Dual-Memory Request Scheduling in Disaggregated LLM Inference	arXiv	0	D635,D521,D544,D548,D8,D2,D551,D642,D211,D1005,D216,D494,D221,D0,D28,D213,D125,D227,D1023
+L124	D512	Large-Scale LLM Inference with Heterogeneous Workloads: Prefill-Decode Contention and Asymptotically Optimal Control	arXiv	3	D544,D545,D211,D331,D28
+L125	D200	LEAP: Efficient LLM Inference Scheduling with Generalizable Length Prediction	arXiv	0	D544,D20,D877,D854,D208,D218
+L126	D859	SageSched: Efficient LLM Scheduling Confronting Demand Uncertainty and Hybridity	arXiv	2	D635,D544,D634,D548,D7,D20,D554,D545,D8,D877,D21,D494,D726,D854,D208
+L127	D856	Jumping the Line: Exploiting Length Predictions in LLM Scheduling	arXiv	0	D544,D548,D20,D545,D877,D854,D218
+L128	D823	AlignedServe: Orchestrating Prefix-aware Batching to Build a High-throughput and Computing-efficient LLM Serving System	title	2	D635,D521,D544,D548,D25,D553,D8,D2,D639,D721,D494,D233
+L129		Pareto-Optimal Scheduling in the Half-batch Multiserver-job Model	no exact match		
+L130		Delta Fair Sharing: Performance Isolation for Multi-Tenant Storage Systems	no exact match		
+L131		FairBatching: Fairness-Aware Batch Formation for LLM Inference	no exact match		
+L132		Throughput-Optimal Scheduling Algorithms for LLM Inference and AI Agents	no exact match		
+L201	D5	TraceLab: Characterizing Coding Agent Workloads for LLM Serving	arXiv	25	D635,D544,D548,D553,D545,D2,D551,D549,D638,D721,D1276,D550,D4,D559,D0,D1057,D894,D141,D1318
+L202	D982	PackServe: SLO-Aware Request Scheduling for Agentic LLM Serving at Scale	arXiv	1	D544,D634,D548,D545,D8,D2,D546,D1057,D22,D170,D952,D5,D857,D496
+L203	D1239	Semantics, Workflows, and Infrastructure: Understanding Agent Serving at Production Scale	arXiv	3	D544,D548,D553,D545,D2,D551,D546,D4,D559,D1007,D894,D1316,D1318,D5,D857,D1253,D496
+L204	D957	TAO: Tool-Aware Joint Scheduling for LLM-Based Agentic Serving	arXiv	2	D544,D91,D2,D1276,D1300,D1257,D894,D1233,D1306,D1264,D32,D1345,D1261,D159,D857,D1232,D496,D1349
+L205	D500	Validation-driven Deployment of LLM Inference Platforms for Agentic Workloads	arXiv	0	D544,D0,D5,D139
+L206		Rocks, Pebbles and Sand: Modality-aware Scheduling for Multimodal Large Language Model Inference	no exact match		
+L207	D183	Taming Speculative Search for Test-Time Scaling in LLM Serving	arXiv	0	D544,D553,D554,D550,D60
+L208		Parrot: Efficient Serving of LLM-based Applications with Semantic Variable	no exact match		
+L209	D1276	Autellix: An Efficient Serving Engine for LLM Agents as General Programs	arXiv	63	D635,D521,D544,D545,D2,D549
+L210	D32	Efficient LLM Serving for Agentic Workflows: A Data Systems Perspective	title	13	D544,D548,D573,D554,D721,D1276,D550,D523
+L211	D1233	Parallelizing Tool Execution and LLM Generation for Low-Latency Agent Serving	arXiv	9	D635,D544,D7,D20,D638,D1276,D325
+L212	D1244	Chimera: Latency- and Performance-Aware Multi-agent Serving for Heterogeneous LLMs	arXiv	2	D544,D548,D20,D1276,D331,D494,D854,D644,D208
+L213	D1297	Scepsy: Serving Agentic Workflows Using Aggregate LLM Pipelines	arXiv	1	D544,D548,D7,D549,D639,D1276,D523,D1300,D44,D22,D155
+L214		SAGA: Workflow-Atomic Scheduling for AI Agent Inference on GPU Clusters	no exact match		
+L215	D1345	HexAGenT: Efficient Agentic LLM Serving via Workflow- and Heterogeneity-Aware Scheduling	arXiv	5	D635,D544,D548,D20,D545,D877,D555,D642,D1005,D1276,D854,D232,D644,D894,D162,D1009
+L216	D1238	Observation, Not Prediction: Conversation-Level Disaggregated Scheduling for Agentic Serving	arXiv	3	D544,D553,D562,D545,D8,D551,D594,D643,D1005,D1276,D854,D140,D125,D1057,D894,D1009,D148
+L217	D1293	Serving Agentic Workflows with a Physical-Plan Compiler and Adaptive Runtime	arXiv	2	D544,D545,D1276,D1295
+L218		Architectural Implications of Agentic AI Workflows	no exact match		
+L219	D67	A Year in LLM Serving: Workload Evolution, Caching and Load-Balancing	arXiv	3	D544,D548,D550,D4,D559,D1057
+L220	D496	From LLM Inference to Agentic Workloads: Characterization and Implications for Serving Systems	arXiv	10	D544,D1276
+L221	D1347	Hot-Cold Tiering of HBM and High Bandwidth Flash for Agentic LLM Serving	title	0	D544,D546,D894,D754,D1132
+L222	D668	EAServe: Encode-Aware Disaggregated Serving for Multimodal Large Language Models	title	0	D635,D544,D548,D7,D209,D639,D523,D570,D1028,D155,D29
+L223		Understanding KV Residency in Production-Scale Agentic LLM Workloads	no exact match		
+L224	D509	Reducing Batch Makespan for LLM Agent Workloads through Inference-Environment Coordination	arXiv	0	D544,D2,D1276,D0,D170,D32,D1238,D189
+L225	D937	Loom: Workflow-Aware Network Scheduling for Agentic LLM Pipelines	arXiv	0	D544,D548,D884,D32,D1345,D1295
+L226		Thinking Short and Right Over Thinking Long: Serving LLM Reasoning Efficiently and Accurately	no exact match		
+L227	D35	TurboSpec: Closed-loop Speculation Control System for Optimizing LLM Serving Goodput	arXiv	14	D544,D641,D554
+L228		GoodSpeed: Optimizing Fair Goodput with Adaptive Speculative Decoding in Distributed Edge Inference	no exact match		
+L229		SPECTRE: Hybrid Ordinary-Parallel Speculative Serving for Resource-Efficient LLM Inference	no exact match		
+L230		LightSpec: Resilient Speculative Decoding for Scalable LLM Serving via Dynamic Scheduling	no exact match		
+L231		PolyServe: Efficient Multi-SLO Serving at Scale	no exact match		
+L232		Decoupling Readiness from Release for Tail-Aware Scheduling of Agentic LLM Workflows	no exact match		
+L301		AlpaServe: Statistical Multiplexing with Model Parallelism for Deep Learning Serving	no exact match		
+L302		S-LoRA: Serving Thousands of Concurrent LoRA Adapters	no exact match		
+L303	D548	DistServe: Disaggregating Prefill and Decoding for Goodput-optimized Large Language Model Serving	arXiv	355	D635,D521,D544,D25
+L304		ServerlessLLM: Low-Latency Serverless Inference for Large Language Models	no exact match		
+L305	D7	MuxServe: Flexible Spatial-Temporal Multiplexing for Multiple LLM Serving	arXiv	38	D544,D634,D637
+L306		Vidur: A Large-Scale Simulation Framework For LLM Inference	no exact match		
+L307	D545	Llumnix: Dynamic Scheduling for Large Language Model Serving	arXiv	140	D635,D544,D634
+L308	D2	Preble: Efficient Distributed Prompt Scheduling for LLM Serving	arXiv	64	D635,D521,D544,D25,D554,D8,D0
+L309	D233	Apt-Serve: Adaptive Request Scheduling on Hybrid Cache for Scalable LLM Inference Serving	title	12	D635,D544,D548,D637,D209,D545,D551,D547,D558,D854,D0
+L310		Beyond the Buzz: A Pragmatic Take on Inference Disaggregation	no exact match		
+L311	D170	DualMap: Enabling Both Cache Affinity and Load Balancing for Distributed LLM Serving	arXiv	7	D544,D548,D25,D553,D1109,D2,D1083,D1061,D639,D721,D1115,D10,D550
+L312		BOute: Cost-Efficient LLM Serving with Heterogeneous LLMs and GPUs via Multi-Objective Bayesian Optimization	no exact match		
+L313		DualPath: Breaking the Storage Bandwidth Bottleneck in Agentic LLM Inference	no exact match		
+L314	D148	Not All Prefills Are Equal: PPD Disaggregation for Multi-turn LLM Serving	arXiv	7	D544,D548,D553,D545,D551,D1061,D639,D494,D854,D0,D125,D1009
+L315	D80	Stage-Aware Communication Scheduling for Disaggregated LLM Serving	arXiv	2	D548,D25,D553,D8,D551,D584,D555,D639,D1003,D550,D331,D494,D874,D1001,D0,D22,D636,D1030
+L317	D655	InfiniLoRA: Disaggregated Multi-LoRA Serving for Large Language Models	title	0	D544,D548,D8,D494,D130,D4,D107,D223,D697
+L318		RouterWise: Joint Resource Allocation and Routing for Latency-Aware Multi-Model LLM Serving	no exact match		
+L321		How Far Can Disaggregation Go? A Design-Space Exploration of Attention-FFN Disaggregation for Efficient MoE LLM Serving	no exact match		
+L322		Towards Distributed Inference of LLMs on a P2P Network	no exact match		
+L323		RouteBalance: Fused Model Routing and Load Balancing for Heterogeneous LLM Serving	no exact match		
+L324		ShuntServe: Cost-Efficient LLM Serving on Heterogeneous Spot GPU Clusters	no exact match		
+L325	D134	Energy-Aware Scheduling for Serverless LLM Serving on Shared GPUs	title	2	D544,D7,D20,D637,D545,D146,D555,D60,D331,D4,D132,D44,D559,D99,D208
+L326		NELSSA: A GPU-PNM Heterogeneous System for Mixed-Length LLM Serving via Length-based Request Placement	no exact match		
+L327	D287	Smoothing the Ramp, Not the Peak: Scheduling-Induced Power Dynamics of LLM Inference and Their Grid-Scale Consequences	arXiv	0	D521,D4,D5
+L328	D612	Beyond Binary Priorities: Multi-Tier SLA Scheduling for Large Language Model Serving	arXiv	0	D521,D544,D545,D8,D1217
+L329	D537	PDD: Unleashing Economical and Flexible Heterogeneous LLM Inference via Cross-Datacenter Prefill-Decode Disaggregation	arXiv	0	D548,D0
+L330	D1218	An Approximate Queueing Model of LLM Inference Serving for SLO-Driven Autoscaling	arXiv	2	D544,D562,D40,D216,D331,D4,D99,D22,D29
+L331	D195	Dissecting the Carbon-SLO Tension in Geo-Distributed LLM Serving	arXiv	1	D548,D20,D545,D331,D391,D862,D980,D63
+L332	D226	Stable Token-level Scheduling for Serverless LLM Inference	arXiv	0	D521,D544,D556,D255,D132,D213,D140,D151,D257
+L333	D1035	ARK: Avoiding Routing Collisions for KV Cache Transfer in Disaggregated LLM Inference	title	1	D544,D548,D8,D551,D608,D1057,D1030
+L334		Should You Split Decode? Disaggregation Across Future Models and Accelerators	no exact match		
+L335		ConServe: Decoupled Prefill-Decode Power Management as Load-Adaptive Orchestrator for High Throughput LLM Serving	no exact match		
+L336	D637	SpotServe: Serving Generative Large Language Models on Preemptible Instances	title	54	D544,D554,D558
+L337	D1116	Pallas: A Proactive KV Cache Migration Framework for LLM Inference in AI-RAN	arXiv	0	D521,D544,D548,D545,D551,D44,D559,D1084
+L338	D1024	Analytical Power-Aware Provisioning for Prefill-Decode Disaggregated AI Inference	arXiv	2	D548,D216,D59,D221,D140,D636,D532,D382,D425,D399,D145,D467,D444,D1114
+L339		DualScale: Energy-Efficient Disaggregated LLM Serving via Phase-Aware Placement and DVFS	no exact match		
+L340		Phase-Decoupled, Model-Calibrated Power Control for Disaggregated LLM Serving	no exact match		
+L341	D1009	Efficient Multi-round LLM Inference over Disaggregated Serving	arXiv	7	D544,D548,D494,D52,D140,D325,D125,D570,D644,D894
+L25		Orca: A Distributed Serving System for Transformer-Based Generative Models	no exact match		
+L26		Serving DNNs like Clockwork: Performance Predictability from the Bottom Up	no exact match		
+L27		Microsecond-scale Preemption for Concurrent GPU-accelerated DNN Inferences	no exact match		
+L29		Latency-Aware DNN Inference with Adaptive Batching for Edge Task Offloading	no exact match		
+L37		Open Versus Closed: A Cautionary Tale	no exact match		
+L30		AgentReplay: Token-Wise Trace Replay Is Essential for Fair Serving System Performance Benchmarking	no exact match		
+L31	D1304	AgentServeSim: Serving-System Simulation and Policy Search for LLM Agent Programs	arXiv	5	D544,D1276,D894,D158,D63
+L39	D139	Benchmarking LLM Serving Systems for Agentic AI Workloads with XPerf	arXiv	3	D544,D2,D1257,D894,D1373,D754,D1316
+L451		QoS-Aware Admission Control in Heterogeneous Datacenters	no exact match		
+L452		Flow Scheduling with Imprecise Knowledge	no exact match		
+L453		Shinjuku: Preemptive Scheduling for μsecond-scale Tail Latency	no exact match		
+L454		Firmament: Fast, Centralized Cluster Scheduling at Scale	no exact match		
+L455		Dominant Resource Fairness: Fair Allocation of Multiple Resource Types	no exact match		
+L456		Is advance knowledge of flow sizes a plausible assumption?	no exact match		
+L457		The Mystery Machine: End-to-end Performance Analysis of Large-scale Internet Services	no exact match		
+L458		Hawk: Hybrid Datacenter Scheduling	no exact match		
+L459		Resource Multiplexing in Tuning and Serving Large Language Models	no exact match		
+L460		Scheduling With Inexact Job Sizes: The Merits of Shortest Processing Time First	no exact match		
+L461		Uniform Bounds for Scheduling with Job Size Estimates	no exact match		
+L462		Optimal Scheduling and Exact Response Time Analysis for Multistage Jobs	no exact match		
+L463		Simple Near-Optimal Scheduling for the M/G/1	no exact match		
+L464		Improving DBMS Scheduling Decisions with Fine-grained Performance Prediction on Concurrent Queries -- Extended	no exact match		
+L465		WiSeDB: A Learning-based Workload Management Advisor for Cloud Databases	no exact match		
+L466		Co-evolving Tracing and Fault Injection with Box of Pain	no exact match		
+L467		Agile Cold Starts for Scalable Serverless	no exact match		
+L468		QUARTZ: Quantile-Aware Routing and Queueing for TTFT SLOs in LLM Serving	no exact match		
+L469	D873	LLM-as-Scheduler: Agentic Workflow Dynamic Scheduling	title	0	
+L470		DiSCo: Device-Server Collaborative LLM-based Text Streaming Services	no exact match		
+L471		Priority-Aware Preemptive Scheduling for Mixed-Priority Workloads in MoE Inference	no exact match		
+L472		Multi-model inference on the edge	no exact match		
+L473		Identifying and Mitigating Systemic Measurement Bias in Production LLM Inference Benchmarks	no exact match		
+L475		NetCheck: Network Diagnoses from Blackbox Traces	no exact match		
+L476		The Benefit of Hindsight: Tracing Edge-Cases in Distributed Systems	no exact match		
+L40	D1360	MAServeBench: Benchmarking Multi-Agent LLM Serving Systems with Hierarchical Collaboration Workloads	arXiv	0	D548,D1300,D1326,D496,D139

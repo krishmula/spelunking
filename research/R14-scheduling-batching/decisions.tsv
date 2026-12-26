@@ -1,0 +1,16 @@
+ts	phase	decision	why	evidence	result
+2026-12-25T18:20:52Z	scope	Reserve R14 and select all catalog lenses	Keep independent discovery separate from earlier candidate decisions	constraints.md	open
+2026-12-25T23:09:58Z	discovery	Separate title retrieval from source review	An index match cannot substantiate a technical claim	coverage.md	1406 titles, 151 scholarly works at source, 28 targeted reviews
+2026-12-25T23:09:58Z	prior	Keep the earlier negative controls	Scripted prefix delay and depth effects weakened under controls	constraints.md	No earlier E record reopened
+2026-12-25T23:09:58Z	pass1	Retain C1 and C2 for independent challenge	Both have close technical precedents and unknown upside	candidates.md	provisional MEASURE-FIRST
+2026-12-25T23:09:58Z	pass1	Reject C3 as proposed	Prior work implements the proposed mechanism for this objective	ledger.tsv#L102	KILL
+2026-12-25T23:09:58Z	pass1	Reject C4 as proposed	Prior work implements the proposed mechanism for this objective	ledger.tsv#L409	KILL
+2026-12-25T23:09:58Z	pass1	Reject C5 as proposed	Prior work implements the proposed mechanism for this objective	ledger.tsv#L303	KILL
+2026-12-25T23:09:58Z	pass1	Reject C6 as proposed	Prior work implements the proposed mechanism for this objective	ledger.tsv#L11	KILL
+2026-12-25T23:09:58Z	pass1	Reject C7 as proposed	Prior work implements the proposed mechanism for this objective	ledger.tsv#L232	KILL
+2026-12-25T23:09:58Z	pass1	Reject C8 as proposed	Prior work implements the proposed mechanism for this objective	ledger.tsv#L335	KILL
+2026-12-25T23:09:58Z	pass2	Reject C2	Direct guard and asynchronous accounting precedents leave weak scope for attribution alone	pass2/panel.md	KILL
+2026-12-25T23:09:58Z	pass2	Keep only the C1 masked decision test	Actual restricted releases exist, but three of four reviewers recommend dropping the proposal	pass2/panel.md	MEASURE-FIRST, low confidence
+2026-12-25T23:09:58Z	access	Require paired true joins and authorized replay before empirical claims	Public metadata and synthetic fixtures cannot establish the hidden graph	dossier.md	Data blocked, CUDA unconfirmed
+2026-12-25T23:09:58Z	criteria	C1 GO only after real paired validation in two families	Require at least 10% material reversals in each, 5 points less regret at ≥50% coverage, positive paired interval and ≤5% tenant harm	dossier.md	PIVOT if one field suffices or only one family qualifies. KILL under 5% upper reversal bound, under 5 points possible gain in both, dominance or routine disclosure. Otherwise inconclusive.
+2026-12-25T23:10:36Z	verification	Keep only C1 as a data-dependent measurement screen	GHCP preserves a tool link, so only genuinely missing fields belong in the primary mask	dossier.md	189 sources, 151 works, 28 detailed reviews, structural and ledger checks pass
