@@ -1,0 +1,58 @@
+review	query
+a	2026 agent context compaction prefix cache history edits stale KV speculative decoding Callo cache misses workload
+a	site:arxiv.org "Callo" speculative decoding history stabilization agent prefix cache rewrite speculative prefill 2026
+a	site:github.com agent prefix cache compaction cache busting 2026 tool results deferred pruning Claude code
+a	web cache stale while revalidate background validation latency RFC
+a	site:arxiv.org 2026 speculative decoding energy prediction online serving bursty trace batch idle power LLM energy model
+a	site:arxiv.org LLM serving energy simulator trace driven continuous batching inference power idle prediction 2026
+a	site:arxiv.org "speculative decoding" "energy" arrival rates continuous batching energy savings real traces speculative serving power 2026
+a	site:github.com vllm 2026 power energy speculative decoding telemetry batch power prediction RFC
+a	datacenter idle power utilization energy proportional computing servers power models linear utilization
+a	site:research.google energy proportional computing servers idle power
+a	2026 site:github.com/vllm-project/vllm draft kv blocks release dynamic speculative decoding reclaim admission shared pool memory pressure
+a	2026 LLM KV cache admission simulation prefix sharing free blocks counterfactual scheduler goodput
+a	site:github.com/vllm-project/vllm "draft" "KV" reclaim DFlash pool 59117 dedicated draft pool PR December 2026
+a	cluster scheduling resource fragmentation free resources allocation goodput GPU fragmentation scheduling
+a	site:usenix.org fragmentation GPU scheduling Weng 2023
+b	"2611.18459" OR "Callo" "speculative decoding" "KV"
+b	"2612.11419" OR "Residency Is Not Enough" "prefix cache" agent
+b	agentic LLM "prefix cache" "context compaction" OR "history" edit invalidation production trace 2025 OR 2026
+b	"Cache Engineering" OR "context compaction" "prefix cache" agent arxiv 2025 OR 2026
+b	"stale KV" OR "invalidated KV" "speculative decoding" OR "prefix cache" edit arxiv 2025 OR 2026
+b	"Just Redefine the Portal" OR "Cache Engineering for Agents" arxiv
+b	"Context Has a Price" "Coding Agents" "Prefix Caching" arxiv
+b	"2610.40287" OR "Only Accepted Tokens Count" speculative decoding energy
+b	"speculative decoding" energy OR power "LLM serving" batch OR bursty OR dynamic 2025 OR 2026
+b	"DynamoLLM" OR "GreenLLM" OR "EcoServe" OR "Zeus" LLM serving energy idle power bursty batching
+b	"Energy Requirements of Speculative Decoding" OR "BEAM" "speculative" energy mlsys 2025 OR 2026
+b	"race-to-idle" OR "energy proportionality" LLM serving bursty idle power energy per token 2024 OR 2025 OR 2026
+b	"Energy Requirements of Speculative Decoding" aclanthology OR arxiv
+b	"throttLLeM" OR "throttLL'eM" site:arxiv.org
+b	"throttLL'eM: Predictive GPU Throttling" "arxiv.org/abs/"
+b	"DynamoLLM: Designing LLM Inference Clusters" site:arxiv.org
+b	"vllm" "65468" OR "draft-KV" OR "draft KV" "K=0" speculative decoding
+b	"speculative decoding" "KV cache" "draft" memory release OR reclaim OR eviction vllm OR sglang 2025 OR 2026
+b	site:github.com/vllm-project/vllm "kv_cache_groups" OR "draft" "K=0" OR "65468" OR "53420"
+b	site:github.com/sgl-project/sglang "speculative" "KV" memory OR release OR dynamic "disable" 2025 OR 2026
+b	"draft KV" OR "draft model KV cache" "speculative decoding" "memory" OR "eviction" OR "offload" arxiv 2025 OR 2026
+b	"Memory-Efficient Speculative Decoding with Quantized Draft KV Cache" OR "Windowed-MTP" site:arxiv.org
+c	Callo speculative decoding invalidated KV cache miss prefill-decode disaggregation 2026
+c	agent history trimming prefix cache speculative decoding draft stale KV 2026
+c	history stabilization agent prompts prefix cache residency 2026 arxiv
+c	StaleSpec lossless reuse stale KV caches self-speculative verification arxiv
+c	Callo history stabilizer prefix cache agent edit speculative decoding combined
+c	openreview Speculating on the Past StaleSpec lossless reuse stale KV
+c	zenodo redraft Reactive LLM Inference Salvaging Stale Outputs
+c	speculative decoding energy joules per token batch size serving 2026
+c	"Only Accepted Tokens Count" speculative decoding energy
+c	speculative decoding energy consumption bursty arrivals occupancy idle GPU power serving 2026
+c	speculative decoding energy open loop bursty traffic batch occupancy predictor 2025 2026
+c	TableTune speculative decoding bursty arrivals draft length table 2026
+c	Fernandez energy efficiency speculative decoding batch size crossover
+c	database speculative execution stale cache invalidation energy DVFS batch occupancy idle power
+c	dynamic speculative decoding K=0 draft KV cache release memory admission vLLM 2026
+c	speculative decoding KV cache memory reclaim draft blocks admission control 2026
+c	site:github.com/vllm-project/vllm draft KV release K=0 dynamic speculative decoding 2026
+c	site:github.com/sgl-project/sglang speculative decoding draft KV memory K=0 2026
+c	PagedAttention speculative decoding lookahead blocks memory admission preemption
+c	vLLM issue 65468 comments admission goodput draft KV release 2026
