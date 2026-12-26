@@ -1,0 +1,17 @@
+ts	phase	decision	why	evidence	result
+2026-12-26T04:56:29Z	scope	Select all 17 lenses and four task perspectives	Preserve breadth before inspecting earlier candidates	constraints.md	independent discovery
+2026-12-26T04:57:51Z	scope	Reserve R16 and T-07	R15 and T-06 are now in use for disaggregation	../CATALOG.md	move after discovery
+2026-12-26T06:17:10.773026+00:00	scope	Consolidate R16	R15 belongs to disaggregation. Preserve interrupted staging copy	constraints.md	R16
+2026-12-26T06:17:10.773117+00:00	screen	C1 and C2 pass to independent review	Only retain comparative decision tests	candidates.md	review
+2026-12-26T06:17:10.773120+00:00	review	Exclude order discovery and generic replay	Direct recognition and an existing decision benchmark	L7001 L7002 L7008 L7009	limited novelty confidence
+2026-12-26T06:17:10.773122+00:00	C1	MEASURE-FIRST	GO ≥2 pp signed loss with positive lower bound, ≥10 pp recall lift at 20% alerts and barrier cost >5%. KILL bound below 2 pp or cheap barrier. PIVOT load-only predictor	candidates.md	timing and GPU access unknown
+2026-12-26T06:17:10.773124+00:00	C2	MEASURE-FIRST	GO ≥5 pp regret reduction with positive lower bound, beat canary and maintain subgroup constraints. PIVOT queue alone or characterization. KILL insufficient headroom or equal cheaper decisions	dossier.md	native outcomes and GPU access unknown
+2026-12-26T06:17:10.773128+00:00	screen	C3	Prior mechanism or failed guarantee. See candidate card	L2023 L2036	KILL
+2026-12-26T06:17:10.773130+00:00	screen	C4	Prior mechanism or failed guarantee. See candidate card	L3001 L3002	KILL
+2026-12-26T06:17:10.773132+00:00	screen	C5	Prior mechanism or failed guarantee. See candidate card	L2012 L2038	KILL
+2026-12-26T06:17:10.773133+00:00	screen	C6	Prior mechanism or failed guarantee. See candidate card	L3012 L3015 L20	KILL
+2026-12-26T06:17:10.773134+00:00	screen	C7	Prior mechanism or failed guarantee. See candidate card	L1099	KILL
+2026-12-26T06:17:10.773135+00:00	screen	C8	Prior mechanism or failed guarantee. See candidate card	L6001 L6003	KILL
+2026-12-26T06:17:10.773136+00:00	screen	C9	Prior mechanism or failed guarantee. See candidate card	L3006 L7011	KILL
+2026-12-26T06:17:10.773137+00:00	screen	C10	Prior mechanism or failed guarantee. See candidate card	L20 L5009 L5012	KILL
+2026-12-26T06:17:10.773138+00:00	screen	C11	Prior mechanism or failed guarantee. See candidate card	L3003 L7013 L7018	KILL

@@ -1,0 +1,829 @@
+arxiv	title	discovery_route	ledger_id
+2504.10903	Efficient Reasoning Models: A Survey	Awesome-Efficient-Reasoning-Models.md  | Awesome-Efficient-Reasoning-Models.md Updates | seed	L22
+2502.09601	CoT-Valve: Length-Compressible Chain-of-Thought Tuning	Awesome-Efficient-Reasoning-LLMs.md Section II: SFT with Variable-Length CoT Data | Awesome-Efficient-Reasoning-Models.md Metric | Awesome-Efficient-Reasoning-Models.md SFT-based Methods	
+2612.25461		Awesome-Efficient-Reasoning-Models.md SFT-based Methods	
+2611.27710		Awesome-Efficient-Reasoning-Models.md SFT-based Methods	
+2611.27326		Awesome-Efficient-Reasoning-Models.md SFT-based Methods	
+2611.04814		Awesome-Efficient-Reasoning-Models.md SFT-based Methods	
+2611.02278		Awesome-Efficient-Reasoning-Models.md SFT-based Methods	
+2610.19741		Awesome-Efficient-Reasoning-Models.md SFT-based Methods	
+2609.38997		Awesome-Efficient-Reasoning-Models.md SFT-based Methods	
+2609.33970		Awesome-Efficient-Reasoning-Models.md SFT-based Methods	
+2609.31619		Awesome-Efficient-Reasoning-Models.md SFT-based Methods	
+2609.17019		Awesome-Efficient-Reasoning-Models.md SFT-based Methods	
+2609.07103		Awesome-Efficient-Reasoning-Models.md SFT-based Methods	
+2609.00413		Awesome-Efficient-Reasoning-Models.md SFT-based Methods	
+2608.31066		Awesome-Efficient-Reasoning-Models.md SFT-based Methods	
+2608.21860		Awesome-Efficient-Reasoning-Models.md SFT-based Methods	
+2607.20833		Awesome-Efficient-Reasoning-Models.md SFT-based Methods	
+2607.19962		Awesome-Efficient-Reasoning-Models.md SFT-based Methods	
+2607.15736		Awesome-Efficient-Reasoning-Models.md SFT-based Methods	
+2607.10386		Awesome-Efficient-Reasoning-Models.md SFT-based Methods	
+2606.03768		Awesome-Efficient-Reasoning-Models.md SFT-based Methods	
+2606.01168		Awesome-Efficient-Reasoning-Models.md SFT-based Methods	
+2605.30832		Awesome-Efficient-Reasoning-Models.md SFT-based Methods	
+2605.28008		Awesome-Efficient-Reasoning-Models.md SFT-based Methods	
+2605.13165		Awesome-Efficient-Reasoning-Models.md SFT-based Methods	
+2604.26355		Awesome-Efficient-Reasoning-Models.md SFT-based Methods	
+2604.14889		Awesome-Efficient-Reasoning-Models.md SFT-based Methods	
+2604.09150		Awesome-Efficient-Reasoning-Models.md SFT-based Methods	
+2604.06805		Awesome-Efficient-Reasoning-Models.md SFT-based Methods	
+2604.05643		Awesome-Efficient-Reasoning-Models.md SFT-based Methods	
+2604.03679		Awesome-Efficient-Reasoning-Models.md SFT-based Methods	
+2603.16867		Awesome-Efficient-Reasoning-Models.md SFT-based Methods	
+2603.13274		Awesome-Efficient-Reasoning-Models.md SFT-based Methods	
+2603.07598		Awesome-Efficient-Reasoning-Models.md SFT-based Methods	
+2603.00578		Awesome-Efficient-Reasoning-Models.md SFT-based Methods	
+2602.21786		Awesome-Efficient-Reasoning-Models.md SFT-based Methods	
+2602.13407		Awesome-Efficient-Reasoning-Models.md SFT-based Methods	
+2602.08324		Awesome-Efficient-Reasoning-Models.md SFT-based Methods	
+2602.01982		Awesome-Efficient-Reasoning-Models.md SFT-based Methods	
+2602.01472		Awesome-Efficient-Reasoning-Models.md SFT-based Methods	
+2602.01198		Awesome-Efficient-Reasoning-Models.md SFT-based Methods	
+2601.20467		Awesome-Efficient-Reasoning-Models.md SFT-based Methods	
+2601.04973		Awesome-Efficient-Reasoning-Models.md SFT-based Methods	
+2601.03682		Awesome-Efficient-Reasoning-Models.md SFT-based Methods	
+2511.22891		Awesome-Efficient-Reasoning-Models.md SFT-based Methods	
+2511.09865		Awesome-Efficient-Reasoning-Models.md SFT-based Methods	
+2511.03408		Awesome-Efficient-Reasoning-Models.md SFT-based Methods	
+2511.01170		Awesome-Efficient-Reasoning-Models.md SFT-based Methods	
+2506.12704		Awesome-Efficient-Reasoning-Models.md SFT-based Methods	
+2509.22144		Awesome-Efficient-Reasoning-Models.md SFT-based Methods	
+2506.12860		Awesome-Efficient-Reasoning-Models.md SFT-based Methods	
+2506.02397	OThink-R1: Intrinsic Fast/Slow Thinking Mode Switching for Over-Reasoning Mitigation	Awesome-Efficient-Reasoning-LLMs.md Section II: SFT with Variable-Length CoT Data | Awesome-Efficient-Reasoning-Models.md SFT-based Methods	
+2505.19716	Concise Reasoning, Big Gains: Pruning Long Reasoning Trace with Difficulty-Aware Prompting	Awesome-Efficient-Reasoning-Models.md SFT-based Methods	
+2505.19788	Done Is Better than Perfect: Unlocking Efficient Reasoning by Structured Multi-Turn Decomposition	Awesome-Efficient-Reasoning-Models.md SFT-based Methods	
+2505.17153	Amplify Adjacent Token Differences: Enhancing Long Chain-of-Thought Reasoning with Shift-FFN	Awesome-Efficient-Reasoning-Models.md SFT-based Methods	
+2505.13975	DRP: Distilled Reasoning Pruning with Skill-aware Step Decomposition for Efficient Large Reasoning Models	Awesome-Efficient-Reasoning-LLMs.md Section II: SFT with Variable-Length CoT Data | Awesome-Efficient-Reasoning-Models.md SFT-based Methods	
+2505.17941	VeriThinker: Learning to Verify Makes Reasoning Model Efficient	Awesome-Efficient-Reasoning-LLMs.md Section II: SFT with Variable-Length CoT Data | Awesome-Efficient-Reasoning-Models.md SFT-based Methods	
+2505.14582	Can Pruning Improve Reasoning? Revisiting Long-CoT Compression with Capability in Mind for Better Reasoning	Awesome-Efficient-Reasoning-LLMs.md Section II: SFT with Variable-Length CoT Data | Awesome-Efficient-Reasoning-Models.md SFT-based Methods	
+2505.14604	Let LRMs Break Free from Overthinking via Self-Braking Tuning	Awesome-Efficient-Reasoning-Models.md Prompt-guided Efficint Reasoning | Awesome-Efficient-Reasoning-Models.md SFT-based Methods	
+2505.16838	R1-Compress: Long Chain-of-Thought Compression via Chunk Compression and Search	Awesome-Efficient-Reasoning-LLMs.md Section II: SFT with Variable-Length CoT Data | Awesome-Efficient-Reasoning-Models.md SFT-based Methods	
+2505.15431	Hunyuan-TurboS: Advancing Large Language Models through Mamba-Transformer Synergy and Adaptive Chain-of-Thought	Awesome-Efficient-Reasoning-Models.md SFT-based Methods	
+2505.03469	Long-Short Chain-of-Thought Mixture Supervised Fine-Tuning Eliciting Efficient Reasoning in Large Language Models	Awesome-Efficient-Reasoning-LLMs.md Section II: SFT with Variable-Length CoT Data | Awesome-Efficient-Reasoning-Models.md SFT-based Methods	
+2505.00949	Llama-Nemotron: Efficient Reasoning Models	Awesome-Efficient-Reasoning-Models.md Distillation | Awesome-Efficient-Reasoning-Models.md RL+SLM Methods | Awesome-Efficient-Reasoning-Models.md SFT-based Methods	
+2412.11664	C3oT: Generating Shorter Chain-of-Thought without Compromising Effectiveness	Awesome-Efficient-Reasoning-LLMs.md Section II: SFT with Variable-Length CoT Data | Awesome-Efficient-Reasoning-Models.md SFT-based Methods	
+2411.01855	Can Language Models Learn to Skip Steps?	Awesome-Efficient-Reasoning-LLMs.md Section II: SFT with Variable-Length CoT Data | Awesome-Efficient-Reasoning-Models.md SFT-based Methods	
+2407.06023	Distilling System 2 into System 1	Awesome-Efficient-Reasoning-LLMs.md Section II: SFT with Variable-Length CoT Data | Awesome-Efficient-Reasoning-Models.md SFT-based Methods	
+2502.12067	TokenSkip: Controllable Chain-of-Thought Compression in LLMs	Awesome-Efficient-Reasoning-LLMs.md Section II: SFT with Variable-Length CoT Data | Awesome-Efficient-Reasoning-Models.md SFT-based Methods	
+2502.13260	Stepwise Perplexity-Guided Refinement for Efficient Chain-of-Thought Reasoning in Large Language Models	Awesome-Efficient-Reasoning-LLMs.md Section II: SFT with Variable-Length CoT Data | Awesome-Efficient-Reasoning-Models.md SFT-based Methods	
+2502.18080	Towards Thinking-Optimal Scaling of Test-Time Compute for LLM Reasoning	Awesome-Efficient-Reasoning-LLMs.md Section IV: Dynamic Reasoning Paradigm during Inference | Awesome-Efficient-Reasoning-Models.md SFT-based Methods	
+2502.20122	Self-Training Elicits Concise Reasoning in Large Language Models	Awesome-Efficient-Reasoning-LLMs.md Section II: SFT with Variable-Length CoT Data | Awesome-Efficient-Reasoning-Models.md SFT-based Methods	
+2412.18547	Token-Budget-Aware LLM Reasoning	Awesome-Efficient-Reasoning-LLMs.md Section V: Prompt-Guided Efficient Reasoning | Awesome-Efficient-Reasoning-Models.md Prompt-guided Efficint Reasoning | Awesome-Efficient-Reasoning-Models.md SFT-based Methods	
+2608.21265		Awesome-Efficient-Reasoning-Models.md Prompt-guided Efficint Reasoning	
+2605.06165		Awesome-Efficient-Reasoning-Models.md Prompt-guided Efficint Reasoning	
+2604.21764		Awesome-Efficient-Reasoning-Models.md Prompt-guided Efficint Reasoning	
+2604.20090		Awesome-Efficient-Reasoning-Models.md Prompt-guided Efficint Reasoning	
+2604.14214		Awesome-Efficient-Reasoning-Models.md Prompt-guided Efficint Reasoning	
+2604.00130		Awesome-Efficient-Reasoning-Models.md Prompt-guided Efficint Reasoning	
+2511.22176		Awesome-Efficient-Reasoning-Models.md Prompt-guided Efficint Reasoning	
+2511.04108		Awesome-Efficient-Reasoning-Models.md Prompt-guided Efficint Reasoning	
+2505.23480	Revisiting Overthinking in Long Chain-of-Thought from the Perspective of Self-Doubt	Awesome-Efficient-Reasoning-Models.md Prompt-guided Efficint Reasoning	
+2505.03320	Recall with Reasoning: Chain-of-Thought Distillation for Mamba's Long-Context Memory and Extrapolation	Awesome-Efficient-Reasoning-Models.md Prompt-guided Efficint Reasoning	
+2504.14350	An Empirical Study of LLM Reasoning Ability Under Strict Output Length Constraint	Awesome-Efficient-Reasoning-Models.md Prompt-guided Efficint Reasoning	
+2504.13534	CoT-RAG: Integrating Chain of Thought and Retrieval-Augmented Generation to Enhance Reasoning in Large Language Models	Awesome-Efficient-Reasoning-Models.md Prompt-guided Efficint Reasoning	
+2504.13626	Thought Manipulation: External Thought Can Be Efficient for Large Reasoning Models	Awesome-Efficient-Reasoning-LLMs.md Section IV: Dynamic Reasoning Paradigm during Inference | Awesome-Efficient-Reasoning-Models.md Prompt-guided Efficint Reasoning	
+2401.05618	The Benefits of a Concise Chain of Thought on Problem-Solving in Large Language Models	Awesome-Efficient-Reasoning-LLMs.md Section V: Prompt-Guided Efficient Reasoning | Awesome-Efficient-Reasoning-Models.md Prompt-guided Efficint Reasoning	
+2406.06580	Break the Chain: Large Language Models Can be Shortcut Reasoners	Awesome-Efficient-Reasoning-Models.md Prompt-guided Efficint Reasoning	
+2502.18600	Chain of Draft: Thinking Faster by Writing Less	Awesome-Efficient-Reasoning-LLMs.md Section V: Prompt-Guided Efficient Reasoning | Awesome-Efficient-Reasoning-Models.md Prompt-guided Efficint Reasoning	
+2410.05695	Unlocking the Capabilities of Thought: A Reasoning Boundary Framework to Quantify and Optimize Chain-of-Thought	Awesome-Efficient-Reasoning-LLMs.md Section IV: Dynamic Reasoning Paradigm during Inference | Awesome-Efficient-Reasoning-Models.md Prompt-guided Efficint Reasoning	
+2503.01141	How Well do LLMs Compress Their Own Chain-of-Thought? A Token Complexity Approach	Awesome-Efficient-Reasoning-LLMs.md Section V: Prompt-Guided Efficient Reasoning | Awesome-Efficient-Reasoning-Models.md Prompt Attribute-Aware Reasoning Routing | Awesome-Efficient-Reasoning-Models.md Prompt-guided Efficint Reasoning	
+2612.25546		Awesome-Efficient-Reasoning-Models.md Prompt Attribute-Aware Reasoning Routing	
+2610.37732		Awesome-Efficient-Reasoning-Models.md Prompt Attribute-Aware Reasoning Routing	
+2606.23181		Awesome-Efficient-Reasoning-Models.md Prompt Attribute-Aware Reasoning Routing	
+2606.03092		Awesome-Efficient-Reasoning-Models.md Prompt Attribute-Aware Reasoning Routing	
+2605.29319		Awesome-Efficient-Reasoning-Models.md Prompt Attribute-Aware Reasoning Routing	
+2605.22873		Awesome-Efficient-Reasoning-Models.md Prompt Attribute-Aware Reasoning Routing	
+2605.10805		Awesome-Efficient-Reasoning-Models.md Prompt Attribute-Aware Reasoning Routing	
+2603.25498		Awesome-Efficient-Reasoning-Models.md Prompt Attribute-Aware Reasoning Routing	
+2603.05818		Awesome-Efficient-Reasoning-Models.md Prompt Attribute-Aware Reasoning Routing	
+2602.23681		Awesome-Efficient-Reasoning-Models.md Prompt Attribute-Aware Reasoning Routing	
+2602.01237		Awesome-Efficient-Reasoning-Models.md Prompt Attribute-Aware Reasoning Routing	
+2601.22790		Awesome-Efficient-Reasoning-Models.md Prompt Attribute-Aware Reasoning Routing	
+2512.15089		Awesome-Efficient-Reasoning-Models.md Prompt Attribute-Aware Reasoning Routing	
+2512.14048		Awesome-Efficient-Reasoning-Models.md Prompt Attribute-Aware Reasoning Routing	
+2511.06190		Awesome-Efficient-Reasoning-Models.md Prompt Attribute-Aware Reasoning Routing	
+2511.03808		Awesome-Efficient-Reasoning-Models.md Prompt Attribute-Aware Reasoning Routing	
+2505.15154	Prolonged Reasoning Is Not All You Need: Certainty-Based Adaptive Routing for Efficient LLM/MLLM Reasoning	Awesome-Efficient-Reasoning-LLMs.md Section IV: Dynamic Reasoning Paradigm during Inference | Awesome-Efficient-Reasoning-Models.md Prompt Attribute-Aware Reasoning Routing	
+2505.12601	Rethinking Predictive Modeling for LLM Routing: When Simple kNN Beats Complex Learned Routers	Awesome-Efficient-Reasoning-Models.md Prompt Attribute-Aware Reasoning Routing	
+2406.18665	RouteLLM: Learning to Route LLMs with Preference Data	Awesome-Efficient-Reasoning-LLMs.md Section VI: Prompts Attribute-Driven Reasoning Routing | Awesome-Efficient-Reasoning-Models.md Prompt Attribute-Aware Reasoning Routing	
+2503.05179	Sketch-of-Thought: Efficient LLM Reasoning with Adaptive Cognitive-Inspired Sketching	Awesome-Efficient-Reasoning-LLMs.md Section IV: Dynamic Reasoning Paradigm during Inference | Awesome-Efficient-Reasoning-LLMs.md Section VI: Prompts Attribute-Driven Reasoning Routing | Awesome-Efficient-Reasoning-Models.md Prompt Attribute-Aware Reasoning Routing	
+2410.13284	Learning to Route LLMs with Confidence Tokens	Awesome-Efficient-Reasoning-LLMs.md Section VI: Prompts Attribute-Driven Reasoning Routing | Awesome-Efficient-Reasoning-Models.md Prompt Attribute-Aware Reasoning Routing	
+2502.04428	Confident or Seek Stronger: Exploring Uncertainty-Based On-device LLM Routing From Benchmarking to Generalization	Awesome-Efficient-Reasoning-LLMs.md Section VI: Prompts Attribute-Driven Reasoning Routing | Awesome-Efficient-Reasoning-Models.md Prompt Attribute-Aware Reasoning Routing	
+2611.28445		Awesome-Efficient-Reasoning-Models.md Distillation	
+2610.20828		Awesome-Efficient-Reasoning-Models.md Distillation	
+2610.09587		Awesome-Efficient-Reasoning-Models.md Distillation	
+2610.00332		Awesome-Efficient-Reasoning-Models.md Distillation	
+2609.14708		Awesome-Efficient-Reasoning-Models.md Distillation	
+2609.07036		Awesome-Efficient-Reasoning-Models.md Distillation	
+2608.29623		Awesome-Efficient-Reasoning-Models.md Distillation	
+2608.07885		Awesome-Efficient-Reasoning-Models.md Distillation	
+2607.19046		Awesome-Efficient-Reasoning-Models.md Distillation	
+2607.14552		Awesome-Efficient-Reasoning-Models.md Distillation	
+2606.21704		Awesome-Efficient-Reasoning-Models.md Distillation	
+2606.05988		Awesome-Efficient-Reasoning-Models.md Distillation	
+2605.30651		Awesome-Efficient-Reasoning-Models.md Distillation	
+2605.13255		Awesome-Efficient-Reasoning-Models.md Distillation	
+2605.11629		Awesome-Efficient-Reasoning-Models.md Distillation	
+2605.08776		Awesome-Efficient-Reasoning-Models.md Distillation	
+2605.07804		Awesome-Efficient-Reasoning-Models.md Distillation	
+2605.02290		Awesome-Efficient-Reasoning-Models.md Distillation	
+2604.15701		Awesome-Efficient-Reasoning-Models.md Distillation	
+2603.11137		Awesome-Efficient-Reasoning-Models.md Distillation	
+2603.05433		Awesome-Efficient-Reasoning-Models.md Distillation	
+2602.21103		Awesome-Efficient-Reasoning-Models.md Distillation	
+2602.17686		Awesome-Efficient-Reasoning-Models.md Distillation	
+2601.10109		Awesome-Efficient-Reasoning-Models.md Distillation	
+2601.10064		Awesome-Efficient-Reasoning-Models.md Distillation	
+2601.03717		Awesome-Efficient-Reasoning-Models.md Distillation	
+2512.21002		Awesome-Efficient-Reasoning-Models.md Distillation	
+2512.20403		Awesome-Efficient-Reasoning-Models.md Distillation	
+2511.02651		Awesome-Efficient-Reasoning-Models.md Distillation	
+2511.01470		Awesome-Efficient-Reasoning-Models.md Distillation	
+2511.01354		Awesome-Efficient-Reasoning-Models.md Distillation	
+2505.24850	Harnessing Negative Signals: Reinforcement Distillation from Teacher Data for LLM Reasoning	Awesome-Efficient-Reasoning-Models.md Distillation | Awesome-Efficient-Reasoning-Models.md RL+SLM Methods	
+2505.18642	Skip-Thinking: Chunk-wise Chain-of-Thought Distillation Enable Smaller Language Models to Reason Better and Faster	Awesome-Efficient-Reasoning-Models.md Distillation	
+2504.21233	Phi-4-Mini-Reasoning: Exploring the Limits of Small Reasoning Language Models in Math	Awesome-Efficient-Reasoning-Models.md Distillation | Awesome-Efficient-Reasoning-Models.md RL+SLM Methods	
+2504.21318	Phi-4-reasoning Technical Report	Awesome-Efficient-Reasoning-Models.md Distillation | Awesome-Efficient-Reasoning-Models.md RL+SLM Methods	
+2212.08410	Teaching Small Language Models to Reason	Awesome-Efficient-Reasoning-Models.md Distillation	
+2312.10730	Mixed Distillation Helps Smaller Language Model Better Reasoning	Awesome-Efficient-Reasoning-LLMs.md Section VII: Reasoning Abilities via Efficient Training Data and Model | Awesome-Efficient-Reasoning-Models.md Distillation	
+2502.12143	Small Models Struggle to Learn from Strong Reasoners	Awesome-Efficient-Reasoning-LLMs.md Section VII: Reasoning Abilities via Efficient Training Data and Model | Awesome-Efficient-Reasoning-Models.md Distillation	
+2312.12832	Turning Dust into Gold: Distilling Complex Reasoning Capabilities from LLMs by Leveraging Negative Data	Awesome-Efficient-Reasoning-Models.md Distillation	
+2503.16385	Deconstructing Long Chain-of-Thought: A Structured Reasoning Optimization Framework for Long CoT Distillation	Awesome-Efficient-Reasoning-Models.md Distillation	
+2404.17140	Small Language Models Need Strong Verifiers to Self-Correct Reasoning	Awesome-Efficient-Reasoning-LLMs.md Section VII: Reasoning Abilities via Efficient Training Data and Model | Awesome-Efficient-Reasoning-Models.md Distillation	
+2411.14698	Improving Mathematical Reasoning Capabilities of Small Language Models via Feedback-Driven Distillation	Awesome-Efficient-Reasoning-LLMs.md Section VII: Reasoning Abilities via Efficient Training Data and Model | Awesome-Efficient-Reasoning-Models.md Distillation	
+2409.13183	$\textit{SKIntern}$: Internalizing Symbolic Knowledge for Distilling Better CoT Capabilities into Small Language Models	Awesome-Efficient-Reasoning-LLMs.md Section VII: Reasoning Abilities via Efficient Training Data and Model | Awesome-Efficient-Reasoning-Models.md Distillation	
+2502.20339	Thinking Slow, Fast: Scaling Inference Compute with Distilled Reasoners	Awesome-Efficient-Reasoning-Models.md Distillation	
+2404.09170	Distilling Reasoning Ability from Large Language Models with Adaptive Thinking	Awesome-Efficient-Reasoning-LLMs.md Section VII: Reasoning Abilities via Efficient Training Data and Model | Awesome-Efficient-Reasoning-Models.md Distillation	
+2502.18001	Unveiling the Key Factors for Distilling Chain-of-Thought Reasoning	Awesome-Efficient-Reasoning-Models.md Distillation	
+2612.33476		Awesome-Efficient-Reasoning-Models.md Quantization and Pruning	
+2612.33368		Awesome-Efficient-Reasoning-Models.md Quantization and Pruning	
+2612.24291		Awesome-Efficient-Reasoning-Models.md Quantization and Pruning	
+2612.12635		Awesome-Efficient-Reasoning-Models.md Quantization and Pruning	
+2612.12491		Awesome-Efficient-Reasoning-Models.md Quantization and Pruning	
+2612.11997		Awesome-Efficient-Reasoning-Models.md Quantization and Pruning	
+2612.01177		Awesome-Efficient-Reasoning-Models.md Quantization and Pruning	
+2611.37751		Awesome-Efficient-Reasoning-Models.md Quantization and Pruning	
+2611.22234		Awesome-Efficient-Reasoning-Models.md Quantization and Pruning	
+2611.12127		Awesome-Efficient-Reasoning-Models.md Quantization and Pruning	
+2610.34336		Awesome-Efficient-Reasoning-Models.md Quantization and Pruning	
+2610.29378		Awesome-Efficient-Reasoning-Models.md Quantization and Pruning	
+2610.19934		Awesome-Efficient-Reasoning-Models.md Quantization and Pruning	
+2610.19121		Awesome-Efficient-Reasoning-Models.md Quantization and Pruning	
+2609.39801		Awesome-Efficient-Reasoning-Models.md Quantization and Pruning	
+2609.26708		Awesome-Efficient-Reasoning-Models.md Quantization and Pruning	
+2609.17890		Awesome-Efficient-Reasoning-Models.md Quantization and Pruning	
+2609.05512		Awesome-Efficient-Reasoning-Models.md Quantization and Pruning	
+2608.14003		Awesome-Efficient-Reasoning-Models.md Quantization and Pruning	
+2608.01078		Awesome-Efficient-Reasoning-Models.md Quantization and Pruning	
+2607.20129		Awesome-Efficient-Reasoning-Models.md Quantization and Pruning	
+2607.11317		Awesome-Efficient-Reasoning-Models.md Quantization and Pruning	
+2606.25519		Awesome-Efficient-Reasoning-Models.md Quantization and Pruning	
+2606.19350		Awesome-Efficient-Reasoning-Models.md Quantization and Pruning	
+2606.15682		Awesome-Efficient-Reasoning-Models.md Quantization and Pruning	
+2606.00206		Awesome-Efficient-Reasoning-Models.md Quantization and Pruning	
+2605.25842		Awesome-Efficient-Reasoning-Models.md Quantization and Pruning	
+2605.08755		Awesome-Efficient-Reasoning-Models.md Quantization and Pruning	
+2605.07182		Awesome-Efficient-Reasoning-Models.md Quantization and Pruning	
+2605.05561		Awesome-Efficient-Reasoning-Models.md Quantization and Pruning	
+2602.02581		Awesome-Efficient-Reasoning-Models.md Quantization and Pruning	
+2601.18091		Awesome-Efficient-Reasoning-Models.md Quantization and Pruning	
+2601.14888		Awesome-Efficient-Reasoning-Models.md Quantization and Pruning	
+2512.02185		Awesome-Efficient-Reasoning-Models.md Quantization and Pruning	
+2511.18864		Awesome-Efficient-Reasoning-Models.md Quantization and Pruning	
+2511.17577		Awesome-Efficient-Reasoning-Models.md Quantization and Pruning	
+2511.16664		Awesome-Efficient-Reasoning-Models.md Quantization and Pruning	
+2511.15694		Awesome-Efficient-Reasoning-Models.md Quantization and Pruning	
+2511.10645		Awesome-Efficient-Reasoning-Models.md Quantization and Pruning	
+2510.22228		Awesome-Efficient-Reasoning-Models.md Quantization and Pruning	
+2502.11569	Towards Reasoning Ability of Small Language Models	Awesome-Efficient-Reasoning-LLMs.md Section VII: Reasoning Abilities via Efficient Training Data and Model | Awesome-Efficient-Reasoning-Models.md Quantization and Pruning	
+2504.04823	Quantization Hurts Reasoning? An Empirical Study on Quantized Reasoning Models	Awesome-Efficient-Reasoning-LLMs.md Section VIII: Evaluation and Benchmark | Awesome-Efficient-Reasoning-Models.md Quantization and Pruning	
+2504.02010	When Reasoning Meets Compression: Understanding the Effects of LLMs Compression on Large Reasoning Models	Awesome-Efficient-Reasoning-LLMs.md Section VII: Reasoning Abilities via Efficient Training Data and Model | Awesome-Efficient-Reasoning-LLMs.md Section VIII: Evaluation and Benchmark | Awesome-Efficient-Reasoning-Models.md Quantization and Pruning	
+2606.16140		Awesome-Efficient-Reasoning-Models.md RL+SLM Methods	
+2605.24597		Awesome-Efficient-Reasoning-Models.md RL+SLM Methods	
+2601.02346		Awesome-Efficient-Reasoning-Models.md RL+SLM Methods	
+2507.05065		Awesome-Efficient-Reasoning-Models.md RL+SLM Methods	
+2504.15777	Tina: Tiny Reasoning Models via LoRA	Awesome-Efficient-Reasoning-Models.md RL+SLM Methods	
+2503.16219	Reinforcement Learning for Reasoning in Small LLMs: What Works and What Doesn't	Awesome-Efficient-Reasoning-Models.md RL+SLM Methods	
+2503.18892	SimpleRL-Zoo: Investigating and Taming Zero Reinforcement Learning for Open Base Models in the Wild	Awesome-Efficient-Reasoning-Models.md RL+SLM Methods	
+2612.33367		Awesome-Efficient-Reasoning-Models.md Efficient Multimodal Reasoning	
+2612.32732		Awesome-Efficient-Reasoning-Models.md Efficient Multimodal Reasoning	
+2611.37149		Awesome-Efficient-Reasoning-Models.md Efficient Multimodal Reasoning	
+2611.15569		Awesome-Efficient-Reasoning-Models.md Efficient Multimodal Reasoning	
+2611.09154		Awesome-Efficient-Reasoning-Models.md Efficient Multimodal Reasoning	
+2610.41618		Awesome-Efficient-Reasoning-Models.md Efficient Multimodal Reasoning	
+2610.28584		Awesome-Efficient-Reasoning-Models.md Efficient Multimodal Reasoning	
+2610.27341		Awesome-Efficient-Reasoning-Models.md Efficient Multimodal Reasoning	
+2610.25999		Awesome-Efficient-Reasoning-Models.md Efficient Multimodal Reasoning	
+2610.25640		Awesome-Efficient-Reasoning-Models.md Efficient Multimodal Reasoning	
+2610.15810		Awesome-Efficient-Reasoning-Models.md Efficient Multimodal Reasoning	
+2610.13081		Awesome-Efficient-Reasoning-Models.md Efficient Multimodal Reasoning	
+2610.12060		Awesome-Efficient-Reasoning-Models.md Efficient Multimodal Reasoning	
+2609.21675		Awesome-Efficient-Reasoning-Models.md Efficient Multimodal Reasoning	
+2609.16255		Awesome-Efficient-Reasoning-Models.md Efficient Multimodal Reasoning	
+2609.04947		Awesome-Efficient-Reasoning-Models.md Efficient Multimodal Reasoning	
+2608.21883		Awesome-Efficient-Reasoning-Models.md Efficient Multimodal Reasoning	
+2608.01980		Awesome-Efficient-Reasoning-Models.md Efficient Multimodal Reasoning	
+2607.20357		Awesome-Efficient-Reasoning-Models.md Efficient Multimodal Reasoning	
+2607.11106		Awesome-Efficient-Reasoning-Models.md Efficient Multimodal Reasoning	
+2606.30217		Awesome-Efficient-Reasoning-Models.md Efficient Multimodal Reasoning	
+2606.19927		Awesome-Efficient-Reasoning-Models.md Efficient Multimodal Reasoning	
+2606.18974		Awesome-Efficient-Reasoning-Models.md Efficient Multimodal Reasoning	
+2605.31457		Awesome-Efficient-Reasoning-Models.md Efficient Multimodal Reasoning	
+2605.28678		Awesome-Efficient-Reasoning-Models.md Efficient Multimodal Reasoning	
+2605.19852		Awesome-Efficient-Reasoning-Models.md Efficient Multimodal Reasoning	
+2605.14448		Awesome-Efficient-Reasoning-Models.md Efficient Multimodal Reasoning	
+2604.14568		Awesome-Efficient-Reasoning-Models.md Efficient Multimodal Reasoning	
+2604.04415		Awesome-Efficient-Reasoning-Models.md Efficient Multimodal Reasoning	
+2604.02040		Awesome-Efficient-Reasoning-Models.md Efficient Multimodal Reasoning	
+2603.21754		Awesome-Efficient-Reasoning-Models.md Efficient Multimodal Reasoning	
+2603.14745		Awesome-Efficient-Reasoning-Models.md Efficient Multimodal Reasoning	
+2603.04415		Awesome-Efficient-Reasoning-Models.md Efficient Multimodal Reasoning	
+2602.09485		Awesome-Efficient-Reasoning-Models.md Efficient Multimodal Reasoning	
+2602.08236		Awesome-Efficient-Reasoning-Models.md Efficient Multimodal Reasoning	
+2602.03380		Awesome-Efficient-Reasoning-Models.md Efficient Multimodal Reasoning	
+2601.13879		Awesome-Efficient-Reasoning-Models.md Efficient Multimodal Reasoning	
+2601.04442		Awesome-Efficient-Reasoning-Models.md Efficient Multimodal Reasoning	
+2601.02825		Awesome-Efficient-Reasoning-Models.md Efficient Multimodal Reasoning	
+2512.09616		Awesome-Efficient-Reasoning-Models.md Efficient Multimodal Reasoning	
+2512.03783		Awesome-Efficient-Reasoning-Models.md Efficient Multimodal Reasoning	
+2511.22586		Awesome-Efficient-Reasoning-Models.md Efficient Multimodal Reasoning	
+2511.17106		Awesome-Efficient-Reasoning-Models.md Efficient Multimodal Reasoning	
+2511.16670		Awesome-Efficient-Reasoning-Models.md Efficient Multimodal Reasoning	
+2511.15613		Awesome-Efficient-Reasoning-Models.md Efficient Multimodal Reasoning	
+2511.02280		Awesome-Efficient-Reasoning-Models.md Efficient Multimodal Reasoning	
+2601.23224		Awesome-Efficient-Reasoning-Models.md Efficient Multimodal Reasoning	
+2509.21960		Awesome-Efficient-Reasoning-Models.md Efficient Multimodal Reasoning	
+2508.21113		Awesome-Efficient-Reasoning-Models.md Efficient Multimodal Reasoning	
+2506.04755	Truth in the Few: High-Value Data Selection for Efficient Multi-Modal Reasoning	Awesome-Efficient-Reasoning-Models.md Efficient Multimodal Reasoning	
+2505.23727	PixelThink: Towards Efficient Chain-of-Pixel Reasoning	Awesome-Efficient-Reasoning-Models.md Efficient Multimodal Reasoning	
+2505.16854	Think or Not? Selective Reasoning via Reinforcement Learning for Vision-Language Models	Awesome-Efficient-Reasoning-Models.md Efficient Multimodal Reasoning	
+2505.07984	SAMChat: Introducing Chain of Thought Reasoning and GRPO to a Multimodal Small Language Model for Small Scale Remote Sensing	Awesome-Efficient-Reasoning-Models.md Efficient Multimodal Reasoning	
+2505.03318	Unified Multimodal Chain-of-Thought Reward Model through Reinforcement Fine-Tuning	Awesome-Efficient-Reasoning-Models.md Efficient Multimodal Reasoning	
+2503.06252	Can Atomic Step Decomposition Enhance the Self-structured Reasoning of Multimodal Large Models?	Awesome-Efficient-Reasoning-LLMs.md Section IV: Dynamic Reasoning Paradigm during Inference | Awesome-Efficient-Reasoning-Models.md Efficient Multimodal Reasoning	
+2612.35707		Awesome-Efficient-Reasoning-Models.md Efficient Embodied Reasoning	
+2612.21471		Awesome-Efficient-Reasoning-Models.md Efficient Embodied Reasoning	
+2612.05733		Awesome-Efficient-Reasoning-Models.md Efficient Embodied Reasoning	
+2611.19131		Awesome-Efficient-Reasoning-Models.md Efficient Embodied Reasoning	
+2611.00718		Awesome-Efficient-Reasoning-Models.md Efficient Embodied Reasoning	
+2610.12090		Awesome-Efficient-Reasoning-Models.md Efficient Embodied Reasoning	
+2608.09333		Awesome-Efficient-Reasoning-Models.md Efficient Embodied Reasoning	
+2606.15099		Awesome-Efficient-Reasoning-Models.md Efficient Embodied Reasoning	
+2604.18486		Awesome-Efficient-Reasoning-Models.md Efficient Embodied Reasoning	
+2603.01928		Awesome-Efficient-Reasoning-Models.md Efficient Embodied Reasoning	
+2602.07845		Awesome-Efficient-Reasoning-Models.md Efficient Embodied Reasoning	
+2602.01166		Awesome-Efficient-Reasoning-Models.md Efficient Embodied Reasoning	
+2512.10226		Awesome-Efficient-Reasoning-Models.md Efficient Embodied Reasoning	
+2508.05606		Awesome-Efficient-Reasoning-Models.md Background Papers (multimodal reasoning)	
+2510.02240		Awesome-Efficient-Reasoning-Models.md Background Papers (multimodal reasoning)	
+2507.20766		Awesome-Efficient-Reasoning-Models.md Background Papers (multimodal reasoning)	
+2506.11991		Awesome-Efficient-Reasoning-Models.md Background Papers (multimodal reasoning)	
+2506.09965		Awesome-Efficient-Reasoning-Models.md Background Papers (multimodal reasoning)	
+2506.07235		Awesome-Efficient-Reasoning-Models.md Background Papers (multimodal reasoning)	
+2505.21457	ACTIVE-o3: Empowering MLLMs with Active Perception via Pure Reinforcement Learning	Awesome-Efficient-Reasoning-Models.md Background Papers (multimodal reasoning)	
+2505.18129	One RL to See Them All: Visual Triple Unified Reinforcement Learning	Awesome-Efficient-Reasoning-Models.md Background Papers (multimodal reasoning)	
+2506.05331	MINT-CoT: Enabling Interleaved Visual Tokens in Mathematical Chain-of-Thought Reasoning	Awesome-Efficient-Reasoning-Models.md Background Papers (multimodal reasoning)	
+2506.01078	GThinker: Towards General Multimodal Reasoning via Cue-Guided Rethinking	Awesome-Efficient-Reasoning-Models.md Background Papers (multimodal reasoning)	
+2506.00806	Fast or Slow? Integrating Fast Intuition and Deliberate Thinking for Enhancing Visual Question Answering	Awesome-Efficient-Reasoning-Models.md Background Papers (multimodal reasoning)	
+2505.23678	Grounded Reinforcement Learning for Visual Reasoning	Awesome-Efficient-Reasoning-Models.md Background Papers (multimodal reasoning)	
+2505.23091	Infi-MMR: Curriculum-based Unlocking Multimodal Reasoning via Phased Reinforcement Learning in Multimodal Small Language Models	Awesome-Efficient-Reasoning-Models.md Background Papers (multimodal reasoning)	
+2505.23558	Qwen Look Again: Guiding Vision-Language Reasoning Models to Re-attention Visual Information	Awesome-Efficient-Reasoning-Models.md Background Papers (multimodal reasoning)	
+2505.23766	Argus: Vision-Centric Reasoning with Grounded Chain-of-Thought	Awesome-Efficient-Reasoning-Models.md Background Papers (multimodal reasoning)	
+2505.20753	Understand, Think, and Answer: Advancing Visual Reasoning with Large Multimodal Models	Awesome-Efficient-Reasoning-Models.md Background Papers (multimodal reasoning)	
+2505.19702	Point-RFT: Improving Multimodal Reasoning with Visually Grounded Reinforcement Finetuning	Awesome-Efficient-Reasoning-Models.md Background Papers (multimodal reasoning)	
+2505.20272	Ground-R1: Incentivizing Grounded Visual Reasoning via Reinforcement Learning	Awesome-Efficient-Reasoning-Models.md Background Papers (multimodal reasoning)	
+2505.19094	SATORI-R1: Incentivizing Multimodal Reasoning through Explicit Visual Anchoring	Awesome-Efficient-Reasoning-Models.md Background Papers (multimodal reasoning)	
+2505.18842	v1: Learning to Point Visual Tokens for Multimodal Grounded Reasoning	Awesome-Efficient-Reasoning-Models.md Background Papers (multimodal reasoning)	
+2505.20164	Thinking with Visual Abstract: Enhancing Multimodal Reasoning via Visual Abstraction	Awesome-Efficient-Reasoning-Models.md Background Papers (multimodal reasoning)	
+2505.19255	VTool-R1: VLMs Learn to Think with Images via Reinforcement Learning on Multimodal Tool Use	Awesome-Efficient-Reasoning-Models.md Background Papers (multimodal reasoning)	
+2505.20241	DreamPRM: Domain-Reweighted Process Reward Model for Multimodal Reasoning	Awesome-Efficient-Reasoning-Models.md Background Papers (multimodal reasoning)	
+2505.17685	FutureSightDrive: Thinking Visually with Spatio-Temporal CoT for Autonomous Driving	Awesome-Efficient-Reasoning-Models.md Background Papers (multimodal reasoning)	
+2505.17609	Integrating Visual Interpretation and Linguistic Reasoning for Math Problem Solving	Awesome-Efficient-Reasoning-Models.md Background Papers (multimodal reasoning)	
+2505.17019	Let Androids Dream: From Visual Elements to Emergent Implications via Contextual Alignment	Awesome-Efficient-Reasoning-Models.md Background Papers (multimodal reasoning)	
+2505.15966	Pixel Reasoner: Incentivizing Pixel-Space Reasoning with Curiosity-Driven Reinforcement Learning	Awesome-Efficient-Reasoning-Models.md Background Papers (multimodal reasoning)	
+2505.16151	Training-Free Reasoning and Reflection in MLLMs	Awesome-Efficient-Reasoning-Models.md Background Papers (multimodal reasoning)	
+2505.16673	R1-ShareVL: Incentivizing Reasoning Capability of Multimodal Large Language Models via Share-GRPO	Awesome-Efficient-Reasoning-Models.md Background Papers (multimodal reasoning)	
+2505.17018	SophiaVL-R1: Reinforcing MLLMs Reasoning with Thinking Reward	Awesome-Efficient-Reasoning-Models.md Background Papers (multimodal reasoning)	
+2505.16192	VLM-R$^3$: Region Recognition, Reasoning, and Refinement for Enhanced Multimodal Chain-of-Thought	Awesome-Efficient-Reasoning-Models.md Background Papers (multimodal reasoning)	
+2505.16579	Bridging the Dynamic Perception Gap: Training-Free Draft Chain-of-Thought for Dynamic Multimodal Spatial Reasoning	Awesome-Efficient-Reasoning-Models.md Background Papers (multimodal reasoning)	
+2505.15879	GRIT: Teaching MLLMs to Think with Images	Awesome-Efficient-Reasoning-Models.md Background Papers (multimodal reasoning)	
+2505.14231	UniVG-R1: Reasoning Guided Universal Visual Grounding with Reinforcement Learning	Awesome-Efficient-Reasoning-Models.md Background Papers (multimodal reasoning)	
+2505.15809	MMaDA: Multimodal Large Diffusion Language Models	Awesome-Efficient-Reasoning-Models.md Background Papers (multimodal reasoning)	
+2505.15510	Visual Thoughts: A Unified Perspective of Understanding Multimodal Chain-of-Thought	Awesome-Efficient-Reasoning-Models.md Background Papers (multimodal reasoning)	
+2505.14677	Visionary-R1: Mitigating Shortcuts in Visual Reasoning with Reinforcement Learning	Awesome-Efficient-Reasoning-Models.md Background Papers (multimodal reasoning)	
+2505.12081	VisionReasoner: Unified Reasoning-Integrated Visual Perception via Reinforcement Learning	Awesome-Efficient-Reasoning-Models.md Background Papers (multimodal reasoning)	
+2505.13427	MM-PRM: Enhancing Multimodal Mathematical Reasoning with Scalable Step-Level Supervision	Awesome-Efficient-Reasoning-Models.md Background Papers (multimodal reasoning)	
+2505.11830	VISTA: Mitigating Semantic Inertia in Video-LLMs via Training-Free Dynamic Chain-of-Thought Routing	Awesome-Efficient-Reasoning-Models.md Background Papers (multimodal reasoning)	
+2505.11409	Visual Planning: Let's Think Only with Images	Awesome-Efficient-Reasoning-Models.md Background Papers (multimodal reasoning)	
+2505.03981	X-Reasoner: Towards Generalizable Reasoning Across Modalities and Domains	Awesome-Efficient-Reasoning-Models.md Background Papers (multimodal reasoning)	
+2505.07263	Skywork-VL Reward: An Effective Reward Model for Multimodal Understanding and Reasoning	Awesome-Efficient-Reasoning-Models.md Background Papers (multimodal reasoning)	
+2505.10557	MathCoder-VL: Bridging Vision and Code for Enhanced Multimodal Mathematical Reasoning	Awesome-Efficient-Reasoning-Models.md Background Papers (multimodal reasoning)	
+2505.08084	Visually Interpretable Subtask Reasoning for Visual Question Answering	Awesome-Efficient-Reasoning-Models.md Background Papers (multimodal reasoning)	
+2505.05464	Bring Reason to Vision: Understanding Perception and Reasoning through Model Merging	Awesome-Efficient-Reasoning-Models.md Background Papers (multimodal reasoning)	
+2504.16656	Skywork R1V2: Multimodal Hybrid Reinforcement Learning for Reasoning	Awesome-Efficient-Reasoning-Models.md Background Papers | Awesome-Efficient-Reasoning-Models.md Background Papers (multimodal reasoning)	
+2505.07062	Seed1.5-VL Technical Report	Awesome-Efficient-Reasoning-Models.md Technical Report	
+2612.35059		Awesome-Efficient-Reasoning-Models.md Efficient Agentic Reasoning	
+2612.18312		Awesome-Efficient-Reasoning-Models.md Efficient Agentic Reasoning	
+2611.05345		Awesome-Efficient-Reasoning-Models.md Efficient Agentic Reasoning	
+2611.03852		Awesome-Efficient-Reasoning-Models.md Efficient Agentic Reasoning	
+2610.27981		Awesome-Efficient-Reasoning-Models.md Efficient Agentic Reasoning	
+2610.18861		Awesome-Efficient-Reasoning-Models.md Efficient Agentic Reasoning	
+2610.16343		Awesome-Efficient-Reasoning-Models.md Efficient Agentic Reasoning	
+2610.12061		Awesome-Efficient-Reasoning-Models.md Efficient Agentic Reasoning	
+2609.38885		Awesome-Efficient-Reasoning-Models.md Efficient Agentic Reasoning	
+2609.32852		Awesome-Efficient-Reasoning-Models.md Efficient Agentic Reasoning	
+2609.30734		Awesome-Efficient-Reasoning-Models.md Efficient Agentic Reasoning	
+2609.29875		Awesome-Efficient-Reasoning-Models.md Efficient Agentic Reasoning	
+2609.27276		Awesome-Efficient-Reasoning-Models.md Efficient Agentic Reasoning	
+2608.22963		Awesome-Efficient-Reasoning-Models.md Efficient Agentic Reasoning	
+2608.13667		Awesome-Efficient-Reasoning-Models.md Efficient Agentic Reasoning	
+2608.07855		Awesome-Efficient-Reasoning-Models.md Efficient Agentic Reasoning	
+2608.03169		Awesome-Efficient-Reasoning-Models.md Efficient Agentic Reasoning	
+2607.25825		Awesome-Efficient-Reasoning-Models.md Efficient Agentic Reasoning	
+2607.10836		Awesome-Efficient-Reasoning-Models.md Efficient Agentic Reasoning	
+2606.29354		Awesome-Efficient-Reasoning-Models.md Efficient Agentic Reasoning	
+2606.02871		Awesome-Efficient-Reasoning-Models.md Efficient Agentic Reasoning	
+2605.31062		Awesome-Efficient-Reasoning-Models.md Efficient Agentic Reasoning	
+2605.22138		Awesome-Efficient-Reasoning-Models.md Efficient Agentic Reasoning	
+2605.09931		Awesome-Efficient-Reasoning-Models.md Efficient Agentic Reasoning	
+2605.05980		Awesome-Efficient-Reasoning-Models.md Efficient Agentic Reasoning	
+2604.26649		Awesome-Efficient-Reasoning-Models.md Efficient Agentic Reasoning	
+2604.08369		Awesome-Efficient-Reasoning-Models.md Efficient Agentic Reasoning	
+2604.05164		Awesome-Efficient-Reasoning-Models.md Efficient Agentic Reasoning	
+2604.02460		Awesome-Efficient-Reasoning-Models.md Efficient Agentic Reasoning	
+2604.02155		Awesome-Efficient-Reasoning-Models.md Efficient Agentic Reasoning	
+2603.12634		Awesome-Efficient-Reasoning-Models.md Efficient Agentic Reasoning	
+2603.07915		Awesome-Efficient-Reasoning-Models.md Efficient Agentic Reasoning	
+2602.22675		Awesome-Efficient-Reasoning-Models.md Efficient Agentic Reasoning	
+2602.22603		Awesome-Efficient-Reasoning-Models.md Efficient Agentic Reasoning	
+2602.19519		Awesome-Efficient-Reasoning-Models.md Efficient Agentic Reasoning	
+2602.16485		Awesome-Efficient-Reasoning-Models.md Efficient Agentic Reasoning	
+2602.12662		Awesome-Efficient-Reasoning-Models.md Efficient Agentic Reasoning	
+2601.22129		Awesome-Efficient-Reasoning-Models.md Efficient Agentic Reasoning	
+2601.14696		Awesome-Efficient-Reasoning-Models.md Efficient Agentic Reasoning	
+2601.14224		Awesome-Efficient-Reasoning-Models.md Efficient Agentic Reasoning	
+2511.15392		Awesome-Efficient-Reasoning-Models.md Efficient Agentic Reasoning	
+2510.26585		Awesome-Efficient-Reasoning-Models.md Efficient Agentic Reasoning	
+2510.24698		Awesome-Efficient-Reasoning-Models.md Efficient Agentic Reasoning	
+2510.00546		Awesome-Efficient-Reasoning-Models.md Efficient Agentic Reasoning	
+2612.33405		Awesome-Efficient-Reasoning-Models.md Analysis	
+2612.13913		Awesome-Efficient-Reasoning-Models.md Analysis	
+2612.02436		Awesome-Efficient-Reasoning-Models.md Analysis	
+2612.01699		Awesome-Efficient-Reasoning-Models.md Analysis	
+2611.21946		Awesome-Efficient-Reasoning-Models.md Analysis	
+2610.34350		Awesome-Efficient-Reasoning-Models.md Analysis	
+2610.23246		Awesome-Efficient-Reasoning-Models.md Analysis	
+2610.14270		Awesome-Efficient-Reasoning-Models.md Analysis	
+2610.10049		Awesome-Efficient-Reasoning-Models.md Analysis	
+2609.38699		Awesome-Efficient-Reasoning-Models.md Analysis	
+2609.28682		Awesome-Efficient-Reasoning-Models.md Analysis	
+2609.03633		Awesome-Efficient-Reasoning-Models.md Analysis	
+2608.03401		Awesome-Efficient-Reasoning-Models.md Analysis	
+2607.28707		Awesome-Efficient-Reasoning-Models.md Analysis	
+2607.11266		Awesome-Efficient-Reasoning-Models.md Analysis	
+2606.13603		Awesome-Efficient-Reasoning-Models.md Analysis	
+2606.02020		Awesome-Efficient-Reasoning-Models.md Analysis	
+2605.30757		Awesome-Efficient-Reasoning-Models.md Analysis	
+2605.27965		Awesome-Efficient-Reasoning-Models.md Analysis	
+2605.07686		Awesome-Efficient-Reasoning-Models.md Analysis	
+2605.07307		Awesome-Efficient-Reasoning-Models.md Analysis	
+2604.22266		Awesome-Efficient-Reasoning-Models.md Analysis	
+2604.17935		Awesome-Efficient-Reasoning-Models.md Analysis	
+2604.01161		Awesome-Efficient-Reasoning-Models.md Analysis	
+2603.05488		Awesome-Efficient-Reasoning-Models.md Analysis	
+2602.02909		Awesome-Efficient-Reasoning-Models.md Analysis	
+2601.21576		Awesome-Efficient-Reasoning-Models.md Analysis	
+2601.03066		Awesome-Efficient-Reasoning-Models.md Analysis	
+2512.12777		Awesome-Efficient-Reasoning-Models.md Analysis	
+2510.24941		Awesome-Efficient-Reasoning-Models.md Analysis	
+2610.03509		Awesome-Efficient-Reasoning-Models.md Safety & Robustness	
+2609.23587		Awesome-Efficient-Reasoning-Models.md Safety & Robustness	
+2609.22228		Awesome-Efficient-Reasoning-Models.md Safety & Robustness	
+2608.01631		Awesome-Efficient-Reasoning-Models.md Safety & Robustness	
+2607.09786		Awesome-Efficient-Reasoning-Models.md Safety & Robustness	
+2606.07968		Awesome-Efficient-Reasoning-Models.md Safety & Robustness	
+2605.13338		Awesome-Efficient-Reasoning-Models.md Safety & Robustness	
+2604.04120		Awesome-Efficient-Reasoning-Models.md Safety & Robustness	
+2604.00770		Awesome-Efficient-Reasoning-Models.md Safety & Robustness	
+2602.14798		Awesome-Efficient-Reasoning-Models.md Safety & Robustness	
+2602.00154		Awesome-Efficient-Reasoning-Models.md Safety & Robustness	
+2601.17566	Sponge Tool Attack: Stealthy Denial-of-Efficiency against Tool-Augmented Agentic Reasoning	Awesome-Efficient-Reasoning-LLMs.md Section VIII: Evaluation and Benchmark | Awesome-Efficient-Reasoning-Models.md Safety & Robustness	
+2601.13112		Awesome-Efficient-Reasoning-Models.md Safety & Robustness	
+2511.10714		Awesome-Efficient-Reasoning-Models.md Safety & Robustness	
+2612.35831		Awesome-Efficient-Reasoning-Models.md Metric	
+2611.30130		Awesome-Efficient-Reasoning-Models.md Metric	
+2611.27100		Awesome-Efficient-Reasoning-Models.md Metric	
+2610.14389		Awesome-Efficient-Reasoning-Models.md Metric	
+2609.27166		Awesome-Efficient-Reasoning-Models.md Metric	
+2606.07157		Awesome-Efficient-Reasoning-Models.md Metric	
+2603.23971		Awesome-Efficient-Reasoning-Models.md Metric	
+2603.07078		Awesome-Efficient-Reasoning-Models.md Metric	
+2602.13517		Awesome-Efficient-Reasoning-Models.md Metric	
+2602.09805		Awesome-Efficient-Reasoning-Models.md Metric	
+2510.04265	Don't Pass@k: A Bayesian Framework for Large Language Model Evaluation	Awesome-Efficient-Reasoning-LLMs.md Section VIII: Evaluation and Benchmark | Awesome-Efficient-Reasoning-Models.md Metric	
+2510.10977	Revisiting Model Interpolation for Efficient Reasoning	Awesome-Efficient-Reasoning-LLMs.md Section VIII: Evaluation and Benchmark | Awesome-Efficient-Reasoning-Models.md Metric	
+2412.21187	Do NOT Think That Much for 2+3=? On the Overthinking of o1-Like LLMs	Awesome-Efficient-Reasoning-Models.md Benchmarks and Datasets | Awesome-Efficient-Reasoning-Models.md Metric	L1016
+2408.04667	Non-Determinism of "Deterministic" LLM Settings	Awesome-Efficient-Reasoning-Models.md Metric	
+2502.08235	The Danger of Overthinking: Examining the Reasoning-Action Dilemma in Agentic Tasks	Awesome-Efficient-Reasoning-LLMs.md Section VIII: Evaluation and Benchmark | Awesome-Efficient-Reasoning-Models.md Benchmarks and Datasets | Awesome-Efficient-Reasoning-Models.md Metric	L7021
+2107.03374	Evaluating Large Language Models Trained on Code	Awesome-Efficient-Reasoning-Models.md Metric	
+2406.12045	$\tau$-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains	Awesome-Efficient-Reasoning-Models.md Metric | citation 2608.20370	L6012
+2412.13147	Are Your LLMs Capable of Stable Reasoning?	Awesome-Efficient-Reasoning-Models.md Metric	
+2505.18675	ReasonMap: Towards Fine-Grained Visual Reasoning from Transit Maps	Awesome-Efficient-Reasoning-Models.md Benchmarks and Datasets	
+2612.09347		Awesome-Efficient-Reasoning-Models.md Benchmarks and Datasets	
+2611.22778		Awesome-Efficient-Reasoning-Models.md Benchmarks and Datasets	
+2611.06095		Awesome-Efficient-Reasoning-Models.md Benchmarks and Datasets	
+2610.25768		Awesome-Efficient-Reasoning-Models.md Benchmarks and Datasets	
+2608.16033		Awesome-Efficient-Reasoning-Models.md Benchmarks and Datasets	
+2608.13221		Awesome-Efficient-Reasoning-Models.md Benchmarks and Datasets	
+2608.12150		Awesome-Efficient-Reasoning-Models.md Benchmarks and Datasets	
+2608.07968		Awesome-Efficient-Reasoning-Models.md Benchmarks and Datasets	
+2606.02835		Awesome-Efficient-Reasoning-Models.md Benchmarks and Datasets	
+2605.28398		Awesome-Efficient-Reasoning-Models.md Benchmarks and Datasets	
+2605.13414		Awesome-Efficient-Reasoning-Models.md Benchmarks and Datasets	
+2604.10739		Awesome-Efficient-Reasoning-Models.md Benchmarks and Datasets	L1041
+2602.14444		Awesome-Efficient-Reasoning-Models.md Benchmarks and Datasets	
+2602.02676		Awesome-Efficient-Reasoning-Models.md Benchmarks and Datasets	
+2601.11038		Awesome-Efficient-Reasoning-Models.md Benchmarks and Datasets	
+2601.03550		Awesome-Efficient-Reasoning-Models.md Benchmarks and Datasets	
+2512.19585		Awesome-Efficient-Reasoning-Models.md Benchmarks and Datasets	
+2512.12008		Awesome-Efficient-Reasoning-Models.md Benchmarks and Datasets	
+2511.10201		Awesome-Efficient-Reasoning-Models.md Benchmarks and Datasets	
+2511.05722		Awesome-Efficient-Reasoning-Models.md Benchmarks and Datasets	
+2505.14404	ViC-Bench: Benchmarking Visual-Interleaved Chain-of-Thought Capability in MLLMs with Free-Style Intermediate State Representations	Awesome-Efficient-Reasoning-Models.md Benchmarks and Datasets	
+2505.13444	ChartMuseum: Testing Visual Reasoning Capabilities of Large Vision-Language Models	Awesome-Efficient-Reasoning-Models.md Benchmarks and Datasets	
+2505.10937	Reasoning with OmniThought: A Large CoT Dataset with Verbosity and Cognitive Difficulty Annotations	Awesome-Efficient-Reasoning-Models.md Benchmarks and Datasets	
+2505.10292	StoryReasoning Dataset: Using Chain-of-Thought for Scene Understanding and Grounded Story Generation	Awesome-Efficient-Reasoning-Models.md Benchmarks and Datasets	
+2504.18589	Benchmarking Multimodal Mathematical Reasoning with Explicit Visual Dependency	Awesome-Efficient-Reasoning-Models.md Benchmarks and Datasets	
+2504.19093	CipherBank: Exploring the Boundary of LLM Reasoning Capabilities through Cryptography Challenges	Awesome-Efficient-Reasoning-Models.md Benchmarks and Datasets	
+2504.15279	VisuLogic: A Benchmark for Evaluating Visual Reasoning in Multi-modal Large Language Models	Awesome-Efficient-Reasoning-Models.md Benchmarks and Datasets	
+2504.15362	LongPerceptualThoughts: Distilling System-2 Reasoning for System-1 Perception	Awesome-Efficient-Reasoning-Models.md Benchmarks and Datasets	
+2504.13367	THOUGHTTERMINATOR: Benchmarking, Calibrating, and Mitigating Overthinking in Reasoning Models	Awesome-Efficient-Reasoning-LLMs.md Section IV: Dynamic Reasoning Paradigm during Inference | Awesome-Efficient-Reasoning-Models.md Benchmarks and Datasets	
+2502.12521	Inference-Time Computations for LLM Reasoning and Planning: A Benchmark and Insights	Awesome-Efficient-Reasoning-LLMs.md Section VIII: Evaluation and Benchmark | Awesome-Efficient-Reasoning-Models.md Benchmarks and Datasets	
+2502.07191	Bag of Tricks for Inference-time Computation of LLM Reasoning	Awesome-Efficient-Reasoning-Models.md Benchmarks and Datasets	
+2502.06703	Can 1B LLM Surpass 405B LLM? Rethinking Compute-Optimal Test-Time Scaling	Awesome-Efficient-Reasoning-LLMs.md Section VIII: Evaluation and Benchmark | Awesome-Efficient-Reasoning-Models.md Benchmarks and Datasets	
+2503.15793	DNR Bench: Benchmarking Over-Reasoning in Reasoning LLMs	Awesome-Efficient-Reasoning-Models.md Benchmarks and Datasets	
+2504.10368	Exploring the System 1 Thinking Capability of Large Reasoning Models	Awesome-Efficient-Reasoning-LLMs.md Section VIII: Evaluation and Benchmark | Awesome-Efficient-Reasoning-Models.md Benchmarks and Datasets	
+2504.07956	VCR-Bench: A Comprehensive Evaluation Framework for Video Chain-of-Thought Reasoning	Awesome-Efficient-Reasoning-Models.md Benchmarks and Datasets	
+2506.13585		Awesome-Efficient-Reasoning-Models.md Background Papers	
+2506.09967		Awesome-Efficient-Reasoning-Models.md Background Papers	
+2505.16400	AceReason-Nemotron: Advancing Math and Code Reasoning through Reinforcement Learning	Awesome-Efficient-Reasoning-Models.md Background Papers	
+2505.13529	BARREL: Boundary-Aware Reasoning for Factual and Reliable LRMs	Awesome-Efficient-Reasoning-Models.md Background Papers	
+2505.15034	RL Tango: Reinforcing Generator and Verifier Together for Language Reasoning	Awesome-Efficient-Reasoning-Models.md Background Papers	
+2505.14999	Learning to Rank Chain-of-Thought: Using a Small Model	Awesome-Efficient-Reasoning-Models.md Background Papers	
+2505.13718	Warm Up Before You Train: Unlocking General Reasoning in Resource-Constrained Settings	Awesome-Efficient-Reasoning-Models.md Background Papers	
+2505.14489	Reasoning Models Better Express Their Confidence	Awesome-Efficient-Reasoning-Models.md Background Papers	
+2505.14684	Mind the Gap: Bridging Thought Leap for Improved Chain-of-Thought Tuning	Awesome-Efficient-Reasoning-Models.md Background Papers	
+2505.12996	ExTrans: Multilingual Deep Reasoning Translation via Exemplar-Enhanced Reinforcement Learning	Awesome-Efficient-Reasoning-Models.md Background Papers	
+2505.13307	RBF++: Quantifying and Optimizing Reasoning Boundaries across Measurable and Unmeasurable Capabilities for Chain-of-Thought Reasoning	Awesome-Efficient-Reasoning-Models.md Background Papers	
+2505.03335	Absolute Zero: Reinforced Self-play Reasoning with Zero Data	Awesome-Efficient-Reasoning-Models.md Background Papers	
+2505.07787	Learning from Peers in Reasoning Models	Awesome-Efficient-Reasoning-Models.md Background Papers	
+2505.10554	Beyond 'Aha!': Toward Systematic Meta-Abilities Alignment in Large Reasoning Models	Awesome-Efficient-Reasoning-Models.md Background Papers	
+2505.08617	OpenThinkIMG: Learning to Think with Images via Visual Tool Reinforcement Learning	Awesome-Efficient-Reasoning-Models.md Background Papers	
+2505.10185	The CoT Encyclopedia: Analyzing, Predicting, and Controlling how a Reasoning Model will Think	Awesome-Efficient-Reasoning-Models.md Background Papers	
+2505.10446	Reinforcing the Diffusion Chain of Lateral Thought with Diffusion Language Models	Awesome-Efficient-Reasoning-Models.md Background Papers	
+2505.10320	J1: Incentivizing Thinking in LLM-as-a-Judge via Reinforcement Learning	Awesome-Efficient-Reasoning-Models.md Background Papers	
+2505.07291	INTELLECT-2: A Reasoning Model Trained Through Globally Decentralized Reinforcement Learning	Awesome-Efficient-Reasoning-Models.md Background Papers	
+2505.08311	AM-Thinking-v1: Advancing the Frontier of Reasoning at 32B Scale	Awesome-Efficient-Reasoning-Models.md Background Papers	
+2505.04955	Chain-of-Thought Tokens are Computer Program Variables	Awesome-Efficient-Reasoning-Models.md Background Papers	
+2505.07608	MiMo: Unlocking the Reasoning Potential of Language Model -- From Pretraining to Posttraining	Awesome-Efficient-Reasoning-Models.md Background Papers	
+2505.00875	Thoughts without Thinking: Reconsidering the Explanatory Value of Chain-of-Thought Reasoning in LLMs through Agentic Pipelines	Awesome-Efficient-Reasoning-Models.md Background Papers	
+2505.00127	Between Underthinking and Overthinking: An Empirical Study of Reasoning Length and correctness in LLMs	Awesome-Efficient-Reasoning-Models.md Background Papers	
+2504.21776	WebThinker: Empowering Large Reasoning Models with Deep Research Capability	Awesome-Efficient-Reasoning-Models.md Background Papers	
+2504.20708	Beyond the Last Answer: Your Reasoning Trace Uncovers More than You Think	Awesome-Efficient-Reasoning-Models.md Background Papers	
+2504.20571	Reinforcement Learning for Reasoning in Large Language Models with One Training Example	Awesome-Efficient-Reasoning-Models.md Background Papers	
+2504.13837	Does Reinforcement Learning Really Incentivize Reasoning Capacity in LLMs Beyond the Base Model?	Awesome-Efficient-Reasoning-Models.md Background Papers	
+2201.11903	Chain-of-Thought Prompting Elicits Reasoning in Large Language Models	Awesome-Efficient-Reasoning-Models.md Background Papers	L1002
+2305.10601	Tree of Thoughts: Deliberate Problem Solving with Large Language Models	Awesome-Efficient-Reasoning-Models.md Background Papers	L1006
+2308.09687	Graph of Thoughts: Solving Elaborate Problems with Large Language Models	Awesome-Efficient-Reasoning-Models.md Background Papers	L1009
+2203.11171	Self-Consistency Improves Chain of Thought Reasoning in Language Models	Awesome-Efficient-Reasoning-Models.md Background Papers	L1003
+2211.12588	Program of Thoughts Prompting: Disentangling Computation from Reasoning for Numerical Reasoning Tasks	Awesome-Efficient-Reasoning-Models.md Background Papers	
+2305.10276	Chain-of-Symbol Prompting Elicits Planning in Large Langauge Models	Awesome-Efficient-Reasoning-Models.md Background Papers	
+2611.00166		Awesome-Efficient-Reasoning-Models.md Survey	
+2609.25463		Awesome-Efficient-Reasoning-Models.md Survey	
+2608.26442		Awesome-Efficient-Reasoning-Models.md Survey	
+2511.10788		Awesome-Efficient-Reasoning-Models.md Survey	
+2503.10814	Thinking Machines: A Survey of LLM based Reasoning Strategies	Awesome-Efficient-Reasoning-Models.md Survey	
+2502.17419	From System 1 to System 2: A Survey of Reasoning Large Language Models	Awesome-Efficient-Reasoning-Models.md Survey	
+2504.16891	AIMO-2 Winning Solution: Building State-of-the-Art Mathematical Reasoning Models with OpenMathReasoning dataset	Awesome-Efficient-Reasoning-Models.md Competition	
+2503.16419	Stop Overthinking: A Survey on Efficient Reasoning for Large Language Models	Awesome-Efficient-Reasoning-LLMs.md Awesome-Efficient-Reasoning-LLMs | Awesome-Efficient-Reasoning-LLMs.md Citation | Awesome-Efficient-Reasoning-LLMs.md 📢 News | seed	L1024
+2502.03373	Demystifying Long Chain-of-Thought Reasoning in LLMs	Awesome-Efficient-Reasoning-LLMs.md Section I:  RL with Length Reward Design	
+2501.12570	O1-Pruner: Length-Harmonizing Fine-Tuning for O1-Like Reasoning Pruning	Awesome-Efficient-Reasoning-LLMs.md Section I:  RL with Length Reward Design	
+2501.12599	Kimi k1.5: Scaling Reinforcement Learning with LLMs	Awesome-Efficient-Reasoning-LLMs.md Section I:  RL with Length Reward Design	L1017
+2502.04463	Training Language Models to Reason Efficiently	Awesome-Efficient-Reasoning-LLMs.md Section I:  RL with Length Reward Design	
+2503.04697	L1: Controlling How Long A Reasoning Model Thinks With Reinforcement Learning	Awesome-Efficient-Reasoning-LLMs.md Section I:  RL with Length Reward Design	
+2503.04472	DAST: Difficulty-Adaptive Slow-Thinking for Large Reasoning Models	Awesome-Efficient-Reasoning-LLMs.md Section I:  RL with Length Reward Design	
+2503.07572	Optimizing Test-Time Compute via Meta Reinforcement Fine-Tuning	Awesome-Efficient-Reasoning-LLMs.md Section I:  RL with Length Reward Design	
+2504.00424	Hawkeye:Efficient Reasoning with Model Collaboration	Awesome-Efficient-Reasoning-LLMs.md Section I:  RL with Length Reward Design	
+2504.01296	ThinkPrune: Pruning Long Chain-of-Thought of LLMs via Reinforcement Learning	Awesome-Efficient-Reasoning-LLMs.md Section I:  RL with Length Reward Design	
+2504.03234	Think When You Need: Self-Adaptive Chain-of-Thought Learning	Awesome-Efficient-Reasoning-LLMs.md Section I:  RL with Length Reward Design	
+2504.05185	Concise Reasoning via Reinforcement Learning	Awesome-Efficient-Reasoning-LLMs.md Section I:  RL with Length Reward Design	
+2505.11827	Not All Thoughts are Generated Equal: Efficient LLM Reasoning via Multi-Turn Reinforcement Learning	Awesome-Efficient-Reasoning-LLMs.md Section I:  RL with Length Reward Design	
+2505.17250	ConciseRL: Conciseness-Guided Reinforcement Learning for Efficient Reasoning Models	Awesome-Efficient-Reasoning-LLMs.md Section I:  RL with Length Reward Design	
+2505.05315	Scalable Chain of Thoughts via Elastic Reasoning	Awesome-Efficient-Reasoning-LLMs.md Section I:  RL with Length Reward Design	
+2505.07686	S-GRPO: Early Exit via Reinforcement Learning in Reasoning Models	Awesome-Efficient-Reasoning-LLMs.md Section I:  RL with Length Reward Design	
+2505.11274	SelfBudgeter: Adaptive Token Allocation for Efficient LLM Reasoning	Awesome-Efficient-Reasoning-LLMs.md Section I:  RL with Length Reward Design	
+2505.07961	Making Small Language Models Efficient Reasoners: Intervention, Supervision, Reinforcement	Awesome-Efficient-Reasoning-LLMs.md Section I:  RL with Length Reward Design	
+2505.12284	Shorten After You're Right: Lazy Length Penalties for Reasoning RL	Awesome-Efficient-Reasoning-LLMs.md Section I:  RL with Length Reward Design	
+2505.13438	Optimizing Anytime Reasoning via Budget Relative Policy Optimization	Awesome-Efficient-Reasoning-LLMs.md Section I:  RL with Length Reward Design	
+2505.15612	Learn to Reason Efficiently with Adaptive Length-based Reward Shaping	Awesome-Efficient-Reasoning-LLMs.md Section I:  RL with Length Reward Design	
+2505.16315	Incentivizing Dual Process Thinking for Efficient Large Language Model Reasoning	Awesome-Efficient-Reasoning-LLMs.md Section I:  RL with Length Reward Design	
+2505.19187	LIMOPro: Reasoning Refinement for Efficient and Effective Test-time Scaling	Awesome-Efficient-Reasoning-LLMs.md Section I:  RL with Length Reward Design	
+2505.21178	Walk Before You Run! Concise LLM Reasoning via Reinforcement Learning	Awesome-Efficient-Reasoning-LLMs.md Section I:  RL with Length Reward Design	
+2505.18086	Stable Reinforcement Learning for Efficient Reasoning	Awesome-Efficient-Reasoning-LLMs.md Section I:  RL with Length Reward Design	
+2505.21765	Don't Think Longer, Think Wisely: Optimizing Thinking Dynamics for Large Reasoning Models	Awesome-Efficient-Reasoning-LLMs.md Section I:  RL with Length Reward Design	
+2505.13379	Thinkless: LLM Learns When to Think	Awesome-Efficient-Reasoning-LLMs.md Section I:  RL with Length Reward Design	
+2505.14631	Think Only When You Need with Large Hybrid-Reasoning Models	Awesome-Efficient-Reasoning-LLMs.md Section I:  RL with Length Reward Design	
+2505.15400	When to Continue Thinking: Adaptive Thinking Mode Switching for Efficient Reasoning	Awesome-Efficient-Reasoning-LLMs.md Section I:  RL with Length Reward Design	
+2505.11896	AdaCoT: Pareto-Optimal Adaptive Chain-of-Thought Triggering via Reinforcement Learning	Awesome-Efficient-Reasoning-LLMs.md Section I:  RL with Length Reward Design	
+2505.10832	Learning When to Think: Shaping Adaptive Reasoning in R1-Style Models via Multi-Stage RL	Awesome-Efficient-Reasoning-LLMs.md Section I:  RL with Length Reward Design	
+2505.13417	AdaptThink: Reasoning Models Can Learn When to Think	Awesome-Efficient-Reasoning-LLMs.md Section I:  RL with Length Reward Design	
+2506.08125		Awesome-Efficient-Reasoning-LLMs.md Section I:  RL with Length Reward Design	
+2506.07104		Awesome-Efficient-Reasoning-LLMs.md Section I:  RL with Length Reward Design	
+2506.05256	Just Enough Thinking: Efficient Reasoning with Adaptive Length Penalties Reinforcement Learning	Awesome-Efficient-Reasoning-LLMs.md Section I:  RL with Length Reward Design	
+2506.10446		Awesome-Efficient-Reasoning-LLMs.md Section I:  RL with Length Reward Design	
+2506.14755		Awesome-Efficient-Reasoning-LLMs.md Section I:  RL with Length Reward Design	
+2506.18237		Awesome-Efficient-Reasoning-LLMs.md Section I:  RL with Length Reward Design	
+2506.20160		Awesome-Efficient-Reasoning-LLMs.md Section I:  RL with Length Reward Design	
+2506.23840		Awesome-Efficient-Reasoning-LLMs.md Section I:  RL with Length Reward Design	
+2507.04348		Awesome-Efficient-Reasoning-LLMs.md Section I:  RL with Length Reward Design	
+2508.02178		Awesome-Efficient-Reasoning-LLMs.md Section I:  RL with Length Reward Design	
+2508.08940		Awesome-Efficient-Reasoning-LLMs.md Section I:  RL with Length Reward Design	
+2508.09726		Awesome-Efficient-Reasoning-LLMs.md Section I:  RL with Length Reward Design	
+2508.10026		Awesome-Efficient-Reasoning-LLMs.md Section I:  RL with Length Reward Design	
+2508.10293		Awesome-Efficient-Reasoning-LLMs.md Section I:  RL with Length Reward Design	
+2508.11582		Awesome-Efficient-Reasoning-LLMs.md Section I:  RL with Length Reward Design	
+2510.03805		Awesome-Efficient-Reasoning-LLMs.md Section I:  RL with Length Reward Design	
+2602.20945		Awesome-Efficient-Reasoning-LLMs.md Section I:  RL with Length Reward Design	
+2602.12526		Awesome-Efficient-Reasoning-LLMs.md Section I:  RL with Length Reward Design	
+2412.21006	Verbosity-Aware Rationale Reduction: Effective Reduction of Redundant Rationale via Principled Criteria	Awesome-Efficient-Reasoning-LLMs.md Section II: SFT with Variable-Length CoT Data	
+2504.00810	Z1: Efficient Test-time Scaling with Code	Awesome-Efficient-Reasoning-LLMs.md Section II: SFT with Variable-Length CoT Data	
+2504.21659	Ada-R1: Hybrid-CoT via Bi-Level Adaptive Reasoning Optimization	Awesome-Efficient-Reasoning-LLMs.md Section II: SFT with Variable-Length CoT Data	
+2505.22662	AutoL2S: Auto Long-Short Reasoning for Efficient Large Language Models	Awesome-Efficient-Reasoning-LLMs.md Section II: SFT with Variable-Length CoT Data	
+2506.14794		Awesome-Efficient-Reasoning-LLMs.md Section II: SFT with Variable-Length CoT Data	
+2505.17827	Not All Tokens Are What You Need In Thinking	Awesome-Efficient-Reasoning-LLMs.md Section II: SFT with Variable-Length CoT Data	
+2505.24550	A*-Thought: Efficient Reasoning via Bidirectional Compression for Low-Resource Settings	Awesome-Efficient-Reasoning-LLMs.md Section II: SFT with Variable-Length CoT Data	
+2505.04881	ConCISE: Confidence-guided Compression in Step-by-step Efficient Reasoning	Awesome-Efficient-Reasoning-LLMs.md Section II: SFT with Variable-Length CoT Data	
+2506.02678	TL;DR: Too Long, Do Re-weighting for Efficient LLM Reasoning Compression	Awesome-Efficient-Reasoning-LLMs.md Section II: SFT with Variable-Length CoT Data	
+2506.09853		Awesome-Efficient-Reasoning-LLMs.md Section II: SFT with Variable-Length CoT Data	
+2506.10822		Awesome-Efficient-Reasoning-LLMs.md Section II: SFT with Variable-Length CoT Data	
+2508.03346		Awesome-Efficient-Reasoning-LLMs.md Section II: SFT with Variable-Length CoT Data	
+2508.05988		Awesome-Efficient-Reasoning-LLMs.md Section II: SFT with Variable-Length CoT Data	
+2412.06769	Training Large Language Models to Reason in a Continuous Latent Space	Awesome-Efficient-Reasoning-LLMs.md Section III: Compressing Reasoning Steps into Fewer Latent Representat	
+2412.13171	Compressed Chain of Thought: Efficient Reasoning Through Dense Representations	Awesome-Efficient-Reasoning-LLMs.md Section III: Compressing Reasoning Steps into Fewer Latent Representat	
+2501.19201	Efficient Reasoning with Hidden Thinking	Awesome-Efficient-Reasoning-LLMs.md Section III: Compressing Reasoning Steps into Fewer Latent Representat	
+2502.12134	SoftCoT: Soft Chain-of-Thought for Efficient Reasoning with LLMs	Awesome-Efficient-Reasoning-LLMs.md Section III: Compressing Reasoning Steps into Fewer Latent Representat	
+2502.03275	Token Assorted: Mixing Latent and Text Tokens for Improved Language Model Reasoning	Awesome-Efficient-Reasoning-LLMs.md Section III: Compressing Reasoning Steps into Fewer Latent Representat	
+2502.17416	Reasoning with Latent Thoughts: On the Power of Looped Transformers	Awesome-Efficient-Reasoning-LLMs.md Section III: Compressing Reasoning Steps into Fewer Latent Representat	
+2502.21074	CODI: Compressing Chain-of-Thought into Continuous Space via Self-Distillation	Awesome-Efficient-Reasoning-LLMs.md Section III: Compressing Reasoning Steps into Fewer Latent Representat	
+2502.10835	Back Attention: Understanding and Enhancing Multi-Hop Reasoning in Large Language Models	Awesome-Efficient-Reasoning-LLMs.md Section III: Compressing Reasoning Steps into Fewer Latent Representat	
+2504.07986	SEAL: Steerable Reasoning Calibration of Large Language Models for Free	Awesome-Efficient-Reasoning-LLMs.md Section III: Compressing Reasoning Steps into Fewer Latent Representat	
+2505.16552	Think Silently, Think Fast: Dynamic Latent Compression of LLM Reasoning Chains	Awesome-Efficient-Reasoning-LLMs.md Section III: Compressing Reasoning Steps into Fewer Latent Representat	
+2506.07240		Awesome-Efficient-Reasoning-LLMs.md Section III: Compressing Reasoning Steps into Fewer Latent Representat	
+2507.03704		Awesome-Efficient-Reasoning-LLMs.md Section III: Compressing Reasoning Steps into Fewer Latent Representat	
+2412.20993	Efficiently Scaling LLM Reasoning with Certaindex	Awesome-Efficient-Reasoning-LLMs.md Section IV: Dynamic Reasoning Paradigm during Inference	L1015
+2502.07266	When More is Less: Understanding Chain-of-Thought Length in LLMs	Awesome-Efficient-Reasoning-LLMs.md Section IV: Dynamic Reasoning Paradigm during Inference	
+2501.19324	Reward-Guided Speculative Decoding for Efficient LLM Reasoning	Awesome-Efficient-Reasoning-LLMs.md Section IV: Dynamic Reasoning Paradigm during Inference	
+2410.20290	Fast Best-of-N Decoding via Speculative Rejection	Awesome-Efficient-Reasoning-LLMs.md Section IV: Dynamic Reasoning Paradigm during Inference	
+2502.11476	FastMCTS: A Simple Sampling Strategy for Data Synthesis	Awesome-Efficient-Reasoning-LLMs.md Section IV: Dynamic Reasoning Paradigm during Inference	
+2502.16235	Dynamic Parallel Tree Search for Efficient LLM Reasoning	Awesome-Efficient-Reasoning-LLMs.md Section IV: Dynamic Reasoning Paradigm during Inference	L3046
+2503.01422	Sampling-Efficient Test-Time Scaling: Self-Estimating the Best-of-N Sampling in Early Decoding	Awesome-Efficient-Reasoning-LLMs.md Section IV: Dynamic Reasoning Paradigm during Inference	L1021
+2502.15589	LightThinker: Thinking Step-by-Step Compression	Awesome-Efficient-Reasoning-LLMs.md Section IV: Dynamic Reasoning Paradigm during Inference	
+2503.06692	InftyThink: Breaking the Length Limits of Long-Context Reasoning in Large Language Models	Awesome-Efficient-Reasoning-LLMs.md Section IV: Dynamic Reasoning Paradigm during Inference	
+2504.07891	SpecReason: Fast and Accurate Inference-Time Compute via Speculative Reasoning	Awesome-Efficient-Reasoning-LLMs.md Section IV: Dynamic Reasoning Paradigm during Inference | Awesome-LLM-Serving.md Speculative Decoding	
+2502.13943	AdaptiveStep: Automatically Dividing Reasoning Step through Model Confidence	Awesome-Efficient-Reasoning-LLMs.md Section IV: Dynamic Reasoning Paradigm during Inference	
+2504.12329	Speculative Thinking: Enhancing Small-Model Reasoning with Large Model Guidance at Inference Time	Awesome-Efficient-Reasoning-LLMs.md Section IV: Dynamic Reasoning Paradigm during Inference	
+2504.19095	Efficient Reasoning for LLMs through Speculative Chain-of-Thought	Awesome-Efficient-Reasoning-LLMs.md Section IV: Dynamic Reasoning Paradigm during Inference	
+2501.17974	Think Smarter not Harder: Adaptive Reasoning with Inference Aware Optimization	Awesome-Efficient-Reasoning-LLMs.md Section IV: Dynamic Reasoning Paradigm during Inference	
+2408.17017	Reasoning Aware Self-Consistency: Leveraging Reasoning Paths for Efficient LLM Sampling	Awesome-Efficient-Reasoning-LLMs.md Section IV: Dynamic Reasoning Paradigm during Inference	L7023
+2401.10480	Escape Sky-high Cost: Early-stopping Self-Consistency for Multi-step Reasoning	Awesome-Efficient-Reasoning-LLMs.md Section IV: Dynamic Reasoning Paradigm during Inference	L7020
+2502.06233	Confidence Improves Self-Consistency in LLMs	Awesome-Efficient-Reasoning-LLMs.md Section IV: Dynamic Reasoning Paradigm during Inference	
+2408.13457	Make Every Penny Count: Difficulty-Adaptive Self-Consistency for Cost-Efficient Reasoning	Awesome-Efficient-Reasoning-LLMs.md Section IV: Dynamic Reasoning Paradigm during Inference	L7024
+2409.01281	Path-Consistency with Prefix Enhancement for Efficient Inference in LLMs	Awesome-Efficient-Reasoning-LLMs.md Section IV: Dynamic Reasoning Paradigm during Inference	
+2502.00511	Bridging Internal Probability and Self-Consistency for Effective and Efficient LLM Reasoning	Awesome-Efficient-Reasoning-LLMs.md Section IV: Dynamic Reasoning Paradigm during Inference	
+2504.14047	Rethinking Inference-Time Scaling: Efficiency Limits and Linguistic Signals	Awesome-Efficient-Reasoning-LLMs.md Section IV: Dynamic Reasoning Paradigm during Inference	
+2504.09858	Reasoning Models Can Be Effective Without Thinking	Awesome-Efficient-Reasoning-LLMs.md Section IV: Dynamic Reasoning Paradigm during Inference	
+2504.04383	Retro-Search: Exploring Untaken Paths for Deeper and Efficient Reasoning	Awesome-Efficient-Reasoning-LLMs.md Section IV: Dynamic Reasoning Paradigm during Inference	
+2504.13171	Sleep-time Compute: Beyond Inference Scaling at Test-time	Awesome-Efficient-Reasoning-LLMs.md Section IV: Dynamic Reasoning Paradigm during Inference	
+2504.15895	Dynamic Early Exit in Reasoning Models	Awesome-Efficient-Reasoning-LLMs.md Section IV: Dynamic Reasoning Paradigm during Inference	
+2508.17627		Awesome-Efficient-Reasoning-LLMs.md Section IV: Dynamic Reasoning Paradigm during Inference	
+2505.24863	AlphaOne: Reasoning Models Thinking Slow and Fast at Test Time	Awesome-Efficient-Reasoning-LLMs.md Section IV: Dynamic Reasoning Paradigm during Inference	
+2505.04842	Putting the Value Back in RL: Better Test-Time Scaling by Unifying LLM Reasoners With Verifiers	Awesome-Efficient-Reasoning-LLMs.md Section IV: Dynamic Reasoning Paradigm during Inference	
+2505.20325	Guided by Gut: Efficient Test-Time Scaling with Reinforced Intrinsic Confidence	Awesome-Efficient-Reasoning-LLMs.md Section IV: Dynamic Reasoning Paradigm during Inference	
+2505.12992	Fractured Chain-of-Thought Reasoning	Awesome-Efficient-Reasoning-LLMs.md Section IV: Dynamic Reasoning Paradigm during Inference	
+2505.17373	Value-Guided Search for Efficient Chain-of-Thought Reasoning	Awesome-Efficient-Reasoning-LLMs.md Section IV: Dynamic Reasoning Paradigm during Inference	
+2505.17813	Don't Overthink it. Preferring Shorter Thinking Chains for Improved LLM Reasoning	Awesome-Efficient-Reasoning-LLMs.md Section IV: Dynamic Reasoning Paradigm during Inference	L1027
+2505.18149	First Finish Search: Efficient Test-Time Scaling in Large Language Models	Awesome-Efficient-Reasoning-LLMs.md Section IV: Dynamic Reasoning Paradigm during Inference	L1028
+2505.02865	Accelerating Large Language Model Reasoning via Speculative Search	Awesome-Efficient-Reasoning-LLMs.md Section IV: Dynamic Reasoning Paradigm during Inference	
+2505.13949	FlashThink: An Early Exit Method For Efficient Reasoning	Awesome-Efficient-Reasoning-LLMs.md Section IV: Dynamic Reasoning Paradigm during Inference	
+2505.13866	Reasoning Path Compression: Compressing Generation Trajectories for Efficient LLM Reasoning	Awesome-Efficient-Reasoning-LLMs.md Section IV: Dynamic Reasoning Paradigm during Inference	
+2505.08392	Adaptive GoGI-Skip: Coupling Goal-Gradient Importance with Dynamic Uncertainty for Efficient Reasoning	Awesome-Efficient-Reasoning-LLMs.md Section IV: Dynamic Reasoning Paradigm during Inference	
+2505.15684	ThinkLess: A Training-Free Inference-Efficient Method for Reducing Reasoning Redundancy	Awesome-Efficient-Reasoning-LLMs.md Section IV: Dynamic Reasoning Paradigm during Inference	
+2505.16122	Plan and Budget: Effective and Efficient Test-Time Scaling on Reasoning Large Language Models	Awesome-Efficient-Reasoning-LLMs.md Section IV: Dynamic Reasoning Paradigm during Inference	
+2505.17155	TrimR: Verifier-based Training-Free Thinking Compression for Efficient Test-Time Scaling	Awesome-Efficient-Reasoning-LLMs.md Section IV: Dynamic Reasoning Paradigm during Inference	
+2505.22017	The Price of a Second Thought: On the Evaluation of Reasoning Efficiency in Large Language Models	Awesome-Efficient-Reasoning-LLMs.md Section IV: Dynamic Reasoning Paradigm during Inference	
+2505.19640	Interleaved Reasoning for Large Language Models via Reinforcement Learning	Awesome-Efficient-Reasoning-LLMs.md Section IV: Dynamic Reasoning Paradigm during Inference	
+2506.15707		Awesome-Efficient-Reasoning-LLMs.md Section IV: Dynamic Reasoning Paradigm during Inference	
+2506.15733		Awesome-Efficient-Reasoning-LLMs.md Section IV: Dynamic Reasoning Paradigm during Inference	
+2506.22716		Awesome-Efficient-Reasoning-LLMs.md Section IV: Dynamic Reasoning Paradigm during Inference	
+2506.04708	Accelerated Test-Time Scaling with Model-Free Speculative Sampling	Awesome-Efficient-Reasoning-LLMs.md Section IV: Dynamic Reasoning Paradigm during Inference	
+2506.02536	Answer Convergence as a Signal for Early Stopping in Reasoning	Awesome-Efficient-Reasoning-LLMs.md Section IV: Dynamic Reasoning Paradigm during Inference	L6006
+2506.11578		Awesome-Efficient-Reasoning-LLMs.md Section IV: Dynamic Reasoning Paradigm during Inference	
+2506.08343		Awesome-Efficient-Reasoning-LLMs.md Section IV: Dynamic Reasoning Paradigm during Inference	
+2506.12353		Awesome-Efficient-Reasoning-LLMs.md Section IV: Dynamic Reasoning Paradigm during Inference	
+2506.13752		Awesome-Efficient-Reasoning-LLMs.md Section IV: Dynamic Reasoning Paradigm during Inference	
+2506.15647		Awesome-Efficient-Reasoning-LLMs.md Section IV: Dynamic Reasoning Paradigm during Inference	
+2507.04742		Awesome-Efficient-Reasoning-LLMs.md Section IV: Dynamic Reasoning Paradigm during Inference	
+2507.17307		Awesome-Efficient-Reasoning-LLMs.md Section IV: Dynamic Reasoning Paradigm during Inference	
+2507.14958		Awesome-Efficient-Reasoning-LLMs.md Section IV: Dynamic Reasoning Paradigm during Inference	
+2508.02511		Awesome-Efficient-Reasoning-LLMs.md Section IV: Dynamic Reasoning Paradigm during Inference	
+2508.05337		Awesome-Efficient-Reasoning-LLMs.md Section IV: Dynamic Reasoning Paradigm during Inference	
+2509.26522		Awesome-Efficient-Reasoning-LLMs.md Section IV: Dynamic Reasoning Paradigm during Inference	
+2509.07980		Awesome-Efficient-Reasoning-LLMs.md Section IV: Dynamic Reasoning Paradigm during Inference	
+2511.00640		Awesome-Efficient-Reasoning-LLMs.md Section IV: Dynamic Reasoning Paradigm during Inference	
+2605.17672		Awesome-Efficient-Reasoning-LLMs.md Section IV: Dynamic Reasoning Paradigm during Inference	
+2603.23483		Awesome-Efficient-Reasoning-LLMs.md Section IV: Dynamic Reasoning Paradigm during Inference	
+2506.08686		Awesome-Efficient-Reasoning-LLMs.md Section V: Prompt-Guided Efficient Reasoning	
+2506.10716		Awesome-Efficient-Reasoning-LLMs.md Section V: Prompt-Guided Efficient Reasoning	
+2506.18810		Awesome-Efficient-Reasoning-LLMs.md Section V: Prompt-Guided Efficient Reasoning	
+2505.20182	An Empirical Study on Strong-Weak Model Collaboration for Repo-level Code Generation	Awesome-Efficient-Reasoning-LLMs.md Section VI: Prompts Attribute-Driven Reasoning Routing	
+2505.14183	ThinkSwitcher: When to Think Hard, When to Think Fast	Awesome-Efficient-Reasoning-LLMs.md Section VI: Prompts Attribute-Driven Reasoning Routing	
+2506.04182	Long or short CoT? Investigating Instance-level Switch of Large Reasoning Models	Awesome-Efficient-Reasoning-LLMs.md Section VI: Prompts Attribute-Driven Reasoning Routing	
+2507.02822		Awesome-Efficient-Reasoning-LLMs.md Section VI: Prompts Attribute-Driven Reasoning Routing	
+2606.18195		Awesome-Efficient-Reasoning-LLMs.md Section VII: Reasoning Abilities via Efficient Training Data and Model	
+2502.03387	LIMO: Less is More for Reasoning	Awesome-Efficient-Reasoning-LLMs.md Section VII: Reasoning Abilities via Efficient Training Data and Model	L1020
+2501.19393	s1: Simple test-time scaling	Awesome-Efficient-Reasoning-LLMs.md Section VII: Reasoning Abilities via Efficient Training Data and Model	L1019
+2502.12853	S$^2$R: Teaching LLMs to Self-verify and Self-correct via Reinforcement Learning	Awesome-Efficient-Reasoning-LLMs.md Section VII: Reasoning Abilities via Efficient Training Data and Model	
+2503.10460	Light-R1: Curriculum SFT, DPO and RL for Long COT from Scratch and Beyond	Awesome-Efficient-Reasoning-LLMs.md Section VII: Reasoning Abilities via Efficient Training Data and Model	
+2503.04872	TinyR1-32B-Preview: Boosting Accuracy with Branch-Merge Distillation	Awesome-Efficient-Reasoning-LLMs.md Section VII: Reasoning Abilities via Efficient Training Data and Model	
+2212.00193	Distilling Reasoning Capabilities into Smaller Language Models	Awesome-Efficient-Reasoning-LLMs.md Section VII: Reasoning Abilities via Efficient Training Data and Model	
+2503.24198	TwT: Thinking without Tokens by Habitual Reasoning Distillation with Multi-Teachers' Guidance	Awesome-Efficient-Reasoning-LLMs.md Section VII: Reasoning Abilities via Efficient Training Data and Model	
+2601.19001		Awesome-Efficient-Reasoning-LLMs.md Section VII: Reasoning Abilities via Efficient Training Data and Model	
+2406.09324	Bag of Tricks: Benchmarking of Jailbreak Attacks on LLMs	Awesome-Efficient-Reasoning-LLMs.md Section VIII: Evaluation and Benchmark	
+2506.13404		Awesome-Efficient-Reasoning-LLMs.md Section VIII: Evaluation and Benchmark	
+2510.07880		Awesome-Efficient-Reasoning-LLMs.md Section VIII: Evaluation and Benchmark	
+2205.14135	FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness	Awesome-LLM-Serving.md Memory/KVCache | Awesome-LLM-Serving.md Must-Reads🫵	
+2505.09343	Insights into DeepSeek-V3: Scaling Challenges and Reflections on Hardware for AI Architectures	Awesome-LLM-Serving.md Must-Reads🫵	
+2311.15566	SpotServe: Serving Generative Large Language Models on Preemptible Instances	Awesome-LLM-Serving.md Scheduling	
+2312.16733	SuperServe: Fine-Grained Inference Serving for Unpredictable Workloads	Awesome-LLM-Serving.md Scheduling	
+2401.00588	Fairness in Serving Large Language Models	Awesome-LLM-Serving.md Scheduling	
+2406.03243	Llumnix: Dynamic Scheduling for Large Language Model Serving	Awesome-LLM-Serving.md Scheduling	L2048
+2408.12757	NanoFlow: Towards Optimal Large Language Model Serving Throughput	Awesome-LLM-Serving.md Scheduling	
+2405.04437	vAttention: Dynamic Memory Management for Serving LLMs without PagedAttention	Awesome-LLM-Serving.md Memory/KVCache	
+2403.01876	D\'ej\`aVu: KV-cache Streaming for Fast, Fault-tolerant Generative LLM Serving	Awesome-LLM-Serving.md Memory/KVCache	L2047
+2401.09670	DistServe: Disaggregating Prefill and Decoding for Goodput-optimized Large Language Model Serving	Awesome-LLM-Serving.md Disaggregated	
+2401.11181	Inference without Interference: Disaggregate LLM Inference for Mixed Downstream Workloads	Awesome-LLM-Serving.md Disaggregated	
+2406.17565	MemServe: Context Caching for Disaggregated LLM Serving with Elastic Memory Pool	Awesome-LLM-Serving.md Disaggregated	
+2303.06865	FlexGen: High-Throughput Generative Inference of Large Language Models with a Single GPU	Awesome-LLM-Serving.md Resource-Constrained	
+2312.11514	LLM in a flash: Efficient Large Language Model Inference with Limited Memory	Awesome-LLM-Serving.md Resource-Constrained	
+2406.06282	PowerInfer-2: Fast Large Language Model Inference on a Smartphone	Awesome-LLM-Serving.md Resource-Constrained	
+2309.04255	LLMCad: Fast and Scalable On-device Large Language Model Inference	Awesome-LLM-Serving.md Resource-Constrained	
+2401.11240	CaraServe: CPU-Assisted and Rank-Aware LoRA Serving for Generative LLM Inference	Awesome-LLM-Serving.md Resource-Constrained	
+2207.05022	STI: Turbocharge NLP Inference at the Edge via Elastic Pipelining	Awesome-LLM-Serving.md Resource-Constrained	
+2403.00579	NeuPIMs: NPU-PIM Heterogeneous Acceleration for Batched LLM Inferencing	Awesome-LLM-Serving.md Heterogeneous	
+2406.01566	Helix: Serving Large Language Models over Heterogeneous GPUs and Network via Max-Flow	Awesome-LLM-Serving.md Heterogeneous	
+2404.14527	M\'elange: Cost Efficient Large Language Model Serving by Exploiting GPU Heterogeneity	Awesome-LLM-Serving.md Heterogeneous	
+2502.00722	Demystifying Cost-Efficiency in LLM Serving over Heterogeneous GPUs	Awesome-LLM-Serving.md Heterogeneous	
+2309.10285	Flash-LLM: Enabling Cost-Effective and Highly-Efficient Large Generative Model Inference with Unstructured Sparsity	Awesome-LLM-Serving.md Sparsity	
+2407.14057	LazyLLM: Dynamic Token Pruning for Efficient Long Context LLM Inference	Awesome-LLM-Serving.md Sparsity	
+2609.39068		Awesome-LLM-Serving.md Sparsity	
+2406.14066	TurboSpec: Closed-loop Speculation Control System for Optimizing LLM Serving Goodput	Awesome-LLM-Serving.md Speculative Decoding	
+2404.11912	TriForce: Lossless Acceleration of Long Sequence Generation with Hierarchical Speculative Decoding	Awesome-LLM-Serving.md Speculative Decoding	
+2408.11049	MagicDec: Breaking the Latency-Throughput Tradeoff for Long Context Generation with Speculative Decoding	Awesome-LLM-Serving.md Speculative Decoding	
+2603.18016		Awesome-LLM-Serving.md Speculative Decoding	
+2404.02015	MuxServe: Flexible Spatial-Temporal Multiplexing for Multiple LLM Serving	Awesome-LLM-Serving.md Multiple LLM	
+2404.18322	BlockLLM: Multi-tenant Finer-grained Serving for Large Language Models	Awesome-LLM-Serving.md Multiple LLM	
+2310.18547	Punica: Multi-Tenant LoRA Serving	Awesome-LLM-Serving.md Multiple LLM	
+2312.07104	SGLang: Efficient Execution of Structured Language Model Programs	Awesome-LLM-Serving.md LLM Program/Agent | citation 2608.00101 | citation 2611.25905	L2044
+2308.08155	AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation	Awesome-LLM-Serving.md LLM Program/Agent	
+2403.19708	Cost-Efficient Large Language Model Serving for Multi-turn Conversations with CachedAttention	Awesome-LLM-Serving.md LLM Program/Agent | Awesome-LLM-Serving.md Misc	L2002
+2502.13965	Autellix: An Efficient Serving Engine for LLM Agents as General Programs	Awesome-LLM-Serving.md LLM Program/Agent | citation 2608.00101 | citation 2608.15127	L3001
+2610.06597		Awesome-LLM-Serving.md LLM Program/Agent	
+2211.05102	Efficiently Scaling Transformer Inference	Awesome-LLM-Serving.md Misc	
+2207.00032	DeepSpeed Inference: Enabling Efficient Inference of Transformer Models at Unprecedented Scale	Awesome-LLM-Serving.md Misc	
+2308.16369	SARATHI: Efficient LLM Inference by Piggybacking Decodes with Chunked Prefills	Awesome-LLM-Serving.md Misc	
+2311.01282	FlashDecoding++: Faster Large Language Model Inference on GPUs	Awesome-LLM-Serving.md Misc	
+2311.03285	S-LoRA: Serving Thousands of Concurrent LoRA Adapters	Awesome-LLM-Serving.md Misc	
+2401.02669	Infinite-LLM: Efficient LLM Service for Long Context with DistAttention and Distributed KVCache	Awesome-LLM-Serving.md Misc	
+2402.01869	InferCept: Efficient Intercept Support for Augmented Large Language Model Inference	Awesome-LLM-Serving.md Misc | Q1 | citation 2609.32283	L3017
+2402.18789	FlexLLM: Token-Level Co-Serving of LLM Inference and Finetuning with SLO Guarantees	Awesome-LLM-Serving.md Misc	
+2404.09526	LoongServe: Efficiently Serving Long-Context Large Language Models with Elastic Sequence Parallelism	Awesome-LLM-Serving.md Misc	
+2404.16283	Andes: Defining and Enhancing Quality-of-Experience in LLM-Based Text Streaming Services	Awesome-LLM-Serving.md Misc	
+2609.32283	AgentReplay: Token-Wise Trace Replay Is Essential for Fair Serving System Performance Benchmarking	Q1 | citation 2609.32283 | citation 2611.25905 | seed	L6
+2604.09557		citation 2609.32283	
+2601.22705	CONCUR: High-Throughput Agentic Batch Inference of LLM via Congestion-Based Concurrency Control	citation 2608.20370 | citation 2609.32283	L7019
+2512.02556		citation 2609.32283	
+2412.05496	Flex Attention: A Programming Model for Generating Optimized Attention Kernels	citation 2609.32283	
+2505.17716	Get Experience from Practice: LLM Agents with Record & Replay	citation 2609.32283	L7022
+2602.21477		citation 2609.32283	
+2309.14509	DeepSpeed Ulysses: System Optimizations for Enabling Training of Extreme Long Sequence Transformer Models	citation 2609.32283	
+2602.13692	ThunderAgent: A Simple, Fast and Program-Aware Agentic Inference System	citation 2608.20370 | citation 2609.32283	L3042
+2511.02230	Continuum: Efficient and Robust Multi-Turn LLM Agent Scheduling with KV Cache Time-to-Live	citation 2608.00101 | citation 2608.20370 | citation 2609.32283 | citation 2609.34432	L2008
+2510.09665		citation 2609.32283	
+2605.20982		citation 2609.32283	
+2510.11370		citation 2609.32283	
+2507.07400		citation 2609.32283	L2005
+2601.21473	ScaleSim: Serving Large-Scale Multi-Agent Simulation with Invocation Distance-Based Memory Management	citation 2608.20370 | citation 2609.32283	
+2607.00151		citation 2609.32283	
+1909.08053	Megatron-LM: Training Multi-Billion Parameter Language Models Using Model Parallelism	citation 2609.32283	
+2608.20370	Benchmarking LLM Serving Systems for Agentic AI Workloads with XPerf	citation 2608.20370 | citation 2609.32283 | citation 2611.25905 | seed	L7
+2505.09388	Qwen3 Technical Report	citation 2609.32283	
+2511.17826		citation 2609.32283	
+2412.03594	BatchLLM: Optimizing Large Batched LLM Inference with Global Prefix Sharing and Throughput-oriented Token Batching	citation 2609.32283	
+2606.30560	TraceLab: Characterizing Coding Agent Workloads for LLM Serving	citation 2606.30560 | citation 2608.00101 | citation 2609.32283 | citation 2609.34432 | citation 2611.25905 | seed	L1
+2504.02263	MegaScale-Infer: Serving Mixture-of-Experts at Scale with Disaggregated Expert Parallelism	citation 2609.32283	
+2609.34432	Semantics, Workflows, and Infrastructure: Understanding Agent Serving at Production Scale	Q0 | citation 2609.34432 | seed	L4
+2608.00101	Agentic Coding in the Wild: Characterizing GitHub Copilot Traces at Production Scale	citation 2608.00101 | citation 2609.34432 | seed	L2
+2606.16824	CacheWise: Understanding Workloads and Optimizing KVCache Management for Efficiently Serving LLM Coding Agents	citation 2608.00101 | citation 2609.34432	L2050
+2605.00528	SAGA: Workflow-Atomic Scheduling for AI Agent Inference on GPU Clusters	citation 2608.00101 | citation 2609.34432	L3002
+2605.06472	Efficient Serving for Dynamic Agent Workflows with Prediction-based KV-Cache Management	citation 2608.20370 | citation 2609.34432	
+2608.15127	From LLM Inference to Agentic Workloads: Characterization and Implications for Serving Systems	Q0 | citation 2608.00101 | citation 2608.15127 | citation 2609.34432 | seed	L16
+2607.29069	Rethinking AI Cloud Infrastructure for Agentic Serving Systems with the Aries Experimentation Framework	citation 2609.34432	L11
+2512.13525		citation 2609.34432	
+2607.08565		citation 2609.34432	
+2602.00933		citation 2608.15127	
+2412.05467	The BrowserGym Ecosystem for Web Agent Research	citation 2608.15127	
+2605.10912		citation 2608.15127	
+2312.10997	Retrieval-Augmented Generation for Large Language Models: A Survey	citation 2608.15127	
+2310.06770	SWE-bench: Can Language Models Resolve Real-World GitHub Issues?	citation 2608.00101 | citation 2608.15127	
+2506.04301	The Cost of Dynamic Reasoning: Demystifying AI Agents and Test-Time Scaling from an AI Infrastructure Perspective	citation 2608.15127	
+2404.07972	OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments	citation 2608.15127	
+2605.26297	Agentic AI Workload Characteristics	citation 2608.15127	L5
+2307.13854	WebArena: A Realistic Web Environment for Building Autonomous Agents	citation 2608.15127	
+2308.03688	AgentBench: Evaluating LLMs as Agents	citation 2608.15127	
+2311.12983	GAIA: a benchmark for General AI Assistants	citation 2608.15127	
+1611.09268	MS MARCO: A Human Generated MAchine Reading COmprehension Dataset	citation 2608.15127	
+2410.07095	MLE-bench: Evaluating Machine Learning Agents on Machine Learning Engineering	citation 2608.15127	
+2501.14249	Humanity's Last Exam	citation 2608.15127	
+2307.01952	SDXL: Improving Latent Diffusion Models for High-Resolution Image Synthesis	citation 2608.15127	
+2307.16789	ToolLLM: Facilitating Large Language Models to Master 16000+ Real-world APIs	citation 2608.15127	
+2511.00739		citation 2608.15127	
+2407.05291	WorkArena++: Towards Compositional Planning and Reasoning-based Common Knowledge Work Tasks	citation 2608.15127	
+2601.11868	Terminal-Bench: Benchmarking Agents on Hard, Realistic Tasks in Command Line Interfaces	citation 2608.15127 | citation 2611.25905	
+2407.00326	Teola: Towards End-to-End Optimization of LLM-based Applications	citation 2608.15127	L3039
+2508.06948		citation 2608.20370	
+2411.04468	Magentic-One: A Generalist Multi-Agent System for Solving Complex Tasks	citation 2608.20370	L7025
+2510.11977		citation 2608.20370	
+2407.12821	AutoFlow: Automated Workflow Generation for Large Language Model Agents	citation 2608.20370	
+2505.16120	LLM-Powered AI Agent Systems and Their Applications in Industry	citation 2608.20370	
+2503.01861	Towards Enterprise-Ready Computer Using Generalist Agent	citation 2608.20370	
+2508.10925		citation 2608.20370	
+2512.04123		citation 2608.20370	L6009
+1911.02549	MLPerf Inference Benchmark	citation 2608.20370	
+2402.17896	Researchy Questions: A Dataset of Multi-Perspective, Decompositional Questions for LLM Web Agents	citation 2608.20370	
+2503.18102	AgentRxiv: Towards Collaborative Autonomous Research	citation 2608.20370	
+2405.15793	SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering	citation 2608.20370	
+2407.15711	AssistantBench: Can Web Agents Solve Realistic and Time-Consuming Tasks?	citation 2608.20370	
+2310.04406	Language Agent Tree Search Unifies Reasoning Acting and Planning in Language Models	citation 2608.20370	
+2608.06557		citation 2608.00101	L3031
+2601.12967		citation 2608.00101	
+2504.11536	ReTool: Reinforcement Learning for Strategic Tool Use in LLMs	citation 2608.00101	
+2504.16397	Compass: SLO-aware Query Planner for Compound AI Serving at Scale	citation 2608.00101	
+2504.20068	JITServe: SLO-aware LLM Serving with Imprecise Request Information	citation 2608.00101	L3020
+2511.00330		citation 2608.00101	
+2603.13281		citation 2608.00101	
+2406.00059	Conveyor: Efficient Tool-aware LLM Serving with Tool Partial Execution	citation 2608.00101	
+2210.03629	ReAct: Synergizing Reasoning and Acting in Language Models	citation 2608.00101	
+2604.25899		citation 2608.00101	
+2611.25905	Validation-driven Deployment of LLM Inference Platforms for Agentic Workloads	Q1 | citation 2611.25905 | seed	L8
+2601.10088		citation 2611.25905	
+2602.22953		citation 2611.25905	
+2606.15007		citation 2611.25905	
+2110.14168	Training Verifiers to Solve Math Word Problems	citation 2611.25905	L1001
+2604.14709		citation 2611.25905	
+2609.19969	DeepSeek-V4.1-Flash: Pushing the Limits of KV Cache Compression	citation 2611.06841 | citation 2611.25905	
+2411.04872	FrontierMath: A Benchmark for Evaluating Advanced Mathematical Reasoning in AI	citation 2611.25905	
+2602.15763		citation 2611.25905	
+2607.07946		citation 2611.25905	
+2309.06180	Efficient Memory Management for Large Language Model Serving with PagedAttention	citation 2611.25905	L2042
+2610.14146		citation 2611.25905	
+2607.25398		citation 2611.25905	
+2407.00079	Mooncake: A KVCache-centric Disaggregated Architecture for LLM Serving	citation 2611.25905	
+2604.18934		citation 2611.25905	
+2609.04298		citation 2611.25905	
+2607.24653	Kimi K3: Open Frontier Intelligence	citation 2611.06841 | citation 2611.25905	
+2504.21798	SWE-smith: Scaling Data for Software Engineering Agents	citation 2611.25905	
+2609.25782	Hot-Cold Tiering of HBM and High Bandwidth Flash for Agentic LLM Serving	Q1 | citation 2609.25782 | seed	L15
+2607.04031		citation 2609.25782	
+2607.10186		citation 2609.25782	
+2611.06841	ServerBench: How can your coding agents design specialized LLM serving systems?	citation 2611.06841 | seed	L29
+2606.06453		citation 2611.06841	
+2510.06189		citation 2611.06841	
+2609.10226		citation 2611.06841	
+2602.19594		citation 2611.06841	
+2506.13131		citation 2611.06841	
+2502.10517	KernelBench: Can LLMs Write Efficient GPU Kernels?	citation 2611.06841	
+2606.05405		citation 2611.06841	
+2609.26777	SWE-Serve: Benchmarking Agentic Engineering For Production Inference Serving	Q0 | citation 2611.06841	L26
+2610.04646		citation 2611.06841	
+2607.20468		citation 2611.06841	
+2609.34683	AgentPerfBench: A Benchmarking and Evaluation Suite for Inference Performance of Agentic LLMs	Q0	L25
+2503.12434	A Survey on the Optimization of Large Language Model-based Agents	Q0	L3019
+2504.07494	Apt-Serve: Adaptive Request Scheduling on Hybrid Cache for Scalable LLM Inference Serving	Q0	
+2509.20241	Energy Use of AI Inference, Efficiency Pathways, and Test-Time Scaling	Q0	L1034
+2610.01282	Trustworthy Data- and ML-Ops for Intelligent Transportation Systems and Logistics	Q0	
+2605.23389	AlignedServe: Orchestrating Prefix-aware Batching to Build a High-throughput and Computing-efficient LLM Serving System	Q0 | Q1	
+2606.14805	Knowledge-Based Zero-Replay Debugging of Multi-Agent LLM Traces	Q1	L7026
+2608.02464	Real-Time Detection and Repair of LLM Agent Failures	Q1	
+2607.14166	Stop Means Stop: Measuring and Repairing the Enforcement Gap in Agent-Framework Control Primitives	Q1	L3014
+2507.18755	Agentic Program Repair from Test Failures at Scale: A Neuro-symbolic approach with static analysis and test execution feedback	Q1	
+2606.25561	CrypFormBench: Benchmarking Formal Analysis Capability of Large Language Models for Cryptographic Schemes	Q1	
