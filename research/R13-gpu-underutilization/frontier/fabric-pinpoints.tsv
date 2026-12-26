@@ -1,0 +1,12 @@
+id	pdf	page	verbatim_whitespace_normalized
+F1	https://arxiv.org/pdf/2611.36722v2	7	TTFT remains best effort under insufficient capacity
+F2	https://arxiv.org/pdf/2611.11857v1	13	model SM- and warp-level resource contention among overlapping kernels
+F3	https://arxiv.org/pdf/2612.16088v1	12	competing CPU workloads, limited host memory, or insufficient GPU overlap
+F4	https://arxiv.org/pdf/2602.21548v2	13	zero inter-arrival time and zero tool call latency
+F5	https://arxiv.org/pdf/2606.17787v1	7	we defer multi-checkpoint replication to future work
+F6	https://arxiv.org/pdf/2610.41160v1	6	only 𝑇KV scales with QPS
+F14	https://arxiv.org/pdf/2601.01310v2	10	we inject a fail-stop worker failure
+F17	https://arxiv.org/pdf/2401.09670v3	13	the design space for DistServe is significantly limited
+F19	https://arxiv.org/pdf/2609.16206v1	6	a simulator can hand a policy information no deployment will have
+F26	https://arxiv.org/pdf/2603.22774v3	10	our evaluation focuses on aggregate CPU capacity rather than process-affinity policies
+F35	https://arxiv.org/pdf/2610.11158v2	11	less available computation limits the opportunity to hide their cost

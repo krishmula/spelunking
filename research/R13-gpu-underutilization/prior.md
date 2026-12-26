@@ -1,0 +1,18 @@
+# Prior work in this repository
+
+The [initial map](frontier/initial.md), independent searches and first bibliography pull preceded this comparison. These are readings of local records, not new validations of their external sources. Historical findings apply only to their recorded workloads. Links below identify the entry points.
+
+|R record|What changes the decision|
+|---|---|
+|[R01](../R01-kv-cache-robustness/dossier.md)|The cold-cache feedback question now has direct agent-session evidence. See [L801] Table 1, App E and Takeaway 6. The queue moved upstream. Its median wait for new burst sessions on real hardware was 2,795 s. Require arrivals at the original boundary. This does not settle every steady-state bistability question.|
+|[R03](../R03-kv-cache-design-space/dossier.md)|Reclaimable state can be re-hit. A freed block count is not a recomputation count. Charge lost reuse.|
+|[R04](../R04-spec-decode-systems-lenses/dossier.md), [R05](../R05-spec-decode-resource-lenses/dossier.md), [R06](../R06-spec-decode-ops-lenses/dossier.md), [R07](../R07-lab-paper-assumptions/dossier.md)|Leave adaptive depth, cross-tenant confirmation, draft fault detection and grammar-vocabulary mismatches separate. None measures ready work recovered by a prefill decision.|
+|[R08](../R08-gpu-util-scale-gaps/dossier.md)|C4′ already asks about a tuned split. DuetServe Table 3 [L307] includes an eight-device comparison with a planner. [L8] freezes a single VM, [L806] changes roles. Matching service constraints still matters. More devices alone cannot distinguish these cases.|
+|[R09](../R09-inference-landscape-gaps/dossier.md)|Several routers sharing stale state differs from a single source waiting on consumers. The latter now has direct evidence [L901]. Do not infer routing herds from the same symptom.|
+|[R10](../R10-kv-lifecycle/dossier.md), [R11](../R11-kv-speculation/dossier.md), [R12](../R12-speculative-decoding/candidates.md)|Hold KV precision and speculation fixed before investigating timing assumptions. Avoid repeating planner prediction, energy under demand feedback, acceptance selection or verifier pairing. R12 was in progress at initial inspection.|
+
+## Earlier experiments
+
+[Experiment index](../../experiments/INDEX.md) and individual E record summaries were checked. [E00](../../experiments/E00-serving-cost/README.md) reports very little idle time at 1k prompt, batch 1. Its larger batch slowdown is not a diagnosis. [E01](../../experiments/E01-small-batch-step/README.md) was planned only. C1 needs an actual reduction in absolute time for a larger feasible choice, not merely poor amortization. [E02](../../experiments/E02-preemption-rehit/README.md) stopped before a large sweep, so start with a targeted state sample. The scripted deferral benefit in [E04](../../experiments/E04-prefix-deferral/README.md) disappeared on the held-out window of [E06](../../experiments/E06-prefix-deferral-trace/README.md). Require a held-out trace. [E05](../../experiments/E05-metal-page-layout/README.md) warns against noisy copy controls. [E07](../../experiments/E07-speculative-depth/README.md) lost its apparent depth reversal when the attention path was matched. That makes direct dispatch control mandatory for interpreting C1. No earlier result is pooled into a new estimate.
+
+At resumption, [R12's dossier](../R12-speculative-decoding/dossier.md) had settled on discarded feedback at admission. [R14](../R14-scheduling-batching/candidates.md) was also present. Its trace redaction and post-commit urgency questions concern information unavailable to the scheduler. C1 conditions on the same available state and varies only the representation of measured time.
