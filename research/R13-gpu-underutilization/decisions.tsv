@@ -1,0 +1,25 @@
+ts	phase	decision	why	evidence	result
+2026-12-25T18:00:01Z	frame	Separate critical path from spare capacity	A busy accelerator can still delay a request	frontier/initial.md	open
+2026-12-25T23:09:27.952768+00:00	start	Resume after the 2026-12-25T18:00:01Z frame entry	Prior search and saved reviews survived interruption	constraints.md	resumed
+2026-12-25T23:09:27.952853+00:00	map	Separate title leads, inspected sources and substantive reviews	Avoid counting reissues and reports as independent results	coverage.md	47 targeted full reviews
+2026-12-25T23:09:27.952855+00:00	comparison	Retain E07 path matching and E06 held-out controls	Backend selection and scripted traffic can reverse a conclusion	prior.md	controls specified
+2026-12-25T23:09:27.952857+00:00	pass1	C4 reject generic claim	Direct mechanism already studied. See individual inventory rationale	candidates.md L6 L7 L701	KILL
+2026-12-25T23:09:27.952858+00:00	pass1	C5 reject generic claim	Direct mechanism already studied. See individual inventory rationale	candidates.md L239 L806 L811	KILL
+2026-12-25T23:09:27.952859+00:00	pass1	C6 reject generic claim	Direct mechanism already studied. See individual inventory rationale	candidates.md L801	KILL
+2026-12-25T23:09:27.952861+00:00	pass1	C7 reject generic claim	Direct mechanism already studied. See individual inventory rationale	candidates.md L201	KILL
+2026-12-25T23:09:27.952862+00:00	pass1	C8 reject generic claim	Direct mechanism already studied. See individual inventory rationale	candidates.md L205 L214	KILL
+2026-12-25T23:09:27.952863+00:00	pass1	C9 reject generic claim	Direct mechanism already studied. See individual inventory rationale	candidates.md L141	KILL
+2026-12-25T23:09:27.952864+00:00	pass1	C10 reject generic claim	Direct mechanism already studied. See individual inventory rationale	candidates.md L28	KILL
+2026-12-25T23:09:27.952865+00:00	pass1	C11 reject generic claim	Direct mechanism already studied. See individual inventory rationale	candidates.md L301 L302	KILL
+2026-12-25T23:09:27.952867+00:00	pass1	C12 reject generic claim	Direct mechanism already studied. See individual inventory rationale	candidates.md L138 L139 L24	KILL
+2026-12-25T23:09:27.952868+00:00	pass1	C1 retain for hostile review	Restrict to decision loss. Exact lookup is trivial	frontier/attack.md	open
+2026-12-25T23:09:27.952869+00:00	pass1	C2 retain for hostile review	Require cross-destination spillover after controls	frontier/attack.md	open
+2026-12-25T23:09:27.952870+00:00	pass1	C3 retain for hostile review	Require critical rank change after isolation	frontier/attack.md	open
+2026-12-25T23:09:27.952871+00:00	pass2	C2 reject shared-source pin budgeting	Direct fan-out demonstration and proposed per-peer cap	L901 L905 L908	KILL
+2026-12-25T23:09:27.952872+00:00	pass2	C3 reject assumed per-layer launch delay	Captured handoff removes the assumed launch edge	L31 L903 L906	KILL
+2026-12-25T23:09:27.952874+00:00	pass2	C1 retain measurement only	Three studies use monotonicity. Service loss unknown	L6 L910 L919	MEASURE-FIRST low
+2026-12-25T23:09:27.952875+00:00	access	C1 limit Mac claim to local execution	No CUDA allocation confirmed. Request isolated single GPU through lab if screening warrants	proposals.md	mixed service blocked on compute
+2026-12-25T23:09:27.952877+00:00	gate	C1 predeclare positive gate	Heuristic. Robust crossings plus lower paired 95% bound at least 5% in two held-out windows, no correctness loss or increased drops and no class p99 wait regression above 2%	proposals.md	GO for characterization only if met
+2026-12-25T23:09:27.952879+00:00	gate	C1 predeclare negative-study gate	A reproducible disappearance predictable on a held-out configuration merits a negative study	proposals.md	PIVOT if met
+2026-12-25T23:09:27.952880+00:00	gate	C1 predeclare stopping rule	No robust crossing after tuning or upper paired bound below 5% kills positive claim. Extend inconclusive interval once then park	proposals.md	KILL if met
+2026-12-25T23:09:27.952881+00:00	close	No thesis selection or new E record	No validation was authorized. No estimate of upside has passed a gate	dossier.md	design only
