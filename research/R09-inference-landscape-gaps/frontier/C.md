@@ -1,0 +1,65 @@
+# Sweep C: quantization and low-precision inference
+
+Ledger: `frontier/C.tsv`, rows L301 to L322. All pages opened on 2026-12-02. Four follow-up sources (L315, L316, L312, L314) were read at the abstract page only, and the rows say so.
+
+## Scale audit table
+
+| Ledger | Paper | Eval hardware (GPUs x nodes) | Largest model | Workload realism | Limitation / future-work quote | Scale-sensitive effect left untested |
+|---|---|---|---|---|---|---|
+| L301 | QServe (2024) | 1 x A100 or 1 x L40S, 1 node | Llama-2-13B class (7 models, 7-13B) | Synthetic, 64 requests, 1024 in / 512 out | "The primary metric ... maximum achievable throughput within the same memory constraints"; "Accuracy evaluation is omitted" (artifact) | The gain comes from fitting a bigger batch in memory. On H100/B200 with FP8 or NVFP4 tensor cores, and with TP spreading weights, the memory bound loosens and the W4A8 advantage over FP8 may shrink. |
+| L302 | Give Me BF16 or Give Me Death (v4, 2026) | A6000/A100/H100, up to 16 GPUs (405B) | Llama-3.1-405B | Synthetic use cases, sync vs async | "The point where W8A8 overtakes W4A16 depends on factors such as model size, hardware, and task requirements"; KV-cache compression left open | The crossover batch size between W4A16 and W8A8/FP8 is never located. It should move with TP degree and with MoE expert parallelism, and no NVFP4 data exists. |
+| L303 | KIVI (2024) | 1 x A100 | Llama-2-7B (throughput) | ShareGPT-shaped synthetic, batch raised to OOM | "we will further optimize the implementation to reduce the overhead of quantization process" | Not run in a paged engine, on GQA models, or with long reasoning outputs. On GQA models the KV cache is already about 4x smaller, so the batch-size gain shrinks. |
+| L304 | QuaRot (2024) | 1 x RTX 3090, single transformer block | Llama-2-70B (one block) | Synthetic, seq 2048, batch 1-64 | "quantizing the residuals and extending the method to mixture-of-experts" | No end-to-end serving, datacenter GPU, or MoE. On Blackwell, native FP4 tensor cores change which parts dominate the cost (the rotation, activation quantization). |
+| L305 | Atom (MLSys 2024) | 1 x RTX 4090 | Llama (7B in practice) | ShareGPT lengths, Punica, FCFS; large batches simulated | "Due to GPU memory limits, we only show the exact results on small batch sizes." | Real large-batch throughput was simulated, not measured. The paper only expects Blackwell FP4 to cut group-quantization overhead and never tests it. |
+| L306 | SpinQuant (2024) | M1 Pro CPU; 1 x H100 (batch 1/8/32) | Llama-3-70B | Synthetic latency points | "Still, the gap to the full-precision network is non-negligible." | Not tested under continuous batching or multi-GPU serving, and long-reasoning accuracy at W4A4 was not measured. |
+| L307 | Quantization Hurts Reasoning? (2025) | GPUs not stated; vLLM | DeepSeek-R1-Distill-Llama-70B | Reasoning benchmarks, 32k max output | "improving 4-bit weight-activation quantization for reasoning models remains an open challenge" | Latency is estimated from vendor TPOT tables. Output-length inflation under aggressive bit widths is never turned into a batch-level cost (KV occupancy, admitted batch). |
+| L308 | Microscaling FP4 / MR-GPTQ (v3, 2026) | 1 x B200; 1 x RTX 5090 | Llama-3.3-70B | Synthetic, "across batch sizes" | "future work on improving accuracy for these novel formats" | The 2.2x end-to-end result is on one B200. Not tested with TP across NVLink, MoE, or against W4A16 or FP8 at matched batch sizes. |
+| L309 | BitDecoding (v3, 2026) | Kernels: 4090/A100/H100/5090/PRO 6000; end-to-end 1 x A100 (8 x A100 for 70B) | Llama-3.1-70B | Synthetic, largest batch fitting memory | "enable future work on algorithm–system co-design for KV-cache quantization" | No continuous batching or real arrivals, and no B200 end-to-end run. The gain is capacity-driven, so it depends on per-GPU HBM size and on PD disaggregation. |
+| L310 | LiquidGEMM (2025) | 1 x H800 | Llama-2-70B | Synthetic, batch 1-256 | "system-level performance is also influenced by other factors such as attention computation and KV cache management" | Below batch 32, W4A16 and FP8 GEMV paths win. How TP or EP shifts that threshold was not tested. |
+| L311 | Quantization on long-context tasks (2025) | 1-4 x A100 (H100 for FP8) | Qwen-2.5-72B | Long-input benchmarks, outputs < 650 tokens | "we restricted the generated outputs ... to relatively short passages (< 650 tokens)." | Long outputs and KV quantization were not tested. 4-bit already loses up to 59% on long inputs, and the open question is whether long outputs compound the loss. |
+| L312 | SAW-INT4 (2026) | 1-2 x H100; 8 x H100 TP=8 for GLM-4.7 | GLM-4.7 (358B) | Thinking-mode benchmarks; concurrency 1-256 | No limitations section; "matching plain INT4 throughput across concurrency levels" | No FP8 KV baseline, no Blackwell FP4 KV, and no multi-turn prefix reuse were tested. |
+| L313 | UltraQuant (EMNLP 2026 Industry) | MI355X, TP=2 (TP=4 sweep) | Qwen3-235B | Production Claude Code trace replay | "Larger clusters, other serving frameworks, and non-CDNA4-optimized performance are also outside the scope" | The gain exists only once the FP8 KV cache overflows its capacity. Accuracy on the trace replay itself was not measured, and SWE-bench Lite fell from 28 to 24 solved tasks on Qwen3-235B. Not tested on NVIDIA hardware. |
+| L314 | Desktop Grace Blackwell benchmark (2026) | 1-2 x GB10 over 200 GbE | 235B MoE | Synthetic concurrency sweeps | "NVFP4 reduces unloaded latency more than adding a second Spark at BF16." | This is desktop Blackwell (LPDDR). The format tradeoff on B200/NVL72 HBM at high batch is a different regime. |
+
+Follow-up and engineering sources (L315 to L322) are listed under the seeds they bear on.
+
+## Seeds
+
+### C1. Where the best weight format changes with batch size on Blackwell, and how TP/EP moves that point
+- **Source kind:** limitation and small-scale evaluation (L302, L310, L308, L301).
+- **Question:** For one model on B200, at what batch size do W4A16 (INT4 or NVFP4 weights), FP8 W8A8, and NVFP4 W4A4 trade places in step time? How does that batch size move with TP degree and with expert parallelism, where each GPU sees only the tokens routed to its experts?
+- **Why open and scale-sensitive:** L302 says the crossover "depends on factors such as model size, hardware" and never measures it. L310 finds that W4A16 and FP8 GEMV paths win below batch 32 on one H800. L308 reports an end-to-end result on one B200 only. TP shrinks each weight matrix per GPU, and EP divides the batch among experts, so expert weights matmuls stay memory-bound at much larger global batch. The crossover could therefore sit far higher in production deployments (L318: 16 GB200, NVFP4 experts, FP8 attention) than any single-GPU paper shows.
+- **Searches run:** "W4A16 vs FP8 vs NVFP4 crossover batch size B200 decode throughput benchmark vLLM"; "github vllm issue NVFP4 slower than FP8 low batch decode B200"; "NVFP4 inference serving throughput Blackwell paper arXiv 2025 2026 W4A4 kernel vLLM".
+- **Later work found:** [L319] vLLM PR #30885 shows an NVFP4 backend beating FP8 by about 15-30% at concurrency 1 on one B200, and it is "not recommended for medium or large batch sizes". So the fastest kernel already changes with batch, but no sweep exists. [L320] shows that on GB10, W4A16 decodes as fast as W4A4 at batch 1, while W4A4 KLD is 2-4x worse past about 10K context. [L318] uses mixed formats at scale with no per-format numbers. [L314] covers desktop GB10 only. **Not answered:** no source sweeps batch size by format by TP/EP.
+- **Smallest hardware:** One B200 shows the dense crossover. 2 to 8 B200s with EP on a small MoE (for example 30B-A3B) show the EP shift. The dense part can be prototyped on a single H100 with FP8 against W4A16.
+
+### C2. Quantization-induced reasoning-token inflation, priced at batch
+- **Source kind:** future work (L307) and limitation (L311).
+- **Question:** When a quantized reasoning model writes more tokens, it also holds KV memory longer. Under a fixed KV budget and real concurrency, does that cut the admitted batch and erase the per-token speedup? The metric is correct answers per GPU-second at matched concurrency, not TPOT.
+- **Why open and scale-sensitive:** L307 converts quantization to latency using vendor TPOT tables and finds 4-bit a net win. L316 and L315 show CoT lengthening under INT4/INT3. At batch, longer outputs also mean longer KV residency, fewer requests admitted, and more preemptions. That effect grows with concurrency and context, and does not appear at batch 1.
+- **Searches run:** "quantization output length inflation reasoning models tokens per solved problem end-to-end latency efficiency 2025 arXiv"; "quantized reasoning model goodput concurrency serving token inflation KV cache occupancy throughput per correct answer".
+- **Later work found:** [L315] says inflation turns into "measurable end-to-end real-world serving penalties". I read only the abstract, so whether it measured at concurrency under a KV budget is unknown. **Partly answered at most.** Open the full text before committing. [L316] has no system measurement.
+- **Smallest hardware:** One GPU (H100, or even an A100 or L40S) with a 7-8B reasoning model and AWQ or GPTQ INT4 against BF16 in vLLM, at a concurrency high enough to fill the KV cache.
+
+### C3. Accuracy drift from reusing quantized KV across turns (prefix cache)
+- **Source kind:** limitation (L312, L313, L317, L322).
+- **Question:** In multi-turn agent sessions with prefix caching, the 4-bit KV of earlier turns is reused rather than recomputed. Does task accuracy fall with turn count or session length beyond the single-shot gap? Does recomputing the prefix at higher precision on a cache miss change the result?
+- **Why open:** L317 shows that KV quantization error builds up over long CoT, but only with fake quantization and no engine. L312 uses a paged engine but single-shot benchmarks. L322 dequantizes the cached NVFP4 prefix into an FP8 workspace each extend step and reports only single-shot accuracy, trailing FP8 by 1.60 on SWE-bench Verified. L313 replays real Claude Code traces but reports no accuracy on them, and loses 4 of 28 SWE-bench tasks. L321 shows that FP8 KV accuracy hinges on accumulation precision at long context, which these papers do not test.
+- **Searches run:** "KV cache quantization long chain-of-thought reasoning error accumulation decoding 2025 arXiv"; "quantized KV cache prefix caching multi-turn reuse accuracy degradation across turns vLLM SGLang fp8 kv cache issue"; "arXiv 2025 low-bit KV cache quantization serving system paged attention throughput Hopper Blackwell".
+- **Later work found:** [L322], [L321], [L313], [L317]. None measures accuracy against turn count with cached quantized prefixes. **Not answered.**
+- **Smallest hardware:** One GPU with FP8 KV in vLLM, or one RTX PRO 6000 or B200 for NVFP4 KV in SGLang. Use an 8B to 30B model on a multi-turn agent benchmark, comparing prefix caching on and off.
+
+### C4. Low-bit KV gains are capacity-bound. Do they survive or grow at cluster scale?
+- **Source kind:** small-scale evaluation and limitation (L313, L303, L309, L301).
+- **Question:** 4-bit KV helps only when the FP8 cache overflows its capacity (L313). With PD disaggregation, the KV is also sent between nodes, and halving its bytes could cut transfer time and raise decode-pool capacity. Does the benefit grow there, and does it shrink on large-HBM nodes (B200/GB200) or with CPU offload?
+- **Why scale-sensitive:** Every throughput claim (L303, L309, L301) is set at the largest batch that fits one GPU's memory. L313 places larger clusters out of scope.
+- **Searches run:** covered by the KV-cache searches listed for C3. No dedicated follow-up was run, so this seed is lower confidence.
+- **Later work found:** [L322] reports capacity-driven decode gains of 37% at 32K context and 78% at 1M context on one RTX PRO 6000. No PD or multi-node study was found.
+- **Smallest hardware:** Two GPUs with one prefill and one decode instance (for example 2 x H100 with FP8 against INT4 KV), with a trace that overflows decode KV capacity.
+
+## Coverage
+
+- **Searched:** NVFP4/W4A4 serving on Blackwell; low-bit KV in serving engines; format crossover on B200; NVFP4 vs FP8 vLLM issues; reasoning token inflation; KV error over long CoT; quantized KV under prefix caching.
+- **Opened (22):** all ledger rows. L312, L314, L315, and L316 were read at the abstract page; for L312 the HTML was read as well. L315 and L316 full texts were not opened, so their system-level claims are unverified.
+- **Not opened or not used:** AWQ (foundational, no seed taken); MixKVQ (2512.19206), FServe (ACL Findings), and the Vultr B200 cookbook (search snippets only); the Red Hat NVFP4 article; the LMSYS GB200 Part II post.
+- **Fetch failures:** none. Several long pages were read only to about 100k characters (QServe, MR-GPTQ, Quantization Hurts Reasoning, SpinQuant, long-context). Appendix-only details such as GPU type in L307 may have been missed.
