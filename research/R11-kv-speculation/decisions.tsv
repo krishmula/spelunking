@@ -1,0 +1,33 @@
+ts	phase	decision	why	evidence	result
+2026-12-25T10:39:42Z	scope	Retain both topics	Headline and detailed scope differ	constraints.md	open
+2026-12-25T10:59:07+00:00	discovery	Separate screened and targeted evidence	Counting citations as studies inflates depth	literature.tsv	214 inspected works
+2026-12-25T10:59:07+00:00	pass1	C4 Could drafting against invalidated KV hide agent edits without changing committed state?	KILL [L1] already verifies against exact KV. C1 tests what remains after prevention.	candidates.md	KILL
+2026-12-25T10:59:07+00:00	pass1	C5 Can workload-specific draft depth restore throughput as continuous batch grows?	KILL [L4] [L441] [L121] and R04. Existing profiles and feedback address this.	candidates.md	KILL
+2026-12-25T10:59:07+00:00	pass1	C6 Can a small active draft cache retain exact generation by checking full history?	KILL [L202] [L206] [L208] [L209].	candidates.md	KILL
+2026-12-25T10:59:07+00:00	pass1	C7 Can shared draft capacity absorb demand fluctuations across replicas?	KILL [L313] already evaluates pooling. [L308] reuses existing services.	candidates.md	KILL
+2026-12-25T10:59:07+00:00	pass1	C8 Can replay avoid materializing every hybrid recurrent state?	KILL [L51] [L340] and R04. Restored checkpoint effects belong to R10.	candidates.md	KILL
+2026-12-25T10:59:07+00:00	pass1	C9 Can processor-aware tests detect sampling errors despite similar quality?	KILL [L120]. [L406] adds a numerical confound.	candidates.md	KILL
+2026-12-25T10:59:07+00:00	pass1	C10 Would per-request minimum draft budgets improve fairness?	KILL as a proposal alone. [L315] explicitly suggests this and [L344] targets request budgets.	candidates.md	KILL
+2026-12-25T10:59:07+00:00	pass1	C11 Could scheduling by remaining tool steps improve job time over request-only scheduling?	KILL [L157] combines switching and scheduling. Small residual oracle margin in one setting.	candidates.md	KILL
+2026-12-25T10:59:07+00:00	pass1	C12 Can a code corpus plus a neural drafter improve edits?	KILL [L151] [L155]. Reuse across trust domains also changes R05 assumptions.	candidates.md	KILL
+2026-12-25T10:59:07+00:00	pass1	C13 Can board energy flip sign despite token speedups?	KILL [L3] [L352] [L353]. C2 concerns *advance decisions*.	candidates.md	KILL
+2026-12-25T10:59:07+00:00	pass1	C14 Can releasing idle speculative memory admit work?	KILL [L459] [L484] [L450]. C3 tested whether accounting errors remain.	candidates.md	KILL
+2026-12-25T10:59:07+00:00	pass1	C15 Can a better frequency policy beat recency on all agent traces?	KILL universal claim [L5]. Equal hit counts obscure different miss costs.	candidates.md	KILL
+2026-12-25T10:59:07+00:00	pass1	C16 Does delayed replanning during cold-prefix churn amplify deadline misses in sparse offload?	Park. [L209] adapts, [L244] studies load steps. Joint incidence unknown.	candidates.md	PARK
+2026-12-25T10:59:07+00:00	pass1	C17 Can effective expert overlap predict when extra verification becomes cheap?	Park. [L303] [L310] already price experts. Need evidence beyond activated weights.	candidates.md	PARK
+2026-12-25T10:59:07+00:00	pass1	C18 Does token delivery shape reverse the ranking under reader deadlines?	Park. [L50], R06 and output buffering make a metric-only claim weak.	candidates.md	PARK
+2026-12-25T10:59:07+00:00	pass1	C19 Can migrating active draft state beat moving committed target state and restarting drafts?	Park. [L313] and R04. No frequency or recovery budget established.	candidates.md	PARK
+2026-12-25T10:59:07+00:00	pass1	C20 Can work stealing preserve suffix-locality benefits while rebalancing?	Park. [L14] [L313], R05 and R09. Locality versus skew already recognized.	candidates.md	PARK
+2026-12-25T10:59:07+00:00	pass1	C21 Can quality-preserving approximate verification replace exact checking for reasoning?	KILL generic claim [L158] [L207]. Exact sampling is a separate requirement.	candidates.md	KILL
+2026-12-25T10:59:07+00:00	pass1	C22 Does maintaining a session retrieval index cause costly prefix evictions for agents?	Park. [L151] uses host memory. Distinct resource pools can invalidate the premise.	candidates.md	PARK
+2026-12-25T10:59:07+00:00	pass1	C23 Can accounting for hybrid state bytes reverse CORE-DRAFT routing choices?	Park. [L121] explicitly asks for state accounting. [L459] changes the cost.	candidates.md	PARK
+2026-12-25T10:59:07+00:00	pass1	C1 to pass 2	Test the marginal decision after existing mechanisms	candidates.md	review
+2026-12-25T10:59:07+00:00	pass1	C2 to pass 2	Test the marginal decision after existing mechanisms	candidates.md	review
+2026-12-25T10:59:07+00:00	pass1	C3 to pass 2	Test the marginal decision after existing mechanisms	candidates.md	review
+2026-12-25T10:59:07+00:00	pass2	C3 reject standalone allocation thesis	Existing return, capacity controls and adaptive stress evidence	L450 L459 L477 L484	KILL
+2026-12-25T10:59:07+00:00	pass2	C1 keep conditional measurement	Residual population unknown after prevention	L1 L2 L404 L470	MEASURE-FIRST
+2026-12-25T10:59:07+00:00	pass2	C2 keep advance selection	Realized occupancy would leak outcome	L309 L350 L351 L354 L441	MEASURE-FIRST
+2026-12-25T10:59:07+00:00	resources	C1 local reconstruction only	Raw trajectories and two connected GPUs unconfirmed	proposals.md	blocked for decisive validation
+2026-12-25T10:59:07+00:00	resources	C2 metering required	Existing GPU does not guarantee exclusive power counters	proposals.md	blocked for decisive validation
+2026-12-25T10:59:07+00:00	prespecify	C1 proposed heuristics	GO ≥5% overall and ≥3% incremental with positive lower bound and gates. PIVOT replicated erosion with selection. KILL mechanism if bound <5% or control within 3% of oracle	proposals.md	unrun
+2026-12-25T10:59:07+00:00	prespecify	C2 proposed heuristics	GO oracle >10% and ≥5% gain with positive lower bound across two families and gates. PIVOT transition-only errors. KILL predictor if oracle <5% or controls within 5%	proposals.md	unrun
