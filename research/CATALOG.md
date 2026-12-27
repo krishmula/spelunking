@@ -16,6 +16,10 @@ Existing R01, R03, E00, E01, and E02 identifiers retain their current names. Thi
 - T-02. Speculative decoding optimization.
 - T-03. GPU kernel optimization.
 - T-04. GPU underutilization.
+- T-05. Inference engineering, whole landscape (serving, kernels, quantization, parallelism, cluster, workloads, hardware).
+- T-06. Disaggregated inference and resource disaggregation.
+- T-07. Inference systems for reasoning and agentic workloads.
+- T-08. Distributed inference and parallelism.
 
 ## Lenses
 
@@ -38,3 +42,10 @@ The initial list follows step 3 of the research-gap-dossier skill.
 - L-15. Topology changes.
 - L-16. Hardware-aware placement.
 - L-17. Power/capacity constraints.
+- L-18. Measurement boundaries and service objectives.
+- L-19. Communication and computation overlap.
+- L-20. Deployment economics.
+- L-21. Work partitioning and layout choice.
+- L-22. Replication and redundant computation to avoid communication.
+- L-23. Capacity, compute, and bandwidth attribution.
+- L-24. Critical-path attribution.
