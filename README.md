@@ -10,7 +10,7 @@ experiment changes one thing and records its prediction before the first run.
 | Folder | What | Start at |
 |---|---|---|
 | `experiments/` | the experiments, their raw runs, the ledger, and the plain-language journal | [JOURNAL.md](experiments/JOURNAL.md) for the story, [README.md](experiments/README.md) for the rules |
-| `research/` | one R record per research-gap search: source ledger, candidate cards, dossier, decisions | [CATALOG.md](research/CATALOG.md) for topics and lenses, [README.md](research/README.md) for the files |
+| `research/` | one R record per research-gap search: source ledger, candidate cards, dossier, decisions | [CATALOG.md](research/CATALOG.md) for topics and lenses, [REPORT.html](research/REPORT.html) for a reading guide to most records, [README.md](research/README.md) for the files |
 | `paper/` | the CS 297 review paper on KV cache management, speculative decoding, and GPU underutilization, with its extraction notes and reviews | [main.pdf](paper/main.pdf) |
 | `colab/` | sets up a Colab VM that serves a model through vLLM behind a tunnel | [lab.ipynb](colab/lab.ipynb) |
 | `.audit/` | implementation and review records for E02 | |
@@ -19,7 +19,7 @@ experiment changes one thing and records its prediction before the first run.
 
 ## Status
 
-As of 2026-12-23.
+As of 2026-12-27.
 
 ### Experiments
 
@@ -46,10 +46,24 @@ E03 is reserved for a victim-selection policy that would follow E02.
 | [R06](research/R06-spec-decode-ops-lenses/dossier.md) | Speculative decoding | Measure first: does an independent draft model notice a faulty GPU? |
 | [R07](research/R07-lab-paper-assumptions/dossier.md) | All four topics | Measure first: what do tokens missing from a draft vocabulary cost on tool calls? |
 | [R08](research/R08-spec-decode-paper-gaps/dossier.md) | Speculative decoding | Measure first: can an MTP head draft on top of sparse self-speculation? |
+| [R08](research/R08-gpu-util-scale-gaps/dossier.md) | GPU underutilization | Measure first: does splitting one GPU between prefill and decode still win once the disaggregated pool is tuned? |
 | [R09](research/R09-gpu-underutilization/dossier.md) | GPU underutilization | No surviving candidate |
+| [R09](research/R09-inference-landscape-gaps/dossier.md) | Whole inference landscape | Measure first: what does herding cost when many routers do prefix-aware routing over one cache? |
+| [R10](research/R10-kv-lifecycle/dossier.md) | KV cache | Measure first: can a planner predict when lower KV precision hurts a hybrid model? |
+| [R11](research/R11-kv-speculation/dossier.md) | KV cache and speculative decoding | Measure first: can a serving team predict when speculation will cost more energy? |
+| [R12](research/R12-speculative-decoding/dossier.md) | Speculative decoding | Measure first: how often does discarding a batch's draft feedback, because one request is new, change a decision? |
+| [R13](research/R13-gpu-underutilization/dossier.md) | GPU underutilization | Measure first: when does an idle GPU resource cost a completed request? |
+| [R14](research/R14-scheduling-batching/dossier.md) | Scheduling and batching | Measure first: when can a public trace tell us which scheduler to use? Blocked on paired real data. |
+| [R15](research/R15-disaggregation/dossier.md) | Disaggregated inference | Measure first: can recovering one failed handoff cause another? |
+| [R16](research/R16-agentic-reasoning/dossier.md) | Reasoning and agentic workloads | Measure first: can replay tell us how many agents to admit? Blocked on live outcomes and serving hardware. |
+| [R17](research/R17-distributed-parallelism/dossier.md) | Distributed parallelism | Measure first: how much could switching GPU layouts ever win on real traffic? |
+| [R18](research/R18-distributed-inference/dossier.md) | Distributed inference | Measure first: can lost prefix reuse change the best way to split attention? |
 
-"Measure first" means one candidate survived review and needs a cheap test before any commitment. Only R03's has an
+"Measure first" means at least one candidate survived review and needs a cheap test before any commitment. Only R03's has an
 experiment so far. R02 was deleted; older notes still cite its candidate C8.
+
+R08 and R09 each name two records, from searches run separately. Cite those by folder name.
+REPORT.html leaves out `R08-spec-decode-paper-gaps` and `R09-gpu-underutilization`.
 
 ## Engine
 
