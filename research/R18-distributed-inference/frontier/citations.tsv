@@ -1,0 +1,229 @@
+via_DistServe_W4391045969	title	year	doi	OpenAlex	catalog_title_match
+refs	GPT-4 Technical Report	2023	https://doi.org/10.48550/arxiv.2303.08774	https://openalex.org/W4327810158	
+refs	LLaMA: Open and Efficient Foundation Language Models	2023	https://doi.org/10.48550/arxiv.2302.13971	https://openalex.org/W4322718191	
+refs	Evaluating Large Language Models Trained on Code	2021	https://doi.org/10.48550/arxiv.2107.03374	https://openalex.org/W3177813494	
+refs	Efficient Memory Management for Large Language Model Serving with PagedAttention	2023	https://doi.org/10.1145/3600006.3613165	https://openalex.org/W4387321091	
+refs	OPT: Open Pre-trained Transformer Language Models	2022	https://doi.org/10.48550/arxiv.2205.01068	https://openalex.org/W4229005866	
+refs	Code Llama: Open Foundation Models for Code	2023	https://doi.org/10.48550/arxiv.2308.12950	https://openalex.org/W4386185625	
+refs	Megatron-LM: Training Multi-Billion Parameter Language Models Using Model Parallelism	2019	https://doi.org/10.48550/arxiv.1909.08053	https://openalex.org/W2973727699	
+refs	GQA: Training Generalized Multi-Query Transformer Models from Multi-Head Checkpoints	2023	https://doi.org/10.18653/v1/2023.emnlp-main.298	https://openalex.org/W4389518760	L202
+refs	GPipe: Efficient Training of Giant Neural Networks using Pipeline Parallelism	2019	https://doi.org/10.48550/arxiv.1811.06965	https://openalex.org/W2901299405	
+refs	Ray: A Distributed Framework for Emerging AI Applications	2017	https://doi.org/10.48550/arxiv.1712.05889	https://openalex.org/W2780624097	
+refs	PipeDream: generalized pipeline parallelism for DNN training	2019	https://doi.org/10.1145/3341301.3359646	https://openalex.org/W2969388332	
+refs	FlexGen: High-Throughput Generative Inference of Large Language Models with a Single GPU	2023	https://doi.org/10.48550/arxiv.2303.06865	https://openalex.org/W4324297016	
+refs	Fundamentals of Queueing Theory	2018	https://doi.org/10.1002/9781119453765	https://openalex.org/W4292544546	
+refs	Alpa: Automating Inter- and Intra-Operator Parallelism for Distributed Deep Learning	2022	https://doi.org/10.48550/arxiv.2201.12023	https://openalex.org/W4226479682	L87
+refs	Serving DNNs like Clockwork: Performance Predictability from the Bottom Up	2020	https://doi.org/10.48550/arxiv.2006.02464	https://openalex.org/W3033527233	L89
+refs	LegoOS: a disseminated, distributed OS for hardware resource disaggregation	2018		https://openalex.org/W2899396876	
+refs	AlpaServe: Statistical Multiplexing with Model Parallelism for Deep Learning Serving	2023	https://doi.org/10.48550/arxiv.2302.11665	https://openalex.org/W4321853806	L86
+refs	SARATHI: Efficient LLM Inference by Piggybacking Decodes with Chunked Prefills	2023	https://doi.org/10.48550/arxiv.2308.16369	https://openalex.org/W4386395487	D482
+refs	World Model on Million-Length Video And Language With Blockwise RingAttention	2025	https://doi.org/10.48550/arxiv.2402.08268	https://openalex.org/W4391833450	
+refs	Fast Distributed Inference Serving for Large Language Models	2023	https://doi.org/10.48550/arxiv.2305.05920	https://openalex.org/W4376167141	L127
+refs	Pollux: Co-adaptive Cluster Scheduling for Goodput-Optimized Deep Learning	2020	https://doi.org/10.48550/arxiv.2008.12260	https://openalex.org/W3080451848	
+refs	TurboTransformers: an efficient GPU serving system for transformer models	2021	https://doi.org/10.1145/3437801.3441578	https://openalex.org/W3130716829	
+refs	Sia: Heterogeneity-aware, goodput-optimized ML-cluster scheduling	2023	https://doi.org/10.1145/3600006.3613175	https://openalex.org/W4387321109	
+refs	DéjàVu: KV-cache Streaming for Fast, Fault-tolerant Generative LLM Serving	2024	https://doi.org/10.48550/arxiv.2403.01876	https://openalex.org/W4392488876	L10
+refs	Mira: A Program-Behavior-Guided Far Memory System	2023	https://doi.org/10.1145/3600006.3613157	https://openalex.org/W4387321115	
+refs	HotGPT: How to Make Software Documentation More Useful with a Large Language Model?	2023	https://doi.org/10.1145/3593856.3595910	https://openalex.org/W4381611512	
+refs	DistMind: Efficient Resource Disaggregation for Deep Learning Workloads	2024	https://doi.org/10.1109/tnet.2024.3355010	https://openalex.org/W4391164389	
+refs	Make It Real: An End-to-End Implementation of A Physically Disaggregated Data Center	2023	https://doi.org/10.1145/3606557.3606559	https://openalex.org/W4382395298	
+cites	HybridFlow: A Flexible and Efficient RLHF Framework	2025	https://doi.org/10.1145/3689031.3696075	https://openalex.org/W4403883066	
+cites	Taming Throughput-Latency Tradeoff in LLM Inference with Sarathi-Serve	2024	https://doi.org/10.48550/arxiv.2403.02310	https://openalex.org/W4392489911	L90
+cites	A Survey on Efficient Inference for Large Language Models	2024	https://doi.org/10.48550/arxiv.2404.14294	https://openalex.org/W4395065783	D1203
+cites	CacheBlend: Fast Large Language Model Serving for RAG with Cached Knowledge Fusion	2025	https://doi.org/10.1145/3689031.3696098	https://openalex.org/W4408848702	
+cites	CacheGen: KV Cache Compression and Streaming for Fast Large Language Model Serving	2024	https://doi.org/10.1145/3651890.3672274	https://openalex.org/W4401176373	
+cites	A Review on Edge Large Language Models: Design, Execution, and Applications	2025	https://doi.org/10.1145/3719664	https://openalex.org/W4407881031	
+cites	Atom: Low-bit Quantization for Efficient and Accurate LLM Serving	2023	https://doi.org/10.48550/arxiv.2310.19102	https://openalex.org/W4388093177	
+cites	Mooncake: A KVCache-centric Disaggregated Architecture for LLM Serving	2026	https://doi.org/10.1145/3773772	https://openalex.org/W4416249188	
+cites	Fast Distributed Inference Serving for Large Language Models	2023	https://doi.org/10.48550/arxiv.2305.05920	https://openalex.org/W4376167141	L127
+cites	LMCache: An Efficient KV Cache Layer for Enterprise-Scale LLM Inference	2025	https://doi.org/10.48550/arxiv.2510.09665	https://openalex.org/W4417150458	
+cites	RAGCache: Efficient Knowledge Caching for Retrieval-Augmented Generation	2025	https://doi.org/10.1145/3768628	https://openalex.org/W4414371540	
+cites	BurstGPT: A Real-World Workload Dataset to Optimize LLM Serving Systems	2025	https://doi.org/10.1145/3711896.3737413	https://openalex.org/W4412875469	D1088
+cites	Mixture-of-Recursions: Learning Dynamic Recursive Depths for Adaptive Token-Level Computation	2025	https://doi.org/10.52202/085713-3229	https://openalex.org/W7197044712	
+cites	Resource-efficient Algorithms and Systems of Foundation Models: A Survey	2025	https://doi.org/10.1145/3706418	https://openalex.org/W4404862388	
+cites	Towards Efficient Generative Large Language Model Serving: A Survey from Algorithms to Systems	2025	https://doi.org/10.1145/3754448	https://openalex.org/W4412915583	
+cites	Vidur: A Large-Scale Simulation Framework For LLM Inference	2024	https://doi.org/10.48550/arxiv.2405.05465	https://openalex.org/W4396822035	
+cites	LoongServe: Efficiently Serving Long-Context Large Language Models with Elastic Sequence Parallelism	2024	https://doi.org/10.1145/3694715.3695948	https://openalex.org/W4404401017	L125
+cites	RetrievalAttention: Accelerating Long-Context LLM Inference via Vector Retrieval	2025	https://doi.org/10.52202/085713-1816	https://openalex.org/W4403709537	
+cites	ShuffleInfer: Disaggregate LLM Inference for Mixed Downstream Workloads	2025	https://doi.org/10.1145/3732941	https://openalex.org/W4409963643	
+cites	Parrot: Efficient Serving of LLM-based Applications with Semantic Variable	2024	https://doi.org/10.48550/arxiv.2405.19888	https://openalex.org/W4399252473	
+cites	dKV-Cache: The Cache for Diffusion Language Models	2025	https://doi.org/10.52202/085713-4984	https://openalex.org/W4415329327	
+cites	vAttention: Dynamic Memory Management for Serving LLMs without PagedAttention	2025	https://doi.org/10.1145/3669940.3707256	https://openalex.org/W4407217670	
+cites	From Human Memory to AI Memory: A Survey on Memory Mechanisms in the Era of LLMs	2025	https://doi.org/10.48550/arxiv.2504.15965	https://openalex.org/W4415064627	
+cites	A Comprehensive Survey in LLM(-Agent) Full Stack Safety: Data, Training and Deployment	2025	https://doi.org/10.48550/arxiv.2504.15585	https://openalex.org/W4417299422	
+cites	A Survey on Large Language Model Acceleration based on KV Cache Management	2025	https://doi.org/10.48550/arxiv.2412.19442	https://openalex.org/W4405902850	D1192
+cites	From Decoding to Meta-Generation: Inference-time Algorithms for Large Language Models	2024	https://doi.org/10.48550/arxiv.2406.16838	https://openalex.org/W4400024829	
+cites	Fast On-device LLM Inference with NPUs	2025	https://doi.org/10.1145/3669940.3707239	https://openalex.org/W4407196790	
+cites	A Survey of Efficient Reasoning for Large Reasoning Models: Language, Multimodality, and Beyond	2025	https://doi.org/10.48550/arxiv.2503.21614	https://openalex.org/W4415063194	
+cites	NanoFlow: Towards Optimal Large Language Model Serving Throughput	2024	https://doi.org/10.48550/arxiv.2408.12757	https://openalex.org/W4402698921	L312
+cites	Efficient LLM Scheduling by Learning to Rank	2024	https://doi.org/10.52202/079017-1882	https://openalex.org/W4415797367	
+cites	DSpark: Confidence-Scheduled Speculative Decoding with Semi-Autoregressive Generation	2026	https://doi.org/10.48550/arxiv.2607.05147	https://openalex.org/W7167612858	
+cites	LLM Inference Serving: Survey of Recent Advances and Opportunities	2024	https://doi.org/10.1109/hpec62836.2024.10938426	https://openalex.org/W4409131852	D1200
+cites	Helix: Serving Large Language Models over Heterogeneous GPUs and Network via Max-Flow	2025	https://doi.org/10.1145/3669940.3707215	https://openalex.org/W4407218342	L111
+cites	MemServe: Context Caching for Disaggregated LLM Serving with Elastic Memory Pool	2024	https://doi.org/10.48550/arxiv.2406.17565	https://openalex.org/W4400104234	D506
+cites	PQCache: Product Quantization-based KVCache for Long Context LLM Inference	2025	https://doi.org/10.1145/3725338	https://openalex.org/W4411403450	
+cites	MagicDec: Breaking the Latency-Throughput Tradeoff for Long Context Generation with Speculative Decoding	2025	https://doi.org/10.48550/arxiv.2408.11049	https://openalex.org/W4402696815	
+cites	Infinite-LLM: Efficient LLM Service for Long Context with DistAttention and Distributed KVCache	2024	https://doi.org/10.48550/arxiv.2401.02669	https://openalex.org/W4390690436	D1173
+cites	Stateful Large Language Model Serving with Pensieve	2025	https://doi.org/10.1145/3689031.3696086	https://openalex.org/W4408847395	
+cites	Insights into DeepSeek-V3: Scaling Challenges and Reflections on Hardware for AI Architectures	2025	https://doi.org/10.1145/3695053.3731412	https://openalex.org/W4411486231	
+cites	Continuum: Efficient and Robust Multi-Turn LLM Agent Scheduling with KV Cache Time-to-Live	2025	https://doi.org/10.48550/arxiv.2511.02230	https://openalex.org/W7104000765	
+cites	InferCept: Efficient Intercept Support for Augmented Large Language Model Inference	2024	https://doi.org/10.48550/arxiv.2402.01869	https://openalex.org/W4391591762	
+cites	PEARL: Parallel Speculative Decoding with Adaptive Draft Length	2025	https://doi.org/10.48550/arxiv.2408.11850	https://openalex.org/W4403160596	
+cites	POD-A ttention: Unlocking Full Prefill-Decode Overlap for Faster LLM Inference	2025	https://doi.org/10.1145/3676641.3715996	https://openalex.org/W4408903522	
+cites	KVCache Cache in the Wild: Characterizing and Optimizing KVCache Cache at a Large Cloud Provider	2025	https://doi.org/10.48550/arxiv.2506.02634	https://openalex.org/W4415133953	D1075
+cites	PIM Is All You Need: A CXL-Enabled GPU-Free System for Large Language Model Inference	2025	https://doi.org/10.1145/3676641.3716267	https://openalex.org/W4407425079	D741
+cites	Energy Considerations of Large Language Model Inference and Efficiency Optimizations	2025	https://doi.org/10.18653/v1/2025.acl-long.1563	https://openalex.org/W4412889635	
+cites	The ML.ENERGY Benchmark: Toward Automated Inference Energy Measurement and Optimization	2025	https://doi.org/10.52202/085713-3652	https://openalex.org/W4417511869	
+cites	TAPAS: Thermal- and Power-Aware Scheduling for LLM Inference in Cloud Platforms	2025	https://doi.org/10.1145/3676641.3716025	https://openalex.org/W4408894415	D995
+cites	StreamRL: Scalable, Heterogeneous, and Elastic RL for LLMs with Disaggregated Stream Generation	2025	https://doi.org/10.48550/arxiv.2504.15930	https://openalex.org/W4414633748	
+cites	DéjàVu: KV-cache Streaming for Fast, Fault-tolerant Generative LLM Serving	2024	https://doi.org/10.48550/arxiv.2403.01876	https://openalex.org/W4392488876	L10
+cites	Efficiently Scaling LLM Reasoning with Certaindex	2024	https://doi.org/10.48550/arxiv.2412.20993	https://openalex.org/W4405957588	
+cites	InstAttention: In-Storage Attention Offloading for Cost-Effective Long-Context LLM Inference	2025	https://doi.org/10.1109/hpca61900.2025.00113	https://openalex.org/W4409248688	
+cites	Queue Management for SLO-Oriented Large Language Model Serving	2024	https://doi.org/10.1145/3698038.3698523	https://openalex.org/W4404386015	
+cites	Optimizing RLHF Training for Large Language Models with Stage Fusion	2024	https://doi.org/10.48550/arxiv.2409.13221	https://openalex.org/W4403795281	
+cites	Foundations of Large Language Models	2025	https://doi.org/10.48550/arxiv.2501.09223	https://openalex.org/W4406530430	
+cites	LLMServingSim: A HW/SW Co-Simulation Infrastructure for LLM Inference Serving at Scale	2024	https://doi.org/10.1109/iiswc63097.2024.00012	https://openalex.org/W4404848672	
+cites	Serving Large Language Models on Huawei CloudMatrix384	2025	https://doi.org/10.48550/arxiv.2506.12708	https://openalex.org/W4417536562	D395
+cites	ServeGen: Workload Characterization and Generation of Large Language Model Serving in Production	2025	https://doi.org/10.48550/arxiv.2505.09999	https://openalex.org/W4416130616	D737
+cites	NEO: Saving GPU Memory Crisis with CPU Offloading for Online LLM Inference	2024	https://doi.org/10.48550/arxiv.2411.01142	https://openalex.org/W4404351261	
+cites	Andes: Defining and Enhancing Quality-of-Experience in LLM-Based Text Streaming Services	2024	https://doi.org/10.48550/arxiv.2404.16283	https://openalex.org/W4395686786	
+cites	The Cost of Dynamic Reasoning: Demystifying AI Agents and Test-Time Scaling from an AI Infrastructure Perspective	2026	https://doi.org/10.1109/hpca68181.2026.11408569	https://openalex.org/W7133534962	
+cites	throttLL’eM: Predictive GPU Throttling for Energy Efficient LLM Inference Serving	2025	https://doi.org/10.1109/hpca61900.2025.00103	https://openalex.org/W4409248836	
+cites	Characterizing Mobile SoC for Accelerating Heterogeneous LLM Inference	2025	https://doi.org/10.1145/3731569.3764808	https://openalex.org/W4414736038	
+cites	TraceLab: Characterizing Coding Agent Workloads for LLM Serving	2026	https://doi.org/10.48550/arxiv.2606.30560	https://openalex.org/W7166707533	D1044
+cites	ReaL: Efficient RLHF Training of Large Language Models with Parameter Reallocation	2024	https://doi.org/10.48550/arxiv.2406.14088	https://openalex.org/W4399911489	
+cites	EcoServe: Designing Carbon-Aware AI Inference Systems	2025	https://doi.org/10.48550/arxiv.2502.05043	https://openalex.org/W4407310199	D1081
+cites	H 2 -LLM: Hardware-Dataflow Co-Exploration for Heterogeneous Hybrid-Bonding-based Low-Batch LLM Inference	2025	https://doi.org/10.1145/3695053.3731008	https://openalex.org/W4411485931	
+cites	Step-3 is Large yet Affordable: Model-system Co-design for Cost-effective Decoding	2025	https://doi.org/10.48550/arxiv.2507.19427	https://openalex.org/W4417265929	
+cites	MegaScale-Infer: Serving Mixture-of-Experts at Scale with Disaggregated Expert Parallelism	2025	https://doi.org/10.48550/arxiv.2504.02263	https://openalex.org/W4416123554	D400
+cites	Towards End-to-End Optimization of LLM-based Applications with Ayo	2025	https://doi.org/10.1145/3676641.3716278	https://openalex.org/W4408901326	
+cites	Prism: Cost-Efficient Multi-LLM Serving via GPU Memory Ballooning	2025	https://doi.org/10.48550/arxiv.2505.04021	https://openalex.org/W4416011790	
+cites	M od S erve: Modality- and Stage-Aware Resource Disaggregation for Scalable Multimodal Model Serving	2025	https://doi.org/10.1145/3772052.3772254	https://openalex.org/W7123919272	L238
+cites	The Best Instruction-Tuning Data are Those That Fit	2025	https://doi.org/10.52202/085713-4717	https://openalex.org/W4407247345	
+cites	Taming Latency-Memory Trade-Off in MoE-Based LLM Serving via Fine-Grained Expert Offloading	2026	https://doi.org/10.1145/3767295.3769319	https://openalex.org/W7155538430	
+cites	SpInfer: Leveraging Low-Level Sparsity for Efficient Large Language Model Inference on GPUs	2025	https://doi.org/10.1145/3689031.3717481	https://openalex.org/W4408891420	
+cites	ExpertFlow: Efficient Mixture-of-Experts Inference via Predictive Expert Caching and Token Scheduling	2026	https://doi.org/10.1145/3770743.3804292	https://openalex.org/W4404308452	
+cites	Energy Considerations of Large Language Model Inference and Efficiency Optimizations	2025	https://doi.org/10.48550/arxiv.2504.17674	https://openalex.org/W4415307805	
+cites	LLM-42: Enabling Determinism in LLM Inference with Verified Speculation	2026	https://doi.org/10.1145/3830418.3843901	https://openalex.org/W7125770334	
+cites	ThunderAgent: A Simple, Fast and Program-Aware Agentic Inference System	2026	https://doi.org/10.48550/arxiv.2602.13692	https://openalex.org/W7129273474	D649
+cites	Compute Or Load KV Cache? Why Not Both?	2025	https://doi.org/10.48550/arxiv.2410.03065	https://openalex.org/W4403885583	
+cites	AdaServe: Accelerating Multi-SLO LLM Serving with SLO-Customized Speculative Decoding	2026	https://doi.org/10.1145/3767295.3769315	https://openalex.org/W7155545501	
+cites	DeepServe: Serverless Large Language Model Serving at Scale	2025	https://doi.org/10.48550/arxiv.2501.14417	https://openalex.org/W4406840981	D1163
+cites	A Survey on Inference Engines for Large Language Models: Perspectives on Optimization and Efficiency	2026	https://doi.org/10.1145/3803798	https://openalex.org/W7143288749	D1189
+cites	WaferLLM: Large Language Model Inference at Wafer Scale	2025	https://doi.org/10.48550/arxiv.2502.04563	https://openalex.org/W4407308982	
+cites	RetroInfer: A Vector Storage Engine for Scalable Long-Context LLM Inference	2026	https://doi.org/10.14778/3796195.3796212	https://openalex.org/W4415246034	
+cites	Optimizing LLM Inference: Fluid-Guided Online Scheduling with Memory Constraints	2025	https://doi.org/10.2139/ssrn.5195463	https://openalex.org/W4409215440	
+cites	Queueing, Predictions, and Large Language Models: Challenges and Open Problems	2025	https://doi.org/10.1287/stsy.2025.0106	https://openalex.org/W4412572711	
+cites	METIS: Fast Quality-Aware RAG Systems with Configuration Adaptation	2025	https://doi.org/10.1145/3731569.3764855	https://openalex.org/W4414735868	
+cites	JITServe: SLO-aware LLM Serving with Imprecise Request Information	2025	https://doi.org/10.48550/arxiv.2504.20068	https://openalex.org/W4417167300	L31
+cites	PrefillOnly: An Inference Engine for Prefill-only Workloads in Large Language Model Applications	2025	https://doi.org/10.1145/3731569.3764834	https://openalex.org/W4414736234	
+cites	AIBrix: Towards Scalable, Cost-Effective Large Language Model Inference Infrastructure	2025	https://doi.org/10.48550/arxiv.2504.03648	https://openalex.org/W4416123688	
+cites	HexGen-2: Disaggregated Generative Inference of LLMs in Heterogeneous Environment	2025	https://doi.org/10.48550/arxiv.2502.07903	https://openalex.org/W4407569479	L113
+cites	ConServe: Fine-Grained GPU Harvesting for LLM Online and Offline Co-Serving	2026	https://doi.org/10.48550/arxiv.2410.01228	https://openalex.org/W4403883633	
+cites	DeltaZip: Efficient Serving of Multiple Full-Model-Tuned LLMs	2025	https://doi.org/10.1145/3689031.3717468	https://openalex.org/W4408847367	
+cites	Online Scheduling for LLM Inference with KV Cache Constraints	2025	https://doi.org/10.48550/arxiv.2502.07115	https://openalex.org/W4407424128	
+cites	SLOs-Serve: Optimized Serving of Multi-SLO LLMs	2025	https://doi.org/10.48550/arxiv.2504.08784	https://openalex.org/W4415152247	
+cites	Towards Efficient Large Language Model Serving: A Survey on System-Aware KV Cache Optimization	2026	https://doi.org/10.18653/v1/2026.findings-acl.1916	https://openalex.org/W4415159602	D922
+cites	Bullet: Boosting GPU Utilization for LLM Serving via Dynamic Spatial-Temporal Orchestration	2026	https://doi.org/10.1145/3779212.3790135	https://openalex.org/W7134930092	
+cites	Efficiently Serving Large Multimodal Models Using EPD Disaggregation	2025	https://doi.org/10.48550/arxiv.2501.05460	https://openalex.org/W4406316555	
+cites	WSC-LLM: Efficient LLM Service and Architecture Co-exploration for Wafer-scale Chips	2025	https://doi.org/10.1145/3695053.3731101	https://openalex.org/W4411486513	
+cites	No Request Left Behind: Tackling Heterogeneity in Long-Context LLM Inference with Medha	2026	https://doi.org/10.1145/3815789.3827962	https://openalex.org/W4408955204	D474
+cites	AdaSpec: Adaptive Speculative Decoding for Fast, SLO-Aware Large Language Model Serving	2025	https://doi.org/10.1145/3772052.3772239	https://openalex.org/W7123863483	
+cites	BlendServe: Optimizing Offline Inference with Resource-Aware Batching	2026	https://doi.org/10.1145/3779212.3790133	https://openalex.org/W7134959815	
+cites	Lincoln: Real-Time 50~100B LLM Inference on Consumer Devices with LPDDR-Interfaced, Compute-Enabled Flash Memory	2025	https://doi.org/10.1109/hpca61900.2025.00128	https://openalex.org/W4409248462	
+cites	KV Cache Transform Coding for Compact Storage in LLM Inference	2026	https://doi.org/10.48550/arxiv.2511.01815	https://openalex.org/W4416440225	
+cites	LIMINAL: Exploring The Frontiers of LLM Decode Performance	2025	https://doi.org/10.48550/arxiv.2507.14397	https://openalex.org/W4416330769	D733
+cites	Taming the Titans: A Survey of Efficient LLM Inference Serving	2025	https://doi.org/10.48550/arxiv.2504.19720	https://openalex.org/W4416905144	D1190
+cites	semi-PD: Towards Efficient LLM Serving via Phase-Wise Disaggregated Computation and Unified Storage	2025	https://doi.org/10.48550/arxiv.2504.19867	https://openalex.org/W4416914153	D914
+cites	Towards High-Goodput LLM Serving with Prefill-decode Multiplexing	2026	https://doi.org/10.1145/3779212.3790236	https://openalex.org/W7134958818	
+cites	HydraServe: Minimizing Cold Start Latency for Serverless LLM Serving in Public Clouds	2025	https://doi.org/10.48550/arxiv.2502.15524	https://openalex.org/W4414786459	L50
+cites	LongCat-Flash-Thinking-2601 Technical Report	2026	https://doi.org/10.48550/arxiv.2601.16725	https://openalex.org/W7125714233	
+cites	vLLM-Omni: Fully Disaggregated Serving for Any-to-Any Multimodal Models	2026	https://doi.org/10.48550/arxiv.2602.02204	https://openalex.org/W7127437553	
+cites	Efficient LLM Serving for Agentic Workflows: A Data Systems Perspective	2026	https://doi.org/10.1145/3802046	https://openalex.org/W7161545122	D1136
+cites	AIConfigurator: Lightning-Fast Configuration Optimization for Multi-Framework LLM Serving	2026	https://doi.org/10.48550/arxiv.2601.06288	https://openalex.org/W7123792039	L107
+cites	Beluga: A CXL-Based Memory Architecture for Scalable and Efficient LLM KVCache Management	2026	https://doi.org/10.1145/3786627	https://openalex.org/W7151394422	
+cites	LLMServingSim 2.0: A Unified Simulator for Heterogeneous and Disaggregated LLM Serving Infrastructure	2026	https://doi.org/10.1109/ispass69572.2026.00012	https://openalex.org/W7162458303	
+cites	DualPath: Accelerating Agentic LLM Inference by Harvesting Disaggregated KV-Cache Storage I/O	2026	https://doi.org/10.1145/3789240.3829159	https://openalex.org/W7202171793	
+cites	Idleness is Relative: Exploiting Tool-Call Idle Windows for Offloading in Agentic Systems with MORI	2026	https://doi.org/10.48550/arxiv.2606.00866	https://openalex.org/W7163160694	
+cites	CacheWise: Understanding Workloads and Optimizing KVCache Management for Efficiently Serving LLM Coding Agents	2026	https://doi.org/10.48550/arxiv.2606.16824	https://openalex.org/W7164912580	D1048
+cites	APEX: An extensible and dynamism-aware simulator for automated parallel execution in LLM serving	2026	https://doi.org/10.1016/j.jpdc.2026.105350	https://openalex.org/W7150971697	D1166
+cites	Seeing Is Coding: On the Effectiveness of Vision Language Models in Code Understanding	2026	https://doi.org/10.1145/3832167	https://openalex.org/W7127268153	
+cites	HiSparse: Scaling Sparse-Attention Decoding with Hierarchical KV Cache Management	2026	https://doi.org/10.48550/arxiv.2608.07009	https://openalex.org/W7202122961	
+cites	Cascadia: An Efficient Cascade Serving System for Large Language Models	2026	https://doi.org/10.48550/arxiv.2506.04203	https://openalex.org/W6910386227	D1074
+cites	Prefill-as-a-Service: KVCache of Next-Generation Models Could Go Cross-Datacenter	2026	https://doi.org/10.48550/arxiv.2604.15039	https://openalex.org/W7154723983	
+cites	FlashAccel: Leveraging High-Bandwidth Flash (HBF) for High-Throughput LLM Inference	2026	https://doi.org/10.48550/arxiv.2607.10186	https://openalex.org/W7168247275	D588
+cites	SpecBranch: Speculative Decoding via Hybrid Drafting and Rollback-Aware Branch Parallelism	2026	https://doi.org/10.48550/arxiv.2506.01979	https://openalex.org/W4416256575	
+cites	Double: Breaking the Acceleration Limit via Double Retrieval Speculative Parallelism	2026	https://doi.org/10.18653/v1/2026.acl-long.879	https://openalex.org/W7166852295	
+cites	FlexPipe: Adapting Dynamic LLM Serving Through Inflight Pipeline Refactoring in Fragmented Serverless Clusters	2026	https://doi.org/10.1145/3767295.3769316	https://openalex.org/W4415256993	
+cites	Z ip S erv: Fast and Memory-Efficient LLM Inference with Hardware-Aware Lossless Compression	2026	https://doi.org/10.1145/3779212.3790250	https://openalex.org/W7134949827	D1135
+cites	SwiftSpec: Disaggregated Speculative Decoding and Fused Kernels for Low-Latency LLM Inference	2026	https://doi.org/10.1145/3779212.3790246	https://openalex.org/W7134898416	
+cites	UltraEP: Unleash MoE Training and Inference on Rack-Scale Nodes with Near-Optimal Load Balancing	2026	https://doi.org/10.48550/arxiv.2606.04101	https://openalex.org/W7163556042	L239
+cites	On Evaluating Performance of LLM Inference Systems	2026	https://doi.org/10.1145/3815789.3827963	https://openalex.org/W4414689486	
+cites	Speculative Speculative Decoding	2026	https://doi.org/10.48550/arxiv.2603.03251	https://openalex.org/W7133563540	
+cites	Event Tensor: A Unified Abstraction for Compiling Dynamic Megakernel	2026	https://doi.org/10.48550/arxiv.2604.13327	https://openalex.org/W7154592647	D1130
+cites	KVServe: Service-Aware KV Cache Compression for Communication-Efficient Disaggregated LLM Serving	2026	https://doi.org/10.1145/3789240.3829139	https://openalex.org/W7202208671	
+cites	HEXGEN-FLOW: Optimizing LLM Inference Request Scheduling for Agentic Text-to-SQL	2026	https://doi.org/10.1109/icde65706.2026.00134	https://openalex.org/W4415933363	D1003
+cites	PDTrim: Targeted Pruning for Prefill-Decode Disaggregation in Inference	2026	https://doi.org/10.18653/v1/2026.acl-long.1842	https://openalex.org/W4416257299	
+cites	DualMap: Enabling Both Cache Affinity and Load Balancing for Distributed LLM Serving	2026	https://doi.org/10.48550/arxiv.2602.06502	https://openalex.org/W7128373965	D931
+cites	Token Economics for LLM Agents: A Dual-View Study from Computing and Economics	2026	https://doi.org/10.48550/arxiv.2605.09104	https://openalex.org/W7160892006	
+cites	Scheduling LLM Inference with Uncertainty-Aware Output Length Predictions	2026	https://doi.org/10.48550/arxiv.2604.00499	https://openalex.org/W7148542712	
+cites	KUNSERVE: Parameter-centric Memory Management for Efficient Memory Overloading Handling in LLM Serving	2026	https://doi.org/10.1145/3767295.3769348	https://openalex.org/W7155531600	L144
+cites	MarginGate: Sparse Margin-Triggered Verification for Batch-Invariant LLM Inference	2026	https://doi.org/10.48550/arxiv.2605.30218	https://openalex.org/W7162801735	
+cites	StaleFlow: Staleness-Aware Data Management for Mitigating Data Skewness in Fully Disaggregated RL Post-Training	2026	https://doi.org/10.1145/3837125	https://openalex.org/W7214703020	
+cites	TokenScale: Timely and Accurate Autoscaling for Disaggregated LLM Serving with Token Velocity	2026	https://doi.org/10.1145/3828161.3857885	https://openalex.org/W4417029031	D1068
+cites	VectorLiteRAG: Latency-Aware and Fine-Grained Resource Partitioning for Efficient RAG	2026	https://doi.org/10.1109/hpca68181.2026.11408552	https://openalex.org/W7133536271	
+cites	Network Edge Inference for Large Language Models: Principles, Techniques, and Opportunities	2026	https://doi.org/10.1145/3809166	https://openalex.org/W7155532152	D1179
+cites	SplitZip: Ultra Fast Lossless KV Compression for Disaggregated LLM Serving	2026	https://doi.org/10.48550/arxiv.2605.01708	https://openalex.org/W7160240083	
+cites	Frontier: Towards Comprehensive and Accurate LLM Inference Simulation	2026	https://doi.org/10.48550/arxiv.2605.21312	https://openalex.org/W7162010250	D612
+cites	TokenFlow: Responsive LLM Text Streaming Serving under Request Burst via Preemptive Scheduling	2026	https://doi.org/10.1145/3767295.3769328	https://openalex.org/W4415981663	D1153
+cites	SAGA: Workflow-Atomic Scheduling for AI Agent Inference on GPU Clusters	2026	https://doi.org/10.48550/arxiv.2605.00528	https://openalex.org/W7160098370	
+cites	BlitzScale: Fast and Live Large Model Autoscaling with O(1) Host Caching	2026	https://doi.org/10.1145/3807606	https://openalex.org/W7160649115	
+cites	A Year in LLM Serving: Workload Evolution, Caching and Load-Balancing	2026	https://doi.org/10.48550/arxiv.2608.13573	https://openalex.org/W7203655755	D1028
+cites	StreamingThinker: Large Language Models Can Think While Reading	2026	https://doi.org/10.48550/arxiv.2510.17238	https://openalex.org/W4415962952	
+cites	A Cost-Effective Near-Storage Processing Solution for Offline Inference of Long-Context LLMs	2026	https://doi.org/10.1145/3779212.3790119	https://openalex.org/W7134934897	
+cites	FastTTS: Accelerating Test-Time Scaling for Edge LLM Reasoning	2026	https://doi.org/10.1145/3779212.3790161	https://openalex.org/W7134947122	
+cites	Simple is Better: Multiplication May Be All You Need for LLM Request Scheduling	2026	https://doi.org/10.48550/arxiv.2603.15202	https://openalex.org/W7138388636	
+cites	HYPIC: Position-Independent Caching for Hybrid-Attention LLM Serving	2026	https://doi.org/10.1145/3828523.3857127	https://openalex.org/W7167221155	D1119
+cites	CoRun: Padding is Simple and Efficient for Deterministic LLM Inference	2026	https://doi.org/10.48550/arxiv.2608.14376	https://openalex.org/W7203603823	
+cites	ScaleDoc: Scaling LLM-based Predicates over Large Document Collections	2026	https://doi.org/10.1145/3802106	https://openalex.org/W4415089932	
+cites	Efficient Multi-round LLM Inference over Disaggregated Serving	2026	https://doi.org/10.48550/arxiv.2602.14516	https://openalex.org/W7129366143	
+cites	DOPD: A Dynamic PD-Disaggregation Architecture for Maximizing Goodput in LLM Inference Serving	2026	https://doi.org/10.1109/tsc.2026.3670011	https://openalex.org/W7133358891	D672
+cites	Not All Prefills Are Equal: PPD Disaggregation for Multi-turn LLM Serving	2026	https://doi.org/10.48550/arxiv.2603.13358	https://openalex.org/W7138268496	
+cites	Rearchitecting the Datacenter Lifecycle for AI	2026	https://doi.org/10.1109/isca66397.2026.00029	https://openalex.org/W7172452802	
+cites	DuetServe: Harmonizing Prefill and Decode for LLM Serving via Adaptive GPU Multiplexing	2026	https://doi.org/10.48550/arxiv.2511.04791	https://openalex.org/W4416268994	
+cites	Vegas: Self-Speculative Decoding with Verification-Guided Sparse Attention	2026	https://doi.org/10.48550/arxiv.2602.07223	https://openalex.org/W7128515082	
+cites	DualScale: Energy-Efficient Disaggregated LLM Serving via Phase-Aware Placement and DVFS	2026	https://doi.org/10.48550/arxiv.2602.18755	https://openalex.org/W7131450292	D1060
+cites	Compute-Optimal Resource Allocation for Distributed Large Language Model Inference in Cloud-Scale Intelligent Systems	2026	https://doi.org/10.1109/isdfs69419.2026.11458958	https://openalex.org/W7151946402	
+cites	Generative AI at the Edge: A Comprehensive Survey of Architectures, Hardware and Applications	2026	https://doi.org/10.1145/3829079	https://openalex.org/W7167630815	
+cites	Patterns Behind Chaos: Forecasting Data Movement for Efficient Large-Scale Moe LLM Inference	2026	https://doi.org/10.1109/isca66397.2026.00021	https://openalex.org/W4414977076	D1072
+cites	MoE-Lens: Towards the Hardware Limit of High-Throughput MoE LLM Serving Under Resource Constraints	2026	https://doi.org/10.1145/3806645.3807594	https://openalex.org/W4415156364	
+cites	MACKO: Sparse Matrix-Vector Multiplication for Low Sparsity	2026	https://doi.org/10.48550/arxiv.2511.13061	https://openalex.org/W4416378575	
+cites	VeriCache: Turning Lossy KV Cache into Lossless LLM Inference	2026	https://doi.org/10.48550/arxiv.2605.17613	https://openalex.org/W7161735677	
+cites	BROS: Efficient LLM Serving on Hybrid Real-time and Best-effort Requests	2026	https://doi.org/10.1109/infocom59046.2026.11571463	https://openalex.org/W7166564882	
+cites	When Latent Agents Lie: KV-Cache Integrity in Multi-Agent LLM Collaboration	2026	https://doi.org/10.48550/arxiv.2606.28958	https://openalex.org/W7166663293	
+cites	$\mathrm{P}^{3}$-LLM: An Integrated NPU-PIM Accelerator for Edge LLM Inference Using Hybrid Numerical Formats	2026	https://doi.org/10.1109/isca66397.2026.00055	https://openalex.org/W7172417191	
+cites	BrownoutServe: SLO-Aware Inference Serving Under Bursty Workloads for MoE-Based LLMs	2026	https://doi.org/10.1109/tc.2026.3655019	https://openalex.org/W4414878473	
+cites	ScaleSim: Serving Large-Scale Multi-Agent Simulation with Invocation Distance-Based Memory Management	2026	https://doi.org/10.48550/arxiv.2601.21473	https://openalex.org/W7126190474	
+cites	VoltanaLLM: Energy-Efficient and SLO-Aware Disaggregated LLM Serving via Adaptive Frequency Control Íand State-Space Routing	2026	https://doi.org/10.23919/isc.2026.11520495	https://openalex.org/W7163868207	
+cites	Dynamic Compute and Network Orchestration for Disaggregated RL	2026	https://doi.org/10.1145/3789240.3829124	https://openalex.org/W7202180734	
+cites	Towards Green AI: Decoding the Energy of LLM Inference in Software Development	2026	https://doi.org/10.48550/arxiv.2602.05712	https://openalex.org/W7127953631	
+cites	Rethinking Latency Denial-of-Service: Attacking the LLM Serving Framework, Not the Model	2026	https://doi.org/10.48550/arxiv.2602.07878	https://openalex.org/W7128483310	
+cites	Agent Memory Below the Prompt: Persistent Q4 KV Cache for Multi-Agent LLM Inference on Edge Devices	2026	https://doi.org/10.48550/arxiv.2603.04428	https://openalex.org/W7134067181	
+cites	Heddle: A Distributed Orchestration System for Agentic RL Rollout	2026	https://doi.org/10.48550/arxiv.2603.28101	https://openalex.org/W7147284941	
+cites	MemExplorer: Navigating the Heterogeneous Memory Design Space for Agentic Inference NPUs	2026	https://doi.org/10.48550/arxiv.2604.16007	https://openalex.org/W7155016287	
+cites	Pythia: Exploiting Workflow Predictability for Efficient Agent-Native LLM Serving	2026	https://doi.org/10.48550/arxiv.2604.25899	https://openalex.org/W7157540377	D1054
+cites	TurboServe: Serving Streaming Video Generation Efficiently and Economically	2026	https://doi.org/10.48550/arxiv.2606.19271	https://openalex.org/W7165144056	D924
+cites	PEEK: Predictive Queue-Informed KV Cache Management for LLM Serving	2026	https://doi.org/10.48550/arxiv.2607.02525	https://openalex.org/W7167617352	D1117
+cites	Opus: Photonic Rail-Optimized Fabric in ML Datacenters	2026	https://doi.org/10.1145/3789240.3829187	https://openalex.org/W7167724595	
+cites	SMetric: Rethink LLM Scheduling for Serving Agents with Balanced Session-centric Scheduling	2026	https://doi.org/10.48550/arxiv.2607.08565	https://openalex.org/W7167886447	
+cites	What to Keep, What to Forget: A Rate--Distortion View of Memory Compaction in LLMs and Agents	2026	https://doi.org/10.48550/arxiv.2607.08032	https://openalex.org/W7167939046	
+cites	eLLM: Elastic Memory Management Framework for Efficient LLM Serving	2026	https://doi.org/10.1145/3770743.3804144	https://openalex.org/W4415333510	
+cites	OServe: Accelerating LLM Serving via Spatial-Temporal Workload Orchestration	2026	https://doi.org/10.48550/arxiv.2602.12151	https://openalex.org/W7128779120	D928
+cites	Shift Parallelism: Low-Latency, High-Throughput LLM Inference for Dynamic Workloads	2026	https://doi.org/10.1145/3779212.3790219	https://openalex.org/W7134918311	L121
+cites	Characterizing CPU-Induced Slowdowns in Multi-GPU LLM Inference	2026	https://doi.org/10.1109/iiswc71020.2026.00017	https://openalex.org/W7140274684	
+cites	QCFuse: Query-Aware Cache Fusion via Compressed View for Efficient RAG Serving	2026	https://doi.org/10.14778/3860016.3860032	https://openalex.org/W7163638869	
+cites	AdaScale: Predictive and Utility-Aware Autoscaling for Serverless AI Inference	2026	https://doi.org/10.1109/aiita69518.2026.11567109	https://openalex.org/W7165798659	
+cites	DCC: Data-Centric Compilation of Machine Learning Kernels for Processing-In-Memory Architectures	2026	https://doi.org/10.1109/isca66397.2026.00180	https://openalex.org/W7172378581	
+cites	HBFlex: A Flexible Memory System for Bridging Fine-Grained LLM States and Coarse-Grained HBF Parallel Execution	2026	https://doi.org/10.48550/arxiv.2609.18675	https://openalex.org/W7213505109	D919
+cites	When Cache Pressure Becomes a Trap: Metastability in Agent Serving	2026	https://doi.org/10.48550/arxiv.2611.02543	https://openalex.org/W7225168685	
+cites	BanaServe: Unified KV Cache and Dynamic Module Migration for Balancing Disaggregated LLM Serving in AI Infrastructure	2026	https://doi.org/10.1002/spe.70054	https://openalex.org/W4415275341	D932
