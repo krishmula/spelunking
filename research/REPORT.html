@@ -1,0 +1,1667 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Spelunking Research Report (R01 to R18)</title>
+<style>
+:root, [data-theme="light"] {
+  --bg: #f8f7f4;
+  --surface: #ffffff;
+  --surface-alt: #f3f2ee;
+  --fg: #1c1917;
+  --fg-soft: #44403c;
+  --muted: #78716c;
+  --border: #e5e2dc;
+  --border-strong: #d6d3cd;
+  --accent: #1d4ed8;
+  --accent-soft: #eff6ff;
+  --e1: #2563eb;
+  --e2: #0f766e;
+  --e3: #6d28d9;
+  --e4: #be185d;
+  --e5: #0369a1;
+  --hi: #b45309;
+  --ok: #15803d;
+  --ok-bg: #f0fdf4;
+  --warn: #b45309;
+  --warn-bg: #fffbeb;
+  --bad: #b91c1c;
+  --bad-bg: #fef2f2;
+  --shadow: 0 1px 3px rgba(28, 25, 23, 0.05), 0 4px 16px rgba(28, 25, 23, 0.03);
+  --sans: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif;
+  --serif: "Iowan Old Style", "Georgia", "Palatino Linotype", serif;
+  --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+[data-theme="dark"] {
+  --bg: #0f1419;
+  --surface: #161d24;
+  --surface-alt: #1c252e;
+  --fg: #e7edf3;
+  --fg-soft: #c2ccd6;
+  --muted: #8b98a5;
+  --border: #26323e;
+  --border-strong: #354454;
+  --accent: #60a5fa;
+  --accent-soft: #172536;
+  --e1: #60a5fa;
+  --e2: #2dd4bf;
+  --e3: #a78bfa;
+  --e4: #f472b6;
+  --e5: #38bdf8;
+  --hi: #fbbf24;
+  --ok: #4ade80;
+  --ok-bg: #0f291e;
+  --warn: #fbbf24;
+  --warn-bg: #29200e;
+  --bad: #f87171;
+  --bad-bg: #2d1417;
+  --shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--fg);
+  font-family: var(--sans);
+  font-size: 15px;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 250px minmax(0, 1fr);
+  max-width: 1260px;
+  margin: 0 auto;
+  padding: 28px 24px 72px;
+  gap: 36px;
+  align-items: start;
+}
+
+/* SIDEBAR */
+.sidebar {
+  position: sticky;
+  top: 24px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 18px 16px;
+  box-shadow: var(--shadow);
+}
+.brand {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding-bottom: 12px;
+  margin-bottom: 12px;
+  border-bottom: 1px solid var(--border);
+}
+.brand-title {
+  font-size: 13.5px;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+}
+.brand-sub {
+  font-size: 11.5px;
+  color: var(--muted);
+}
+.theme-btn {
+  appearance: none;
+  border: 1px solid var(--border-strong);
+  background: var(--surface-alt);
+  color: var(--fg);
+  font-size: 11.5px;
+  font-weight: 600;
+  padding: 5px 10px;
+  border-radius: 999px;
+  cursor: pointer;
+}
+.theme-btn:hover { border-color: var(--accent); color: var(--accent); }
+
+.nav-label {
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin: 12px 0 6px;
+}
+.nav-links {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.nav-links a {
+  display: block;
+  padding: 5px 8px;
+  border-radius: 7px;
+  font-size: 12.8px;
+  color: var(--fg-soft);
+  text-decoration: none;
+  font-weight: 500;
+}
+.nav-links a:hover {
+  background: var(--surface-alt);
+  color: var(--accent);
+}
+.r-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin-top: 6px;
+}
+.r-pill {
+  font-family: var(--mono);
+  font-size: 11px;
+  font-weight: 700;
+  padding: 3px 7px;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+  background: var(--surface-alt);
+  color: var(--fg-soft);
+  text-decoration: none;
+}
+.r-pill:hover { border-color: var(--accent); color: var(--accent); }
+.r-pill.top { border-color: var(--ok); color: var(--ok); background: var(--ok-bg); }
+.r-pill.kill { border-color: var(--bad); color: var(--bad); background: var(--bad-bg); }
+
+/* MAIN CONTENT */
+.main {
+  display: flex;
+  flex-direction: column;
+  gap: 26px;
+  min-width: 0;
+}
+
+.hero {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 28px 30px;
+  box-shadow: var(--shadow);
+}
+.eyebrow {
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 6px;
+}
+.hero h1 {
+  margin: 0 0 10px;
+  font-family: var(--serif);
+  font-size: 30px;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  font-weight: 700;
+}
+.hero .lead {
+  margin: 0 0 20px;
+  font-size: 15.5px;
+  color: var(--fg-soft);
+  max-width: 72ch;
+}
+
+.kpis {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+}
+.kpi {
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 12px 14px;
+}
+.kpi .val {
+  font-family: var(--mono);
+  font-size: 21px;
+  font-weight: 800;
+  line-height: 1.2;
+}
+.kpi .lbl {
+  font-size: 12px;
+  color: var(--muted);
+  margin-top: 3px;
+}
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin-top: 18px;
+  padding-top: 16px;
+  border-top: 1px solid var(--border);
+}
+.fbtn {
+  appearance: none;
+  border: 1px solid var(--border-strong);
+  background: var(--surface);
+  color: var(--fg-soft);
+  font-family: var(--sans);
+  font-size: 12.5px;
+  font-weight: 600;
+  padding: 6px 13px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: background 0.12s, color 0.12s, border-color 0.12s;
+}
+.fbtn:hover { border-color: var(--accent); color: var(--accent); }
+.fbtn.active {
+  background: var(--accent);
+  color: #ffffff;
+  border-color: var(--accent);
+}
+
+/* CHAPTER HEADERS */
+.chapter-head {
+  margin: 14px 0 -10px;
+  padding: 0 4px;
+}
+.chapter-tag {
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+.chapter-title {
+  margin: 4px 0 4px;
+  font-family: var(--serif);
+  font-size: 23px;
+  line-height: 1.25;
+}
+.chapter-sub {
+  margin: 0;
+  font-size: 14px;
+  color: var(--muted);
+}
+
+/* DIAGRAM & TABLE PANELS */
+.panel {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 22px 24px;
+  box-shadow: var(--shadow);
+}
+.panel h2 {
+  margin: 0 0 6px;
+  font-size: 16.5px;
+  line-height: 1.35;
+}
+.num {
+  display: inline-block;
+  min-width: 24px;
+  height: 24px;
+  border-radius: 12px;
+  background: var(--accent);
+  color: #ffffff;
+  text-align: center;
+  line-height: 24px;
+  font-size: 12px;
+  font-weight: 700;
+  margin-right: 9px;
+  vertical-align: 1px;
+}
+.sub {
+  margin: 0 0 14px;
+  font-size: 14px;
+  color: var(--fg-soft);
+  max-width: 76ch;
+}
+.eq {
+  font-family: var(--mono);
+  font-size: 12.5px;
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 10px 14px;
+  margin-top: 12px;
+  white-space: pre-wrap;
+  overflow-x: auto;
+  color: var(--fg);
+}
+.foot {
+  font-size: 12.5px;
+  color: var(--muted);
+  margin-top: 10px;
+}
+.legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+  font-size: 12.5px;
+  color: var(--muted);
+  margin-bottom: 10px;
+}
+.legend span::before {
+  content: "";
+  display: inline-block;
+  width: 11px;
+  height: 11px;
+  border-radius: 3px;
+  margin-right: 6px;
+  vertical-align: -1px;
+  background: var(--c);
+}
+
+/* TABLES */
+.tbl-wrap {
+  overflow-x: auto;
+  margin-top: 10px;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13.2px;
+}
+th, td {
+  text-align: left;
+  padding: 9px 10px;
+  border-bottom: 1px solid var(--border);
+  vertical-align: top;
+}
+th {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--muted);
+  font-weight: 700;
+  white-space: nowrap;
+}
+tr:last-child td { border-bottom: none; }
+tbody tr:hover { background: var(--surface-alt); }
+a {
+  color: var(--accent);
+  text-decoration: none;
+  font-weight: 600;
+}
+a:hover { text-decoration: underline; }
+
+/* BADGES */
+.badge {
+  display: inline-block;
+  font-family: var(--mono);
+  font-size: 11px;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 999px;
+  border: 1px solid currentColor;
+  white-space: nowrap;
+  line-height: 1.4;
+}
+.b-top { color: var(--ok); background: var(--ok-bg); }
+.b-med { color: var(--e1); background: var(--accent-soft); }
+.b-low { color: var(--warn); background: var(--warn-bg); }
+.b-kill { color: var(--bad); background: var(--bad-bg); }
+.b-neu { color: var(--muted); background: var(--surface-alt); border-color: var(--border-strong); }
+
+/* R-RECORD CARDS */
+.rcard {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 20px 24px;
+  box-shadow: var(--shadow);
+  scroll-margin-top: 24px;
+}
+.rcard.top-lead {
+  border-left: 4px solid var(--ok);
+}
+.rcard.killed {
+  border-left: 4px solid var(--bad);
+}
+.rcard-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+.rid {
+  font-family: var(--mono);
+  font-size: 13px;
+  font-weight: 800;
+  padding: 2px 9px;
+  border-radius: 7px;
+  background: var(--surface-alt);
+  border: 1px solid var(--border-strong);
+}
+.rtitle {
+  margin: 0;
+  font-size: 17px;
+  line-height: 1.3;
+  flex: 1 1 300px;
+}
+.rfile {
+  font-family: var(--mono);
+  font-size: 11.5px;
+  color: var(--muted);
+}
+.rmeta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 12px;
+}
+.rplain {
+  margin: 0 0 12px;
+  font-size: 14.5px;
+  color: var(--fg);
+}
+.rgrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 12px;
+  margin-top: 8px;
+}
+.rbox {
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 13px 15px;
+}
+.rbox h4 {
+  margin: 0 0 6px;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  color: var(--muted);
+}
+.rbox p, .rbox ul {
+  margin: 0;
+  font-size: 13.5px;
+  line-height: 1.55;
+  color: var(--fg-soft);
+}
+.rbox ul { padding-left: 17px; }
+.rbox li + li { margin-top: 6px; }
+.rbox strong { color: var(--fg); }
+
+code, .mono {
+  font-family: var(--mono);
+  font-size: 12.5px;
+  background: var(--surface-alt);
+  padding: 1px 4px;
+  border-radius: 4px;
+}
+.rbox code { background: var(--surface); }
+
+svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+svg text {
+  font-family: var(--mono);
+  font-size: 11px;
+  fill: var(--fg);
+}
+svg text.m { fill: var(--muted); }
+svg text.b { font-weight: 700; }
+
+.hidden { display: none !important; }
+
+@media (max-width: 960px) {
+  .layout {
+    grid-template-columns: 1fr;
+    padding: 16px 14px 48px;
+    gap: 20px;
+  }
+  .sidebar { position: static; }
+  .kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+</style>
+</head>
+<body>
+<div class="layout">
+
+  <!-- STICKY SIDEBAR -->
+  <aside class="sidebar">
+    <div class="brand">
+      <div>
+        <div class="brand-title">Spelunking Research</div>
+        <div class="brand-sub">R01 through R18</div>
+      </div>
+      <button class="theme-btn" id="themeToggle" type="button">Dark</button>
+    </div>
+
+    <div class="nav-label">Chapters</div>
+    <ul class="nav-links">
+      <li><a href="#overview">0. Portfolio Map</a></li>
+      <li><a href="#ch1">1. KV Cache Lifecycle</a></li>
+      <li><a href="#ch2">2. Speculative Decoding</a></li>
+      <li><a href="#ch3">3. GPU Underutilization</a></li>
+      <li><a href="#ch4">4. Routing &amp; Disaggregation</a></li>
+      <li><a href="#ch5">5. Agents &amp; Trace Replay</a></li>
+      <li><a href="#ch6">6. Distributed Parallelism</a></li>
+      <li><a href="#next">7. Next Moves</a></li>
+    </ul>
+
+    <div class="nav-label">Jump to R Record</div>
+    <div class="r-pills">
+      <a class="r-pill top" href="#R01">R01</a>
+      <a class="r-pill" href="#R03">R03</a>
+      <a class="r-pill kill" href="#R04">R04</a>
+      <a class="r-pill" href="#R05">R05</a>
+      <a class="r-pill" href="#R06">R06</a>
+      <a class="r-pill" href="#R07">R07</a>
+      <a class="r-pill top" href="#R08">R08</a>
+      <a class="r-pill top" href="#R09">R09</a>
+      <a class="r-pill" href="#R10">R10</a>
+      <a class="r-pill" href="#R11">R11</a>
+      <a class="r-pill" href="#R12">R12</a>
+      <a class="r-pill" href="#R13">R13</a>
+      <a class="r-pill" href="#R14">R14</a>
+      <a class="r-pill" href="#R15">R15</a>
+      <a class="r-pill" href="#R16">R16</a>
+      <a class="r-pill top" href="#R17">R17</a>
+      <a class="r-pill" href="#R18">R18</a>
+    </div>
+  </aside>
+
+  <!-- MAIN READING COLUMN -->
+  <main class="main">
+
+    <!-- HERO -->
+    <section class="hero" id="top">
+      <div class="eyebrow">Master Research Dossier Digest · December 2026</div>
+      <h1>LLM Inference Research Portfolio: R01 through R18</h1>
+      <p class="lead">
+        A unified reading guide to all 17 R records in <code>research/</code> (R01 and R03 through R18; R00 and R02 do not exist in the repo). Each chapter opens with visual diagrams of the underlying LLM serving internals, followed by structured cards detailing the question, landscape, surviving revelations, assumptions, and falsification gates.
+      </p>
+      <div class="kpis">
+        <div class="kpi"><div class="val">17</div><div class="lbl">R records audited (R01, R03 to R18)</div></div>
+        <div class="kpi"><div class="val">4</div><div class="lbl">Top thesis leads (R01, R08, R09, R17)</div></div>
+        <div class="kpi"><div class="val">16 / 1</div><div class="lbl">MEASURE-FIRST vs. KILL (R04)</div></div>
+        <div class="kpi"><div class="val">3 / 4</div><div class="lbl">Top leads screenable locally on Mac</div></div>
+      </div>
+      <div class="filters" role="group" aria-label="Filter report">
+        <button class="fbtn active" data-filter="all" type="button">All 17 R records</button>
+        <button class="fbtn" data-filter="top" type="button">Top 4 thesis leads</button>
+        <button class="fbtn" data-filter="local" type="button">Local Mac screenable</button>
+        <button class="fbtn" data-filter="ch1" type="button">Ch 1: KV Cache</button>
+        <button class="fbtn" data-filter="ch2" type="button">Ch 2: Spec Decode</button>
+        <button class="fbtn" data-filter="ch3" type="button">Ch 3: GPU Util</button>
+        <button class="fbtn" data-filter="ch4" type="button">Ch 4: Routing &amp; Disagg</button>
+        <button class="fbtn" data-filter="ch5" type="button">Ch 5: Agents &amp; Traces</button>
+        <button class="fbtn" data-filter="ch6" type="button">Ch 6: Parallelism</button>
+      </div>
+    </section>
+
+    <!-- MASTER PORTFOLIO TABLE -->
+    <section class="panel" id="overview">
+      <h2><span class="num">0</span>Portfolio map: how all 17 R records compare on confidence, hardware, and thesis role.</h2>
+      <p class="sub">None of the 17 runs jumped straight to building a system. Sixteen ended in <strong>MEASURE-FIRST</strong> (a cheap kill-test before engineering a mechanism) and one (R04) closed cleanly as <strong>KILL</strong>. Green badges highlight the four thesis-scale leads with medium gap confidence.</p>
+      <div class="tbl-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>R</th>
+              <th>Topic</th>
+              <th>Core Question</th>
+              <th>Gap Conf.</th>
+              <th>First Screen Hardware</th>
+              <th>Role</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><a href="#R01">R01</a></td><td>T-01 KV</td><td>Can shared in-flight + cached KV trap a server in a cold thrashing state?</td><td><span class="badge b-top">Medium</span></td><td>Local Mac (fluid + vllm-metal)</td><td><span class="badge b-top">Top lead</span></td></tr>
+            <tr><td><a href="#R03">R03</a></td><td>T-01 KV</td><td>How much of a preempted request does vLLM V1 re-hit from its own cache?</td><td><span class="badge b-low">Low</span></td><td>Local Mac (E02 logging)</td><td><span class="badge b-neu">Note / E02</span></td></tr>
+            <tr><td><a href="#R04">R04</a></td><td>T-02 Spec</td><td>What happens to draft state on preemption, migration, and scheduling?</td><td><span class="badge b-kill">KILL</span></td><td>None (closed)</td><td><span class="badge b-kill">Closed</span></td></tr>
+            <tr><td><a href="#R05">R05</a></td><td>T-02 Spec</td><td>Can a co-tenant confirm another user's output via shared suffix trees?</td><td><span class="badge b-med">Medium</span></td><td>Local Mac (Arctic CPU tree)</td><td><span class="badge b-neu">Security note</span></td></tr>
+            <tr><td><a href="#R06">R06</a></td><td>T-02 Spec</td><td>Does an independent drafter catch silent GPU faults missed by cheap checks?</td><td><span class="badge b-low">Low</span></td><td>Local Mac screen, then NVBitFI</td><td><span class="badge b-neu">Narrow note</span></td></tr>
+            <tr><td><a href="#R07">R07</a></td><td>T-01..04</td><td>Do missing draft vocab tokens under tool grammars cost &ge; 5% decode time?</td><td><span class="badge b-low">Low</span></td><td>1 CUDA GPU (pruned head)</td><td><span class="badge b-neu">Narrow note</span></td></tr>
+            <tr><td><a href="#R08">R08</a></td><td>T-04 GPU</td><td>Does intra-GPU SM splitting still beat a tuned or adaptive disaggregated pool?</td><td><span class="badge b-top">Medium</span></td><td>1x H100 (screen), then 8x H100</td><td><span class="badge b-top">Top lead</span></td></tr>
+            <tr><td><a href="#R09">R09</a></td><td>T-05 All</td><td>What does multi-router herding cost in prefix-aware LLM routing?</td><td><span class="badge b-top">Medium</span></td><td>Local Mac (discrete-event sim)</td><td><span class="badge b-top">Top lead</span></td></tr>
+            <tr><td><a href="#R10">R10</a></td><td>T-01 KV</td><td>Can a checkpoint-aware planner predict when FP8 KV hurts a hybrid model?</td><td><span class="badge b-low">Low</span></td><td>Local geometry + exact traces</td><td><span class="badge b-neu">Config rule</span></td></tr>
+            <tr><td><a href="#R11">R11</a></td><td>T-01/02</td><td>Can a forecast beat a lookup table for picking lower-energy speculation?</td><td><span class="badge b-low">Low</span></td><td>1 metered GPU (counters)</td><td><span class="badge b-neu">Pilot screen</span></td></tr>
+            <tr><td><a href="#R12">R12</a></td><td>T-02 Spec</td><td>Does skipping mixed-batch feedback in LightSpec hurt goodput by &ge; 5%?</td><td><span class="badge b-low">Low</span></td><td>Local profile, then 1x H200</td><td><span class="badge b-neu">Pilot screen</span></td></tr>
+            <tr><td><a href="#R13">R13</a></td><td>T-04 GPU</td><td>Does forcing monotone chunk-latency tables hide faster legal chunks?</td><td><span class="badge b-low">Low</span></td><td>Local Mac (MLX), then H100</td><td><span class="badge b-neu">Pilot screen</span></td></tr>
+            <tr><td><a href="#R14">R14</a></td><td>T-06 Sched</td><td>When does a masked public trace flip which workflow scheduler wins?</td><td><span class="badge b-low">Low</span></td><td>Blocked on paired real traces</td><td><span class="badge b-neu">Method note</span></td></tr>
+            <tr><td><a href="#R15">R15</a></td><td>T-06 Disagg</td><td>Can local fallback recompute cause cascading KV lease expirations?</td><td><span class="badge b-low">Low</span></td><td>Blocked on logs + 2 RDMA hosts</td><td><span class="badge b-neu">Ops screen</span></td></tr>
+            <tr><td><a href="#R16">R16</a></td><td>T-07 Agent</td><td>Does modeling tool queues + retries cut agent cap-selection regret by &ge; 5%?</td><td><span class="badge b-low">Low</span></td><td>1x H100 + isolated CPU tools</td><td><span class="badge b-neu">Bench screen</span></td></tr>
+            <tr><td><a href="#R17">R17</a></td><td>T-08 Dist</td><td>What is the proven upper bound on live GPU layout switching over real hours?</td><td><span class="badge b-top">Medium</span></td><td>Local Mac (1h trace + solver)</td><td><span class="badge b-top">Top lead</span></td></tr>
+            <tr><td><a href="#R18">R18</a></td><td>T-08 Dist</td><td>Does DCP prefix-block rounding ever flip the best decode layout?</td><td><span class="badge b-low">Low</span></td><td>Local trace screen, then 2-8 GPUs</td><td><span class="badge b-neu">Narrow note</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- CHAPTER 1: KV CACHE (R01, R03, R10)                                   -->
+    <!-- ===================================================================== -->
+    <div class="chapter-head" id="ch1" data-group="ch1">
+      <div class="chapter-tag">Chapter 1 · KV Cache Lifecycle, Preemption &amp; Hybrid Checkpoints</div>
+      <h2 class="chapter-title">KV memory is not just capacity: it couples latency, eviction, and alignment</h2>
+      <p class="chapter-sub">Covers R01 (prefix-cache bistability), R03 (vLLM V1 preemption re-hit), and R10 (hybrid precision boundaries).</p>
+    </div>
+
+    <section class="panel" data-group="ch1">
+      <h2><span class="num">1</span>One shared KV pool creates a feedback loop (R01) and lets preempted victims re-hit their own prefix (R03).</h2>
+      <p class="sub">In vLLM, running requests pin KV blocks while finished requests leave hashed prefix blocks in the LRU free queue. If a burst knocks the cache cold, misses force extra prefill compute on the same GPU, which lengthens residence time, which expands pinned in-flight KV, which shrinks the remaining cache pool (R01). Meanwhile, vLLM V1 frees a preempted victim's blocks onto the MRU end of that queue so a resumed victim can recover its own work (R03).</p>
+      <div class="legend">
+        <span style="--c:var(--e1)">Pinned in-flight KV</span>
+        <span style="--c:var(--e2)">Cached prefix blocks (LRU free queue)</span>
+        <span style="--c:var(--hi)">Shock / preempted victim</span>
+      </div>
+      <svg id="svg-ch1-pool" viewBox="0 0 700 226"></svg>
+      <div class="eq">R01 loop:  in_flight_KV = arrival_rate * residence_time * footprint
+           cache_cap    = pool_size - in_flight_KV   (misses raise residence_time -> cache_cap shrinks)</div>
+      <div class="foot">R01 tests warm-start vs. cold-start divergence at fixed offered load; R03 audits vLLM v0.31.0 <code>free_blocks</code> MRU placement on resume.</div>
+    </section>
+
+    <section class="panel" data-group="ch1">
+      <h2><span class="num">2</span>Smaller KV bytes can lose usable prefix hits when hybrid checkpoints shift (R10).</h2>
+      <p class="sub">Hybrid models (attention plus recurrent/SSM layers) can only resume a cached prefix where both attention KV and recurrent state are saved. In one Qwen3.8-27B configuration, switching BF16 KV to FP8 doubled the block length. A 1,468-token shared prefix fell past BF16 Block 1's checkpoint (hit) but short of FP8's doubled Block 1 checkpoint (miss), dropping hit rate from 18.3% to 0% and raising p99 TTFT from 729 ms to 905 ms.</p>
+      <svg id="svg-ch1-hybrid" viewBox="0 0 700 156"></svg>
+      <div class="foot">Measured effect from R10 [L607]. R10-C5 asks whether a checkpoint-aware planner beats direct short trials on unseen workloads.</div>
+    </section>
+
+    <article class="rcard top-lead" id="R01" data-group="ch1" data-top="1" data-local="1">
+      <div class="rcard-top">
+        <span class="rid">R01</span>
+        <h3 class="rtitle">When a prefix cache cannot recover: bistability from shared KV capacity</h3>
+        <a class="rfile" href="R01-kv-cache-robustness/dossier.md">dossier.md</a>
+      </div>
+      <div class="rmeta">
+        <span class="badge b-top">Top thesis lead</span>
+        <span class="badge b-med">MEASURE-FIRST · Medium conf</span>
+        <span class="badge b-neu">T-01 KV cache · 2026-10-11</span>
+        <span class="badge b-neu">Local Mac ready</span>
+      </div>
+      <p class="rplain"><strong>What it looked for:</strong> Started as KV cache security and reframed to robustness. Does sharing one KV pool between active requests and reusable prefixes create a load band where a warm server stays fast, but a burst-shocked or restarted server stays trapped in a slow, low-hit state indefinitely?</p>
+      <div class="rgrid">
+        <div class="rbox">
+          <h4>Landscape &amp; what is already solved</h4>
+          <ul>
+            <li>Ao et al. (2026) model KV-constrained equilibria but omit prefix reuse by design.</li>
+            <li>CONCUR fixes middle-phase thrashing offline, not open-loop recovery at fixed offered load.</li>
+            <li>Fancy eviction barely beats LRU on production traces; shipping KV compression is fixed-ratio, and token pruning is not adopted.</li>
+          </ul>
+        </div>
+        <div class="rbox">
+          <h4>Key revelations &amp; why it matters</h4>
+          <ul>
+            <li>Providers price cached input tokens at ~0.1x base input price, so a cold-trapped server pays full prefill compute for discounted tokens.</li>
+            <li>A static concurrency cap either leaves part of the bistable band open or taxes warm goodput; a transient recovery control (shed or prioritize cache fill until hit rate recovers) may avoid both.</li>
+          </ul>
+        </div>
+        <div class="rbox">
+          <h4>Assumptions, risks &amp; kill gate</h4>
+          <ul>
+            <li><strong>Main risk:</strong> Read-through caches tend to self-heal because every miss refills the cache (unless refills are evicted before reuse).</li>
+            <li><strong>Kill gate:</strong> Fluid fixed-point sweep (E-C2a) kills if no bistable band &ge; 5% of warm capacity exists at H100-plausible miss costs; local vLLM warm-vs-cold test (E-C2b) needs &ge; 2x divergence for &ge; 10 revisit intervals.</li>
+          </ul>
+        </div>
+      </div>
+    </article>
+
+    <article class="rcard" id="R03" data-group="ch1" data-local="1">
+      <div class="rcard-top">
+        <span class="rid">R03</span>
+        <h3 class="rtitle">How much of a preemption does the prefix cache already save?</h3>
+        <a class="rfile" href="R03-kv-cache-design-space/dossier.md">dossier.md</a>
+      </div>
+      <div class="rmeta">
+        <span class="badge b-low">MEASURE-FIRST · Low conf</span>
+        <span class="badge b-neu">T-01 KV cache · 2026-10-12</span>
+        <span class="badge b-neu">Spawned E02 on Mac</span>
+      </div>
+      <p class="rplain"><strong>What it looked for:</strong> Swept 8 KV design ideas for small unified-memory Macs (block sizes, macOS memory yielding, dropping dead thinking KV, int4 KV, SSD tiering, eviction, hybrid checkpoints, preemption). Six died in pass 1 because Splash, oMLX, SGLang, and vLLM PRs already ship them.</p>
+      <div class="rgrid">
+        <div class="rbox">
+          <h4>Landscape &amp; what we found</h4>
+          <ul>
+            <li>vLLM V1 removed swap and places preempted hashed blocks onto the MRU end of the free queue; SGLang releases retracted blocks without entering the radix tree.</li>
+            <li>An open vLLM least-computed-first PR claims recompute tax is invariant to prefix caching (with no numbers), contradicting how the V1 code works.</li>
+          </ul>
+        </div>
+        <div class="rbox">
+          <h4>Assumptions, risks &amp; kill gate</h4>
+          <ul>
+            <li>Reviewers argue from code that the free queue is nearly empty at preemption, so survival depends on wait time rather than victim identity.</li>
+            <li><strong>Status:</strong> Expanded into E02 (20 configurations, logging only, no policy change) to measure real recompute cost and candidate disagreements before proposing any victim policy.</li>
+          </ul>
+        </div>
+      </div>
+    </article>
+
+    <article class="rcard" id="R10" data-group="ch1" data-local="1">
+      <div class="rcard-top">
+        <span class="rid">R10</span>
+        <h3 class="rtitle">When does a smaller KV cache cost more service capacity?</h3>
+        <a class="rfile" href="R10-kv-lifecycle/dossier.md">dossier.md</a>
+      </div>
+      <div class="rmeta">
+        <span class="badge b-low">MEASURE-FIRST · Low conf</span>
+        <span class="badge b-neu">T-01 KV cache · 2026-12-25</span>
+        <span class="badge b-neu">179 sources · 18 cards</span>
+      </div>
+      <p class="rplain"><strong>What it looked for:</strong> Full KV lifecycle across all 17 catalog lenses plus representation, fidelity, workload drift, and measurement validity. Separated physical bytes, memory traffic, and usable cached history.</p>
+      <div class="rgrid">
+        <div class="rbox">
+          <h4>Landscape &amp; key revelations</h4>
+          <ul>
+            <li>Bytes saved do not equal usable capacity (CoMixKV cut KV peak from 14.64 to 9.94 GiB while total peak fell only from 79.26 to 74.43 GiB).</li>
+            <li>In hybrid models, FP8 KV can double block length and miss shared-prefix checkpoint boundaries (Qwen3.8-27B hit rate 18.3% to 0%).</li>
+            <li>A fixed-prefix study saw 166/200 suffixes change with only a 1-point accuracy shift; RDMA timeouts do not prove an async write has stopped.</li>
+          </ul>
+        </div>
+        <div class="rbox">
+          <h4>Assumptions, risks &amp; kill gate</h4>
+          <ul>
+            <li><strong>Sole survivor (C5):</strong> Can a checkpoint-aware planner predict whether FP8 or BF16 KV wins on a hybrid model cheaply enough to beat simply running a short trial?</li>
+            <li><strong>Kill gate:</strong> Fails if both precisions hit the same usable boundaries on real traces, or a short direct trial picks the same winner. High scoop risk from active engine updates.</li>
+          </ul>
+        </div>
+      </div>
+    </article>
+
+    <!-- ===================================================================== -->
+    <!-- CHAPTER 2: SPECULATIVE DECODING (R04, R05, R06, R07, R11, R12)        -->
+    <!-- ===================================================================== -->
+    <div class="chapter-head" id="ch2" data-group="ch2">
+      <div class="chapter-tag">Chapter 2 · Speculative Decoding: State, Isolation, Faults, Grammars, Energy &amp; Feedback</div>
+      <h2 class="chapter-title">Six runs mapped the edges of draft-and-verify serving</h2>
+      <p class="chapter-sub">Covers R04 (systems lenses, KILL), R05 (suffix side channel), R06 (GPU fault detection), R07 (tool-grammar vocab gaps), R11 (energy forecasting), and R12 (mixed-batch feedback).</p>
+    </div>
+
+    <section class="panel" data-group="ch2">
+      <h2><span class="num">3</span>Every speculative decoding run probes a different hidden coupling in the draft-verify loop.</h2>
+      <p class="sub">In each decode step, a drafter proposes K tokens and the target verifies all K+1 positions in one forward pass. Output stays mathematically exact, but the extra state, shared tree memory, pruned vocabulary map, batch energy, and feedback updates create five distinct failure or leak modes across R04 to R12.</p>
+      <div class="legend">
+        <span style="--c:var(--e1)">Target model &amp; verification</span>
+        <span style="--c:var(--e2)">Drafter (coupled vs. independent)</span>
+        <span style="--c:var(--e3)">Shared state / controller</span>
+        <span style="--c:var(--hi)">Failure or leak point</span>
+      </div>
+      <svg id="svg-ch2-spec" viewBox="0 0 700 245"></svg>
+      <div class="foot">R04 closed cleanly (engines ship fixes in public). R05, R06, R07, R11, and R12 each isolate one narrow empirical question.</div>
+    </section>
+
+    <article class="rcard killed" id="R04" data-group="ch2">
+      <div class="rcard-top">
+        <span class="rid">R04</span>
+        <h3 class="rtitle">Speculative decoding through systems lenses: no surviving gap</h3>
+        <a class="rfile" href="R04-spec-decode-systems-lenses/dossier.md">dossier.md</a>
+      </div>
+      <div class="rmeta">
+        <span class="badge b-kill">KILL (no survivor)</span>
+        <span class="badge b-neu">T-02 Spec decode · L-01 to L-05 · 2026-10-20</span>
+        <span class="badge b-neu">297 sources · 9 cards killed</span>
+      </div>
+      <p class="rplain"><strong>What it looked for:</strong> What happens to non-essential speculative state (draft KV, target hidden states, suffix trees, hybrid recurrent scratch) during checkpoint/restart, live migration, preemption, scheduling, and caching.</p>
+      <div class="rgrid">
+        <div class="rbox">
+          <h4>Why the lenses came up empty</h4>
+          <ul>
+            <li>Right questions, wrong timing: engines are fixing these in public PR by PR in 2026 (lookahead hashing fixes EAGLE's prefix-hit drop from 72.7% to 85.0%, adaptive K is shipped, draft KV migration exists).</li>
+            <li>One-layer EAGLE-3 draft KV is only ~3% of target KV, and newer KV-reading drafters have no separate state to lose.</li>
+          </ul>
+        </div>
+        <div class="rbox">
+          <h4>Small lab takeaway</h4>
+          <ul>
+            <li>Upstream vLLM destroys a suffix-decoding request's tree when it leaves the batch; a vendor fork saw acceptance collapse from 97.4% to 4.5% under pipeline rotation. Worth a 1-hour bug report, not a thesis.</li>
+          </ul>
+        </div>
+      </div>
+    </article>
+
+    <article class="rcard" id="R05" data-group="ch2" data-local="1">
+      <div class="rcard-top">
+        <span class="rid">R05</span>
+        <h3 class="rtitle">Confirming a co-tenant's outputs through a shared suffix draft cache</h3>
+        <a class="rfile" href="R05-spec-decode-resource-lenses/dossier.md">dossier.md</a>
+      </div>
+      <div class="rmeta">
+        <span class="badge b-med">MEASURE-FIRST · Medium conf</span>
+        <span class="badge b-low">Low thesis fit (security note)</span>
+        <span class="badge b-neu">T-02 · L-06 to L-11 · 2026-10-20</span>
+      </div>
+      <p class="rplain"><strong>What it looked for:</strong> Disaggregation, leases, work stealing, load balancing, and multi-tenancy on speculative decoding. Shared drafter pools halve per-GPU throughput and CPU draft overlap hides &lt; 4% on unified memory; only multi-tenant suffix caching survived.</p>
+      <div class="rgrid">
+        <div class="rbox">
+          <h4>The mechanism &amp; landscape</h4>
+          <ul>
+            <li>vLLM's global suffix tree stores up to 10,000 past outputs keyed only by <code>req_id</code> (no tenant or salt), matches position-free, and proposes a one-time continuation at probability 1.</li>
+            <li>With default <code>stream_interval=1</code>, streamed chunk sizes expose accepted token counts. Prior work proved this leak on static public datastores, not online co-tenant trees.</li>
+          </ul>
+        </div>
+        <div class="rbox">
+          <h4>Assumptions, risks &amp; kill gate</h4>
+          <ul>
+            <li><strong>Honest expectation:</strong> Acceptance is near flat in tree size and sharded trees can beat global, so tenant scoping is likely nearly free (R &ge; 0.95).</li>
+            <li><strong>Kill gate:</strong> Run Arctic CPU tree + Qwen3-4B locally. If leak TPR &ge; 0.10 and tenant scoping keeps &ge; 95% of gain, write a short security advisory and stop.</li>
+          </ul>
+        </div>
+      </div>
+    </article>
+
+    <article class="rcard" id="R06" data-group="ch2" data-local="1">
+      <div class="rcard-top">
+        <span class="rid">R06</span>
+        <h3 class="rtitle">Does a draft model notice when the GPU under it goes bad?</h3>
+        <a class="rfile" href="R06-spec-decode-ops-lenses/dossier.md">dossier.md</a>
+      </div>
+      <div class="rmeta">
+        <span class="badge b-low">MEASURE-FIRST · Low conf</span>
+        <span class="badge b-low">Low thesis fit</span>
+        <span class="badge b-neu">T-02 · L-12 to L-17 · 2026-10-20</span>
+      </div>
+      <p class="rplain"><strong>What it looked for:</strong> Consistency, backpressure, fault tolerance, topology, placement, and power/capacity for speculative decoding. Energy/clock margins were small (GQA verify stays under the bandwidth ridge) and quantized-verify fixes already ship.</p>
+      <div class="rgrid">
+        <div class="rbox">
+          <h4>Landscape &amp; key revelation</h4>
+          <ul>
+            <li>Coupled drafters (EAGLE, MTP) read target hidden states and alias weights, so they drift with a faulty GPU: a real SGLang incident (#27194) emitted garbage while acceptance stayed high.</li>
+            <li>Small checker models are patented (IBM) and SpecGuard uses acceptance for backdoors. Cheap checks (canaries, CSNB norm bounds, range checks) already catch large deviations.</li>
+          </ul>
+        </div>
+        <div class="rbox">
+          <h4>Assumptions, risks &amp; kill gate</h4>
+          <ul>
+            <li><strong>Open residue:</strong> Do small, data-dependent GPU faults slip past canaries + norm + range checks, and can an independent drafter (separate weights or ngram) detect them within 1,000 requests?</li>
+            <li><strong>Kill gate:</strong> Kill on Mac screen if residual &lt; 5% of output-changing faults or independent detection &lt; 20%. Real GPU coverage requires NVBitFI on CUDA.</li>
+          </ul>
+        </div>
+      </div>
+    </article>
+
+    <article class="rcard" id="R07" data-group="ch2">
+      <div class="rcard-top">
+        <span class="rid">R07</span>
+        <h3 class="rtitle">When a draft vocabulary misses the token a tool call needs</h3>
+        <a class="rfile" href="R07-lab-paper-assumptions/dossier.md">dossier.md</a>
+      </div>
+      <div class="rmeta">
+        <span class="badge b-low">MEASURE-FIRST · Low conf</span>
+        <span class="badge b-neu">T-01 to T-04 · Lab paper audit · 2026-11-17</span>
+      </div>
+      <p class="rplain"><strong>What it looked for:</strong> Audited industrial-lab papers (Google, DeepMind, Samsung, NVIDIA, DeepSeek) for stated assumptions and future work across KV cache, speculative decoding, and GPU kernels.</p>
+      <div class="rgrid">
+        <div class="rbox">
+          <h4>Mechanism &amp; landscape</h4>
+          <ul>
+            <li>A tool grammar might allow "Paris" or "Lyon". A pruned draft vocabulary has "Paris" (so empty-mask counters report 0 failures, as in a vLLM issue with 4,486 masks), but lacks "Lyon". If the target picks "Lyon", verification breaks.</li>
+            <li>FactorSpec already drafts forced syntax and SpecVocab swaps shortlists per step; DeepSeek-V3 MTP shares the full output head, so this only hits pruned-head drafters.</li>
+          </ul>
+        </div>
+        <div class="rbox">
+          <h4>Assumptions, risks &amp; kill gate</h4>
+          <ul>
+            <li>Repairing a missing token only saves time if it eliminates a full target verification pass rather than shifting rejection one token later.</li>
+            <li><strong>Kill gate:</strong> Even an optimistic ceiling must save &ge; 5% decode time on two held-out tool-schema families after forced-token drafting and prompt copying. (Other R07 threads: KV semantic warning = PIVOT; Hopper decode sort = KILL.)</li>
+          </ul>
+        </div>
+      </div>
+    </article>
+
+    <article class="rcard" id="R11" data-group="ch2">
+      <div class="rcard-top">
+        <span class="rid">R11</span>
+        <h3 class="rtitle">Can a serving team predict when speculation will cost more energy?</h3>
+        <a class="rfile" href="R11-kv-speculation/dossier.md">dossier.md</a>
+      </div>
+      <div class="rmeta">
+        <span class="badge b-low">MEASURE-FIRST · Low conf</span>
+        <span class="badge b-neu">T-01 + T-02 · 2026-12-25</span>
+        <span class="badge b-neu">Needs 1 metered GPU</span>
+      </div>
+      <p class="rplain"><strong>What it looked for:</strong> Joint KV cache and speculative decoding interactions (23 cards). Two narrow survivors: advance energy selection under bursts (C2) and drafting through agent history edits (C1).</p>
+      <div class="rgrid">
+        <div class="rbox">
+          <h4>Landscape &amp; key revelation</h4>
+          <ul>
+            <li>A cheaper batch can make a more expensive service: finishing early alters the next batch size, idle time, and wake energy. The same DSpark-7 setup saved energy on H100 yet lost energy on H200 at batch 64.</li>
+            <li>Prior energy studies either exclude speculation or fit realized batch/time after the fact rather than forecasting in advance.</li>
+          </ul>
+        </div>
+        <div class="rbox">
+          <h4>Assumptions, risks &amp; kill gate</h4>
+          <ul>
+            <li><strong>Strongest threat:</strong> A simple idle-adjusted lookup table (batch size, length, duty cycle) may already stay within 5% of the feasible oracle.</li>
+            <li><strong>Kill gate:</strong> Measure feasible oracle regret on 1 exclusive metered GPU before building any model; stop if oracle savings &lt; 5% or lookup stays within 5%.</li>
+          </ul>
+        </div>
+      </div>
+    </article>
+
+    <article class="rcard" id="R12" data-group="ch2">
+      <div class="rcard-top">
+        <span class="rid">R12</span>
+        <h3 class="rtitle">When new requests hide useful feedback</h3>
+        <a class="rfile" href="R12-speculative-decoding/dossier.md">dossier.md</a>
+      </div>
+      <div class="rmeta">
+        <span class="badge b-low">MEASURE-FIRST · Low conf</span>
+        <span class="badge b-neu">T-02 Spec decode · 2026-12-25</span>
+        <span class="badge b-neu">198 sources · 20 cards</span>
+      </div>
+      <p class="rplain"><strong>What it looked for:</strong> Deep sweep of speculative decoding across all 17 lenses plus distributional fidelity, selective observation, and economic accounting (958 discovery records).</p>
+      <div class="rgrid">
+        <div class="rbox">
+          <h4>Landscape &amp; mechanism</h4>
+          <ul>
+            <li>In LightSpec (LightLLM), if even one new request in a batch has no prior draft, the planner skips progress feedback for the entire mixed batch so it does not penalize speculation. Staggered arrivals can keep a busy server locked onto stale acceptance estimates.</li>
+            <li>Broader finding: mean acceptance length does not determine speedup (two methods with 2.44 mean acceptance gave 1.60x vs. 1.90x at batch 32; a 21-node tree won at batch 1 and lost to ordinary decode at batch 64).</li>
+          </ul>
+        </div>
+        <div class="rbox">
+          <h4>Assumptions, risks &amp; kill gate</h4>
+          <ul>
+            <li><strong>Strongest threat:</strong> vLLM already masks per-position non-observations, and APEX models censored blocks. Incumbent-only updates or key expiry may erase 90%+ of any loss.</li>
+            <li><strong>Kill gate:</strong> Audit profiles locally, then test on 1x H200. GO needs &ge; 5% paired goodput gain in two families; PIVOT if simple masking captures &ge; 90%.</li>
+          </ul>
+        </div>
+      </div>
+    </article>
+
+    <!-- ===================================================================== -->
+    <!-- CHAPTER 3: GPU UTILIZATION (R08, R13)                                 -->
+    <!-- ===================================================================== -->
+    <div class="chapter-head" id="ch3" data-group="ch3">
+      <div class="chapter-tag">Chapter 3 · GPU Underutilization, SM Splitting &amp; Kernel Dispatch Steps</div>
+      <h2 class="chapter-title">Benchmark baselines lagged behind adaptive pools and non-monotone kernels</h2>
+      <p class="chapter-sub">Covers R08 (intra-GPU prefill/decode splitting vs. tuned disaggregation) and R13 (monotone chunk-latency tables).</p>
+    </div>
+
+    <section class="panel" data-group="ch3">
+      <h2><span class="num">4</span>SM splitting beat fixed 1:1 pools (R08), while monotone tables can hide faster legal chunks (R13).</h2>
+      <p class="sub">Left: Intra-GPU splitting (Green Contexts) removes phase idleness and keeps one shared KV pool, but every paper tested it against a fixed 1:1 split rather than a tuned xP:yD pool or plain replicas. Right: If a kernel switches to a faster path at a larger chunk size, a cumulative-max table locks in the earlier spike and blocks useful prefill work from fitting inside the decode deadline.</p>
+      <svg id="svg-ch3-gpu" viewBox="0 0 700 215"></svg>
+      <div class="foot">R08 separates KV-pool capacity from static-split idleness at TP=1; R13 checks whether dispatch reversals survive end-to-end serving slack.</div>
+    </section>
+
+    <article class="rcard top-lead" id="R08" data-group="ch3" data-top="1">
+      <div class="rcard-top">
+        <span class="rid">R08</span>
+        <h3 class="rtitle">Does splitting one GPU between prefill and decode still win once the disaggregated pool is tuned?</h3>
+        <a class="rfile" href="R08-gpu-util-scale-gaps/dossier.md">dossier.md</a>
+      </div>
+      <div class="rmeta">
+        <span class="badge b-top">Top thesis lead</span>
+        <span class="badge b-med">MEASURE-FIRST · Medium conf</span>
+        <span class="badge b-neu">T-04 GPU util · 2026-12-02</span>
+        <span class="badge b-neu">Needs 1x to 8x H100</span>
+      </div>
+      <p class="rplain"><strong>What it looked for:</strong> Scale audit of ~75 GPU-utilization papers (mostly evaluated on &le; 8 GPUs with Poisson arrivals). Most seeds died to 2025-2026 fast-followers (AdaptShift clocks, LoRA affinity routing) or small ceilings (bubble filling ~7%).</p>
+      <div class="rgrid">
+        <div class="rbox">
+          <h4>Landscape &amp; the missing comparison</h4>
+          <ul>
+            <li>MuxWise (ASPLOS '26), ExpertPlex, and semi-PD report large goodput wins for intra-GPU SM splitting, but always against a fixed 1:1 disaggregated split.</li>
+            <li>Meanwhile, Dynamo Planner (MLSys '26) beats static splits by 2x, FluidPD adapts ratios, and SGLang merged live P:D role switching. Both sides became adaptive in the same year, yet never met head-to-head.</li>
+          </ul>
+        </div>
+        <div class="rbox">
+          <h4>Attribution &amp; runner-up</h4>
+          <ul>
+            <li>MuxWise credits both a larger KV pool and less phase idleness. Capping SM-split KV to match a decode GPU separates the two causes.</li>
+            <li><strong>Runner-up (C2'):</strong> Spatial harvesting across skewed tensor-parallel ranks (preregistered for 4-8 GPUs if SM splitting turns out predictable).</li>
+          </ul>
+        </div>
+        <div class="rbox">
+          <h4>Assumptions, risks &amp; kill gate</h4>
+          <ul>
+            <li><strong>Scope limit:</strong> TP=1 cannot overturn TP=4/8 claims where KV-pool sharing is strongest. Plain replicas with chunked prefill may beat both on short bursty chat.</li>
+            <li><strong>Kill gate:</strong> 1-GPU screen (S1) computes an optimistic free-transfer disaggregated bound; KILL if plain replicas come within 10% on BurstGPT and ServeGen.</li>
+          </ul>
+        </div>
+      </div>
+    </article>
+
+    <article class="rcard" id="R13" data-group="ch3" data-local="1">
+      <div class="rcard-top">
+        <span class="rid">R13</span>
+        <h3 class="rtitle">When does an idle GPU resource cost a completed request?</h3>
+        <a class="rfile" href="R13-gpu-underutilization/dossier.md">dossier.md</a>
+      </div>
+      <div class="rmeta">
+        <span class="badge b-low">MEASURE-FIRST · Low conf</span>
+        <span class="badge b-neu">T-04 GPU util · 2026-12-26</span>
+        <span class="badge b-neu">188 paper families · 12 cards</span>
+      </div>
+      <p class="rplain"><strong>What it looked for:</strong> Broad GPU-underutilization sweep from instruction efficiency to cluster power. Eleven claims failed review (including C2 multi-node pinning, already reproduced, and C3 host launch, already removed by CUDA graph replay).</p>
+      <div class="rgrid">
+        <div class="rbox">
+          <h4>Landscape &amp; mechanism</h4>
+          <ul>
+            <li>Chunked-prefill schedulers (SLOWeave, SPEAR, Reservoir) often force measured chunk-latency tables to be nondecreasing so binary search works cleanly.</li>
+            <li>Sarathi-Serve showed tile boundaries make 257 tokens slower than 256; quantized kernels also switch dispatch paths. A cumulative max can carry an early slow point forward and block a faster larger chunk.</li>
+          </ul>
+        </div>
+        <div class="rbox">
+          <h4>Assumptions, risks &amp; kill gate</h4>
+          <ul>
+            <li><strong>Strongest threat:</strong> An aligned grid, kernel fix, or tail-error reserve may eliminate every crossing. Requires an absolute elapsed-time decrease across a real deadline, not just a throughput dip.</li>
+            <li><strong>Kill gate:</strong> Screen on M5 MLX first, then CUDA. GO requires &ge; 5% compliant completions over the strongest tuned monotone budget.</li>
+          </ul>
+        </div>
+      </div>
+    </article>
+
+    <!-- ===================================================================== -->
+    <!-- CHAPTER 4: MULTI-ROUTER HERDING & DISAGGREGATED LEASES (R09, R15)     -->
+    <!-- ===================================================================== -->
+    <div class="chapter-head" id="ch4" data-group="ch4">
+      <div class="chapter-tag">Chapter 4 · Multi-Router Herding &amp; Disaggregated KV Recovery</div>
+      <h2 class="chapter-title">Distributed coordination breaks when local decisions lag behind shared state</h2>
+      <p class="chapter-sub">Covers R09 (prefix-aware multi-router herding) and R15 (disaggregated KV lease renewal under fallback recompute).</p>
+    </div>
+
+    <section class="panel" data-group="ch4">
+      <h2><span class="num">5</span>Active-active prefix routers herd onto the same warm backend because stale load narrows choices (R09).</h2>
+      <p class="sub">When R routers each see delayed peer load, they all send a hot prefix to the same cached backend, spiking p99 TTFT even while hit rate stays high. Classical power-of-two random choices cure herding in load-only stages, but break prefix affinity; production stacks today disagree on whether to run 1 router (llm-d), active-passive (Gateway API), best-effort sync (Dynamo), or select-and-reserve broadcast (Ray).</p>
+      <svg id="svg-ch4-herd" viewBox="0 0 700 205"></svg>
+      <div class="foot">R09-C5'' compares event-synced routing, select-and-reserve broadcast, DualMap two-hash, bounded-load hashing, and power-of-d among current prefix holders.</div>
+    </section>
+
+    <section class="panel" data-group="ch4">
+      <h2><span class="num">6</span>Local fallback recompute after one failed KV handoff could starve lease renewals for healthy calls (R15).</h2>
+      <p class="sub">In disaggregated serving, a prefiller holds KV under a lease (e.g., 20 s with a 5 s guard = 15 s renewal window) while a decoder admits and renews it. If one read fails and opt-in local recompute runs on the decoder, it can stall the scheduler loop long enough to push other admitted calls past their lease guard.</p>
+      <svg id="svg-ch4-lease" viewBox="0 0 700 175"></svg>
+      <div class="foot">R15-C6 tests whether this causal cascade happens in real logs before designing any lease-slack recompute cap.</div>
+    </section>
+
+    <article class="rcard top-lead" id="R09" data-group="ch4" data-top="1" data-local="1">
+      <div class="rcard-top">
+        <span class="rid">R09</span>
+        <h3 class="rtitle">Many routers, one cache: what herding costs in prefix-aware LLM routing</h3>
+        <a class="rfile" href="R09-inference-landscape-gaps/dossier.md">dossier.md</a>
+      </div>
+      <div class="rmeta">
+        <span class="badge b-top">Top thesis lead</span>
+        <span class="badge b-med">MEASURE-FIRST · Medium conf · Medium thesis fit</span>
+        <span class="badge b-neu">T-05 Whole landscape · 2026-12-02</span>
+        <span class="badge b-neu">Local Mac ready (sim)</span>
+      </div>
+      <p class="rplain"><strong>What it looked for:</strong> 14-area whole-landscape sweep (571 ledger rows, 65 seeds, 13 cards) mining stated future work and underscaled evaluations across serving, kernels, quantization, parallelism, clusters, workloads, and hardware.</p>
+      <div class="rgrid">
+        <div class="rbox">
+          <h4>Landscape &amp; the production split</h4>
+          <ul>
+            <li>Dynamo PR 19491 measured 2x step-time herding with 19 frontends in the load-only decode stage, but warned power-of-two breaks cache affinity and left the prefix stage unmeasured.</li>
+            <li>Ray PR 65010 merged select-and-reserve broadcast but reported only p50 TTFT and spread, not p99 or hit rate. Hashing (DualMap, bounded-load) avoids stale load but ignores eviction-driven holder churn.</li>
+          </ul>
+        </div>
+        <div class="rbox">
+          <h4>Secondary survivors in R09</h4>
+          <ul>
+            <li><strong>C3':</strong> Thinking-budget throughput when KV binds (runnable on Colab, low thesis fit).</li>
+            <li><strong>C12':</strong> Speculative decoding break-even under expert parallelism (blocked on 8 GPUs, high scoop risk).</li>
+          </ul>
+        </div>
+        <div class="rbox">
+          <h4>Assumptions, risks &amp; kill gate</h4>
+          <ul>
+            <li><strong>Biggest kill risk:</strong> In one simulated 8-replica test on the Mooncake agent trace, router policy did not matter at all.</li>
+            <li><strong>Kill gate:</strong> Discrete-event simulator on the Mac (R=1..16 routers, N=8..32 backends). KILL if at R=8 the best tuned design stays within 5% p99 TTFT and 2 points hit rate of R=1 on every real trace.</li>
+          </ul>
+        </div>
+      </div>
+    </article>
+
+    <article class="rcard" id="R15" data-group="ch4">
+      <div class="rcard-top">
+        <span class="rid">R15</span>
+        <h3 class="rtitle">Can recovering one failed handoff cause another?</h3>
+        <a class="rfile" href="R15-disaggregation/dossier.md">dossier.md</a>
+      </div>
+      <div class="rmeta">
+        <span class="badge b-low">MEASURE-FIRST · Low conf</span>
+        <span class="badge b-neu">T-06 Disaggregation · 2026-12-26</span>
+        <span class="badge b-neu">Blocked on logs + 2 RDMA hosts</span>
+      </div>
+      <p class="rplain"><strong>What it looked for:</strong> Mapped disaggregated inference from single-device scheduling to remote storage and racks (883 discovery records, 65 full-text reviews, 14 cards). Thirteen cards lost to existing work or simple baselines.</p>
+      <div class="rgrid">
+        <div class="rbox">
+          <h4>Landscape &amp; synthesis insight</h4>
+          <ul>
+            <li>"Choose the split by the queue it removes and the dependency it adds." At low load, plain replicas start prompts sooner; strong tuned colocation recovers much of disaggregation's win.</li>
+            <li>Default disaggregated guides recommend failing fast with budgeted retries; local fallback recompute is opt-in, and lease guards have seconds of margin.</li>
+          </ul>
+        </div>
+        <div class="rbox">
+          <h4>Assumptions, risks &amp; kill gate</h4>
+          <ul>
+            <li><strong>Causal bar:</strong> Must separate delayed upstream admission from missed post-admission renewals caused specifically by earlier fallback tokens.</li>
+            <li><strong>Kill gate:</strong> Audit real incident logs first. KILL if renewals keep progressing, only artificially short leases fail, or recovery-window gain ceiling is &lt; 2 percentage points.</li>
+          </ul>
+        </div>
+      </div>
+    </article>
+
+    <!-- ===================================================================== -->
+    <!-- CHAPTER 5: AGENTIC WORKFLOWS & TRACE REPLAY (R14, R16)                -->
+    <!-- ===================================================================== -->
+    <div class="chapter-head" id="ch5" data-group="ch5">
+      <div class="chapter-tag">Chapter 5 · Scheduling Traces, Workflow Graphs &amp; Closed-Loop Tool Contention</div>
+      <h2 class="chapter-title">Public logs hide causality, and static replay hides tool-pool feedback</h2>
+      <p class="chapter-sub">Covers R14 (masked trace decision regret) and R16 (live tool queues and retries in agent admission).</p>
+    </div>
+
+    <section class="panel" data-group="ch5">
+      <h2><span class="num">7</span>One timing log fits two causal graphs (R14), and recorded waits miss tool-queue retry storms (R16).</h2>
+      <p class="sub">Left: When Call B starts after Call A finishes in a public trace without parent edges, an analyst cannot tell if B waited on A's answer or just waited for the GPU. Right: In a real agent loop, admitting too many roots bursts into a finite CPU tool pool, pushing tests past timeout and spawning retries that static wait replay never models.</p>
+      <svg id="svg-ch5-agent" viewBox="0 0 700 205"></svg>
+      <div class="foot">R14 measures paired scheduler regret under schema masking; R16 measures whether tool-queue + retry modeling beats conditional wait replay.</div>
+    </section>
+
+    <article class="rcard" id="R14" data-group="ch5">
+      <div class="rcard-top">
+        <span class="rid">R14</span>
+        <h3 class="rtitle">When can a public trace tell us which scheduler to use?</h3>
+        <a class="rfile" href="R14-scheduling-batching/dossier.md">dossier.md</a>
+      </div>
+      <div class="rmeta">
+        <span class="badge b-low">MEASURE-FIRST · Low conf</span>
+        <span class="badge b-neu">T-06 Sched &amp; Batching · 2026-12-26</span>
+        <span class="badge b-neu">Blocked on paired real traces</span>
+      </div>
+      <p class="rplain"><strong>What it looked for:</strong> Inference scheduling and batching from admission to cluster allocation (8 cards). C2 through C8 (queued prefill, risk scoring, KV waiting, phase separation, preemption, turn holdback, power) all had direct precedents; only trace-disclosure regret (C1) survived.</p>
+      <div class="rgrid">
+        <div class="rbox">
+          <h4>Landscape &amp; mechanism</h4>
+          <ul>
+            <li>Public traces (Azure, GitHub Copilot, FreeInference, MAServeBench) expose different subsets of root IDs, parent links, tool spans, and nesting.</li>
+            <li>Adding false ordering edges among independent calls can crush simulated deadline attainment (100% down to 4% in one benchmark), yet analysts often replay stripped logs to pick schedulers.</li>
+          </ul>
+        </div>
+        <div class="rbox">
+          <h4>Assumptions, risks &amp; kill gate</h4>
+          <ul>
+            <li><strong>Scale objection:</strong> Only 0.225% of logical sibling pairs overlapped in one production sample. Also, data owners can simply record typed predecessor IDs at source.</li>
+            <li><strong>Kill gate:</strong> Data gate in weeks 1-4 (no synthetic graphs). KILL if full disclosure flips &lt; 5% of decisions or a simple serial/parallel bracket matches the rule.</li>
+          </ul>
+        </div>
+      </div>
+    </article>
+
+    <article class="rcard" id="R16" data-group="ch5">
+      <div class="rcard-top">
+        <span class="rid">R16</span>
+        <h3 class="rtitle">Can replay tell us how many agents to admit?</h3>
+        <a class="rfile" href="R16-agentic-reasoning/dossier.md">dossier.md</a>
+      </div>
+      <div class="rmeta">
+        <span class="badge b-low">MEASURE-FIRST · Low conf</span>
+        <span class="badge b-neu">T-07 Agentic &amp; Reasoning · 2026-12-26</span>
+        <span class="badge b-neu">Needs 1x H100 + CPU tools</span>
+      </div>
+      <p class="rplain"><strong>What it looked for:</strong> Systems for reasoning and agentic workloads (11 cards). Two conditional survivors: C1 (branch-progress cutoff accuracy loss, cheapest local screen) and C2 (tool-queue + retry modeling for choosing an active-root cap).</p>
+      <div class="rgrid">
+        <div class="rbox">
+          <h4>Landscape &amp; why it is open</h4>
+          <ul>
+            <li>A preregistered comparison found dependency replay sufficient in serial math (excess loss &le; 3.7 points).</li>
+            <li>Coding agents differ: Continuum links fewer container timeouts to higher pass rates, TideSand shows contention shifts reward, and engine retries can leave orphan work behind.</li>
+          </ul>
+        </div>
+        <div class="rbox">
+          <h4>Assumptions, risks &amp; kill gate</h4>
+          <ul>
+            <li><strong>Main risk:</strong> Production sandbox requests rarely fail in one trace, and a short live canary sweep may choose the same root cap as a queue+retry model at equal budget.</li>
+            <li><strong>Kill gate:</strong> GO requires &ge; 5 percentage points less cap-selection regret than conditional wait replay and a cost-matched live canary, plus a retry ablation.</li>
+          </ul>
+        </div>
+      </div>
+    </article>
+
+    <!-- ===================================================================== -->
+    <!-- CHAPTER 6: DISTRIBUTED PARALLELISM (R17, R18)                         -->
+    <!-- ===================================================================== -->
+    <div class="chapter-head" id="ch6" data-group="ch6">
+      <div class="chapter-tag">Chapter 6 · Distributed Parallelism, Live Layout Switching &amp; Context Sharding</div>
+      <h2 class="chapter-title">Sizing the true prize of dynamic parallelism before building another switcher</h2>
+      <p class="chapter-sub">Covers R17 (proven upper bound on live TP/replica switching) and R18 (decode context parallelism prefix rounding).</p>
+    </div>
+
+    <section class="panel" data-group="ch6">
+      <h2><span class="num">8</span>Live layout switching trades pauses against fixed mixes (R17); DCP rounds prefix hits to d*B tokens (R18).</h2>
+      <p class="sub">Top: 4 GPUs can run as TP=4 (fast single request, all-reduce every layer, shared weights = more KV room) or 4 replicas (no comm, 4x weight copies). Six 2026 systems switch live in ~0.3 s, but none proved how much switching can beat ATP-style routing over a fixed mix across hours of real traffic. Bottom: Decode Context Parallelism (DCP) shards KV across d ranks, so logical cache blocks span d*B tokens and returning requests lose up to (d-1)*B eligible tokens to rounding.</p>
+      <svg id="svg-ch6-par" viewBox="0 0 700 225"></svg>
+      <div class="eq">R18 rounding loss:  logical_page = d * B   ->   max direct prefix loss = (d - 1) * B tokens
+                    e.g., B = 16, d = 2 -> logical page = 32 tokens, up to 16 tokens recomputed</div>
+      <div class="foot">R17 first test runs on a laptop (1h of the 6.1B-request Chutes trace); R18 screens 16-token prefix traces before touching GPUs.</div>
+    </section>
+
+    <article class="rcard top-lead" id="R17" data-group="ch6" data-top="1" data-local="1">
+      <div class="rcard-top">
+        <span class="rid">R17</span>
+        <h3 class="rtitle">How much could switching GPU layouts ever win on real traffic?</h3>
+        <a class="rfile" href="R17-distributed-parallelism/dossier.md">dossier.md</a>
+      </div>
+      <div class="rmeta">
+        <span class="badge b-top">Top thesis lead</span>
+        <span class="badge b-med">MEASURE-FIRST · Medium conf</span>
+        <span class="badge b-neu">T-08 Distributed · 2026-12-26</span>
+        <span class="badge b-neu">728 sources · Local Mac ready</span>
+      </div>
+      <p class="rplain"><strong>What it looked for:</strong> Distributed inference and parallelism across all 24 catalog lenses. Picked up a parked question from R10-C15: now that live parallelism switch pauses fell from 13-133 s to 0.2-0.4 s (Moebius, Flying Serving, Nitsum, OrionInfer), what is the actual upper bound on what any switcher could ever win over hours of public traffic?</p>
+      <div class="rgrid">
+        <div class="rbox">
+          <h4>Landscape &amp; why now</h4>
+          <ul>
+            <li>Nitsum showed 18.9% goodput gain on 8 GPUs over 10 minutes, but no proven bound over hours.</li>
+            <li>ATP (ATC '26) showed routing across a fixed mix of layouts beats a tuned single layout by 1.82x without switching at all.</li>
+            <li>The 1-year, 6.1B-request Chutes public trace now enables realistic multi-hour evaluation across 1, 4, and 16 groups of 4 GPUs.</li>
+          </ul>
+        </div>
+        <div class="rbox">
+          <h4>Hypotheses &amp; runner-ups</h4>
+          <ul>
+            <li>Switching should clear 5 points at small fleets (1 to a few groups) near the layout crossover, then vanish by 16 groups once whole groups can be dedicated to each layout.</li>
+            <li><strong>Runner-ups:</strong> C01''' (separate KV pools and migration, shares the same replay code) and C11''' (cross-node layout choice, blocked on compute).</li>
+          </ul>
+        </div>
+        <div class="rbox">
+          <h4>Assumptions, risks &amp; kill gate</h4>
+          <ul>
+            <li><strong>Main risk:</strong> The mathematical relaxation may be too loose under switching delays (as in circuit-switch theory).</li>
+            <li><strong>Kill gate:</strong> Laptop first test checks slack on 1 contiguous hour: GO to full map if slack &le; 2 points in &ge; 80% of active cells; PIVOT to C01''' if slack stays &ge; 3 points after tightening.</li>
+          </ul>
+        </div>
+      </div>
+    </article>
+
+    <article class="rcard" id="R18" data-group="ch6" data-local="1">
+      <div class="rcard-top">
+        <span class="rid">R18</span>
+        <h3 class="rtitle">Can lost prefix reuse change the best way to split attention?</h3>
+        <a class="rfile" href="R18-distributed-inference/dossier.md">dossier.md</a>
+      </div>
+      <div class="rmeta">
+        <span class="badge b-low">MEASURE-FIRST · Low conf</span>
+        <span class="badge b-neu">T-08 Distributed · 2026-12-26</span>
+        <span class="badge b-neu">Local trace screen first</span>
+      </div>
+      <p class="rplain"><strong>What it looked for:</strong> Second T-08 pass focused on context parallelism and expert backup (15 cards). Ranked lower in novelty than R17's shortlist; only C1 (DCP prefix-block rounding) reached a conditional trace screen.</p>
+      <div class="rgrid">
+        <div class="rbox">
+          <h4>Landscape &amp; mechanism</h4>
+          <ul>
+            <li>Decode Context Parallelism (DCP) shards long histories across ranks, coordinating a logical block of size <code>d * B</code>. Returning requests only reuse complete logical blocks and recompute up to <code>(d-1) * B</code> trailing tokens.</li>
+            <li>Previous benchmarks (PrefixBench) used 4096-aligned prefixes, masking unaligned rounding. New public 16-token hash traces allow measuring real exposure.</li>
+          </ul>
+        </div>
+        <div class="rbox">
+          <h4>Assumptions, risks &amp; kill gate</h4>
+          <ul>
+            <li><strong>Strongest threat:</strong> Partial hash hits under DCP are already proposed upstream (vLLM #71725), smaller legal page sizes may erase the loss, and a deterministic rounded-hit formula may capture the whole effect.</li>
+            <li><strong>Kill gate:</strong> Park immediately on local trace screen if &lt; 1% of turns differ and extra prefill attention pairs are &lt; 1%.</li>
+          </ul>
+        </div>
+      </div>
+    </article>
+
+    <!-- RECOMMENDED NEXT MOVES -->
+    <section class="panel" id="next">
+      <h2><span class="num">9</span>Recommended next moves by hardware availability.</h2>
+      <p class="sub">Four R records stand out as real thesis-scale bets, and three of those four can run their first falsification test on the MacBook Air M5 right now before spending GPU budget.</p>
+      <div class="rgrid">
+        <div class="rbox">
+          <h4>Start on the MacBook Air now</h4>
+          <ul>
+            <li><strong>R09 (Multi-router herding):</strong> Build the discrete-event simulator and test whether Mooncake vs. Zipf/agent traces show a real herding loss at R=8 routers.</li>
+            <li><strong>R17 (Layout switching bound):</strong> Write the relaxation and check slack on 1 contiguous hour of the Chutes trace.</li>
+            <li><strong>R01 (KV bistability):</strong> Run the fluid fixed-point sweep (E-C2a) and warm-vs-cold vllm-metal test (E-C2b).</li>
+          </ul>
+        </div>
+        <div class="rbox">
+          <h4>Once 1x to 8x CUDA GPUs are confirmed</h4>
+          <ul>
+            <li><strong>R08 (SM splitting vs. tuned disaggregation):</strong> Run the 1x H100 green-context screen (S1) against the optimistic disaggregated bound and plain replicas.</li>
+            <li><strong>R16 (Agent tool queues):</strong> If executable coding fixtures + 1x H100 are ready, test whether tool queueing beats static wait replay.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+  </main>
+</div>
+
+<script>
+/* Theme toggle with OS preference detection */
+(function() {
+  const root = document.documentElement;
+  const btn = document.getElementById('themeToggle');
+  const prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+  const saved = (() => { try { return localStorage.getItem('spelunk-theme'); } catch { return null; } })();
+  const init = saved || (prefersDark ? 'dark' : 'light');
+  function apply(t) {
+    root.setAttribute('data-theme', t);
+    btn.textContent = t === 'dark' ? 'Light' : 'Dark';
+  }
+  apply(init);
+  btn.addEventListener('click', () => {
+    const next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    apply(next);
+    try { localStorage.setItem('spelunk-theme', next); } catch {}
+  });
+})();
+
+/* SVG helpers */
+const NS = 'http://www.w3.org/2000/svg';
+const $ = id => document.getElementById(id);
+
+function el(svg, tag, attrs = {}, text) {
+  const n = document.createElementNS(NS, tag);
+  for (const [k, v] of Object.entries(attrs)) {
+    if (v !== undefined && v !== null) n.setAttribute(k, v);
+  }
+  if (text !== undefined) n.textContent = text;
+  svg.appendChild(n);
+  return n;
+}
+
+function txt(svg, x, y, s, { anchor = 'start', cls, size, color, weight } = {}) {
+  const style = [
+    color && `fill:${color}`,
+    size && `font-size:${size}px`,
+    weight && `font-weight:${weight}`
+  ].filter(Boolean).join(';');
+  return el(svg, 'text', { x, y, 'text-anchor': anchor, 'dominant-baseline': 'middle', class: cls, style: style || undefined }, s);
+}
+
+function box(svg, x, y, w, h, { color = 'var(--muted)', label, sub, tint = 0.14, dashed, rx = 6, hi } = {}) {
+  el(svg, 'rect', {
+    x, y, width: w, height: h, rx,
+    style: `fill:${color};fill-opacity:${tint};stroke:${hi ? 'var(--hi)' : color};stroke-width:${hi ? 2.2 : 1.25}${dashed ? ';stroke-dasharray:4 3' : ''}`
+  });
+  if (label !== undefined) txt(svg, x + w / 2, y + h / 2 - (sub ? 7 : 0), label, { anchor: 'middle', weight: 700 });
+  if (sub !== undefined) txt(svg, x + w / 2, y + h / 2 + 8, sub, { anchor: 'middle', cls: 'm', size: 9.8 });
+}
+
+let arrowId = 0;
+function arrow(svg, x1, y1, x2, y2, { color = 'var(--muted)', label, dashed, curve = 0, ly = -8 } = {}) {
+  const id = 'ah' + (arrowId++);
+  const defs = el(svg, 'defs');
+  const m = el(defs, 'marker', { id, viewBox: '0 0 10 10', refX: 8.5, refY: 5, markerWidth: 6.5, markerHeight: 6.5, orient: 'auto-start-reverse' });
+  el(m, 'path', { d: 'M0,0 L10,5 L0,10 z', style: `fill:${color}` });
+  const mx = (x1 + x2) / 2, my = (y1 + y2) / 2 - curve;
+  el(svg, 'path', {
+    d: `M${x1},${y1} Q${mx},${my} ${x2},${y2}`,
+    'marker-end': `url(#${id})`,
+    style: `fill:none;stroke:${color};stroke-width:1.45${dashed ? ';stroke-dasharray:4 3' : ''}`
+  });
+  if (label !== undefined) txt(svg, mx, my + ly, label, { anchor: 'middle', cls: 'm', size: 9.8 });
+}
+
+function span(svg, x1, y1, x2, y2, label, { color = 'var(--muted)' } = {}) {
+  const horiz = y1 === y2, t = 4;
+  const d = horiz ? `M${x1},${y1 - t} V${y1} H${x2} V${y1 - t}` : `M${x1 + t},${y1} H${x1} V${y2} H${x1 + t}`;
+  el(svg, 'path', { d, style: `fill:none;stroke:${color};stroke-width:1` });
+  if (horiz) txt(svg, (x1 + x2) / 2, y1 + 11, label, { anchor: 'middle', cls: 'm', size: 9.8 });
+  else txt(svg, x1 - 6, (y1 + y2) / 2, label, { anchor: 'end', cls: 'm', size: 9.8 });
+}
+
+/* DIAGRAM 1: Shared KV pool bistability (R01) + Preemption re-hit (R03) */
+(function() {
+  const s = $('svg-ch1-pool');
+  txt(s, 10, 14, 'WARM STATE (same offered load)', { weight: 700, color: 'var(--e2)', size: 10.5 });
+  box(s, 10, 26, 130, 32, { color: 'var(--e1)', label: 'In-flight KV', sub: 'fast prefill' });
+  box(s, 144, 26, 210, 32, { color: 'var(--e2)', label: 'Cached prefix pool', sub: 'high hit rate (~90%)' });
+
+  txt(s, 10, 86, 'COLD / SHOCKED (R01 trap)', { weight: 700, color: 'var(--hi)', size: 10.5 });
+  box(s, 10, 98, 250, 32, { color: 'var(--e1)', label: 'In-flight KV grows', sub: 'slow miss prefill pins blocks', hi: true });
+  box(s, 264, 98, 90, 32, { color: 'var(--e2)', label: 'Tiny cache', sub: 'evicts fast' });
+
+  arrow(s, 295, 60, 295, 94, { color: 'var(--hi)' });
+  txt(s, 303, 76, 'burst / restart', { color: 'var(--hi)', size: 9.8, weight: 700 });
+
+  box(s, 395, 16, 295, 114, { color: 'var(--hi)', tint: 0.06, dashed: true });
+  txt(s, 542, 30, 'R01 Positive Feedback Loop', { anchor: 'middle', weight: 700, color: 'var(--hi)' });
+  box(s, 410, 44, 118, 28, { color: 'var(--hi)', label: 'More misses' });
+  box(s, 558, 44, 118, 28, { color: 'var(--e1)', label: 'Longer prefill' });
+  box(s, 558, 92, 118, 28, { color: 'var(--e1)', label: 'More in-flight' });
+  box(s, 410, 92, 118, 28, { color: 'var(--e2)', label: 'Less cache cap' });
+  arrow(s, 528, 58, 555, 58, { color: 'var(--hi)' });
+  arrow(s, 617, 72, 617, 89, { color: 'var(--e1)' });
+  arrow(s, 558, 106, 531, 106, { color: 'var(--e2)' });
+  arrow(s, 469, 92, 469, 75, { color: 'var(--hi)' });
+
+  txt(s, 10, 154, 'R03: vLLM V1 PREEMPTION FREE-QUEUE MECHANISM (no swap)', { weight: 700, color: 'var(--e3)', size: 10.5 });
+  box(s, 10, 168, 134, 42, { color: 'var(--hi)', label: 'Preempted victim', sub: 'blocks freed, hashed' });
+  box(s, 212, 168, 256, 42, { color: 'var(--e2)', label: 'LRU free_blocks queue', sub: 'alloc <- [LRU ... MRU] <- victim' });
+  box(s, 536, 168, 154, 42, { color: 'var(--e3)', label: 'Victim resumes', sub: 're-hits surviving blocks' });
+  arrow(s, 144, 189, 209, 189, { color: 'var(--hi)', label: 'MRU end' });
+  arrow(s, 468, 189, 533, 189, { color: 'var(--e3)', label: 'lookup' });
+})();
+
+/* DIAGRAM 2: Hybrid model checkpoint alignment (R10) */
+(function() {
+  const s = $('svg-ch1-hybrid');
+  txt(s, 10, 14, 'Shared prefix = 1,468 tokens (Qwen3.8-27B hybrid: attention + recurrent state)', { weight: 700, size: 10.5 });
+
+  txt(s, 10, 48, 'BF16 KV', { weight: 700, color: 'var(--e2)' });
+  for (let i = 0; i < 4; i++) {
+    const x = 90 + i * 115;
+    box(s, x, 34, 110, 28, { color: i === 0 ? 'var(--e2)' : 'var(--muted)', label: i === 0 ? 'Block 1 (HIT)' : `Block ${i+1}`, tint: i === 0 ? 0.22 : 0.08 });
+  }
+  txt(s, 565, 48, '18.3% hit | 729 ms', { weight: 700, color: 'var(--e2)' });
+
+  txt(s, 10, 102, 'FP8 KV', { weight: 700, color: 'var(--hi)' });
+  for (let i = 0; i < 2; i++) {
+    const x = 90 + i * 230;
+    box(s, x, 88, 225, 28, { color: i === 0 ? 'var(--hi)' : 'var(--muted)', label: i === 0 ? '2x Block 1 (short -> MISS)' : '2x Block 2', tint: i === 0 ? 0.2 : 0.08, hi: i === 0 });
+  }
+  txt(s, 565, 102, '0.0% hit | 905 ms', { weight: 700, color: 'var(--hi)' });
+
+  const px = 262;
+  el(s, 'line', { x1: px, y1: 24, x2: px, y2: 132, style: 'stroke:var(--e1);stroke-width:1.8;stroke-dasharray:4 3' });
+  txt(s, px, 144, '1,468-token fork (past BF16 Block 1 checkpoint, short of FP8 2x Block 1)', { anchor: 'middle', weight: 700, color: 'var(--e1)', size: 10 });
+})();
+
+/* DIAGRAM 3: Speculative decoding loop + R04-R07, R11, R12 annotations */
+(function() {
+  const s = $('svg-ch2-spec');
+  box(s, 14, 72, 130, 52, { color: 'var(--e2)', label: 'Drafter', sub: 'proposes K tokens' });
+  box(s, 200, 72, 150, 52, { color: 'var(--e1)', label: 'Target Forward Pass', sub: 'verifies K+1 in 1 step' });
+  box(s, 405, 72, 130, 52, { color: 'var(--e3)', label: 'Accept / Stream', sub: 'exact target output' });
+  box(s, 578, 72, 110, 52, { color: 'var(--e3)', label: 'Planner / Stats', sub: 'update depth K' });
+
+  arrow(s, 144, 98, 197, 98, { color: 'var(--e2)', label: 'K drafts' });
+  arrow(s, 350, 98, 402, 98, { color: 'var(--e1)', label: 'logits' });
+  arrow(s, 535, 98, 575, 98, { color: 'var(--e3)', label: 'obs' });
+  el(s, 'path', { d: 'M633,124 V148 H79 V127', style: 'fill:none;stroke:var(--e3);stroke-width:1.3;stroke-dasharray:4 3' });
+  arrow(s, 79, 134, 79, 126, { color: 'var(--e3)' });
+  txt(s, 355, 142, 'next step K & hidden/KV state', { anchor: 'middle', cls: 'm', size: 9.5 });
+
+  box(s, 10, 8, 210, 40, { color: 'var(--hi)', label: 'R06: Coupled vs Independent', sub: 'EAGLE drifts w/ GPU fault' });
+  arrow(s, 115, 48, 95, 70, { color: 'var(--hi)' });
+
+  box(s, 238, 8, 214, 40, { color: 'var(--hi)', label: 'R07: Pruned Vocab + Grammar', sub: 'mask non-empty, target missing' });
+  arrow(s, 310, 48, 285, 70, { color: 'var(--hi)' });
+
+  box(s, 470, 8, 220, 40, { color: 'var(--hi)', label: 'R05: Shared Suffix Tree Leak', sub: 'stream_interval=1 leaks hits' });
+  arrow(s, 535, 48, 490, 70, { color: 'var(--hi)' });
+
+  box(s, 10, 174, 210, 52, { color: 'var(--muted)', label: 'R04 (KILL): Draft State Ops', sub: 'draft KV ~3%; fixes shipping' });
+  box(s, 240, 174, 215, 52, { color: 'var(--e5)', label: 'R11: Energy Under Bursts', sub: 'fast batch alters idle/wake' });
+  box(s, 475, 174, 215, 52, { color: 'var(--hi)', label: 'R12: Mixed-Batch Skip', sub: '1 new req drops whole batch obs' });
+  arrow(s, 610, 174, 625, 127, { color: 'var(--hi)' });
+})();
+
+/* DIAGRAM 4: R08 SM splitting vs Disaggregation + R13 Monotone table */
+(function() {
+  const s = $('svg-ch3-gpu');
+  txt(s, 10, 14, 'R08: THREE WAYS TO RUN 4 GPUs (TP=1)', { weight: 700, color: 'var(--e1)', size: 10.5 });
+
+  txt(s, 10, 40, 'Fixed 1:1 PD', { weight: 700, size: 10 });
+  box(s, 100, 26, 110, 26, { color: 'var(--e1)', label: '2P (idle?)', tint: 0.16 });
+  box(s, 216, 26, 110, 26, { color: 'var(--e2)', label: '2D (KV split)', tint: 0.16 });
+
+  txt(s, 10, 84, 'Tuned xP:yD', { weight: 700, color: 'var(--e3)', size: 10 });
+  box(s, 100, 70, 56, 26, { color: 'var(--e1)', label: '1P' });
+  box(s, 162, 70, 164, 26, { color: 'var(--e2)', label: '3D (less idle)', hi: true });
+
+  txt(s, 10, 128, 'SM-Split x4', { weight: 700, color: 'var(--hi)', size: 10 });
+  for (let i = 0; i < 4; i++) {
+    box(s, 100 + i * 57, 114, 52, 26, { color: 'var(--hi)', label: 'P|D' });
+  }
+  txt(s, 100, 152, 'Shared KV pool, 0 KV transfer, shared HBM BW', { cls: 'm', size: 9.5 });
+
+  txt(s, 10, 182, 'Replicas x4', { weight: 700, size: 10 });
+  box(s, 100, 168, 226, 26, { color: 'var(--muted)', label: '4x Chunked Prefill (no split)' });
+
+  el(s, 'line', { x1: 356, y1: 10, x2: 356, y2: 205, style: 'stroke:var(--border-strong);stroke-width:1;stroke-dasharray:4 4' });
+
+  txt(s, 374, 14, 'R13: MONOTONE TABLE HIDES FAST CHUNK', { weight: 700, color: 'var(--e4)', size: 10.5 });
+  el(s, 'line', { x1: 405, y1: 175, x2: 680, y2: 175, style: 'stroke:var(--muted);stroke-width:1.2' });
+  el(s, 'line', { x1: 405, y1: 35, x2: 405, y2: 175, style: 'stroke:var(--muted);stroke-width:1.2' });
+  txt(s, 542, 193, 'Prefill chunk size (tokens)', { anchor: 'middle', cls: 'm', size: 9.8 });
+  txt(s, 386, 105, 'ms', { anchor: 'middle', cls: 'm', size: 9.8 });
+
+  el(s, 'line', { x1: 405, y1: 92, x2: 680, y2: 92, style: 'stroke:var(--e2);stroke-width:1.4;stroke-dasharray:5 3' });
+  txt(s, 678, 83, 'decode deadline', { anchor: 'end', color: 'var(--e2)', weight: 700, size: 9.5 });
+
+  el(s, 'polyline', { points: '415,152 465,134 510,72 565,112 620,104 668,54', style: 'fill:none;stroke:var(--e1);stroke-width:2.2' });
+  el(s, 'polyline', { points: '415,152 465,134 510,72 565,72 620,72 668,54', style: 'fill:none;stroke:var(--hi);stroke-width:1.8;stroke-dasharray:4 3' });
+
+  el(s, 'circle', { cx: 565, cy: 112, r: 5, style: 'fill:var(--e2);stroke:var(--surface);stroke-width:1.5' });
+  txt(s, 565, 130, 'legal & faster!', { anchor: 'middle', color: 'var(--e2)', weight: 700, size: 9.5 });
+  txt(s, 510, 60, 'tile spike', { anchor: 'middle', color: 'var(--hi)', weight: 700, size: 9.5 });
+  txt(s, 615, 62, 'cum-max blocks it', { anchor: 'middle', color: 'var(--hi)', size: 9.2 });
+})();
+
+/* DIAGRAM 5: R09 Multi-router herding */
+(function() {
+  const s = $('svg-ch4-herd');
+  txt(s, 10, 14, 'EVENT-SYNCED ROUTERS WITH STALE LOAD (herding)', { weight: 700, color: 'var(--hi)', size: 10.5 });
+  for (let i = 0; i < 3; i++) {
+    box(s, 10, 32 + i * 44, 115, 34, { color: 'var(--e1)', label: `Router ${i+1}`, sub: 'stale load view' });
+  }
+  box(s, 235, 32, 135, 44, { color: 'var(--hi)', label: 'Backend A (warm)', sub: 'all 3 pile on -> p99!', hi: true });
+  box(s, 235, 92, 135, 34, { color: 'var(--muted)', label: 'Backend B', sub: 'idle' });
+  box(s, 235, 136, 135, 34, { color: 'var(--muted)', label: 'Backend C', sub: 'idle' });
+
+  arrow(s, 125, 49, 232, 48, { color: 'var(--hi)' });
+  arrow(s, 125, 93, 232, 56, { color: 'var(--hi)' });
+  arrow(s, 125, 137, 232, 64, { color: 'var(--hi)' });
+  txt(s, 178, 184, 'sync lag / dropped load events', { anchor: 'middle', color: 'var(--hi)', size: 9.5 });
+
+  el(s, 'line', { x1: 392, y1: 10, x2: 392, y2: 196, style: 'stroke:var(--border-strong);stroke-width:1;stroke-dasharray:4 4' });
+
+  txt(s, 410, 14, 'COMPETING MULTI-ROUTER DESIGNS', { weight: 700, color: 'var(--e2)', size: 10.5 });
+  box(s, 410, 32, 280, 42, { color: 'var(--e2)', label: '1. Select-and-reserve (Ray)', sub: 'atomic reserve + peer broadcast' });
+  box(s, 410, 86, 280, 42, { color: 'var(--e3)', label: '2. Hash candidate set (DualMap)', sub: '2 deterministic hashes; blind to eviction' });
+  box(s, 410, 140, 280, 42, { color: 'var(--e5)', label: '3. Power-of-d on prefix holders', sub: 'spread load only among warm copies' });
+})();
+
+/* DIAGRAM 6: R15 Disaggregated KV lease cascade */
+(function() {
+  const s = $('svg-ch4-lease');
+  txt(s, 10, 14, 'PREFILLER -> DECODER LEASE TIMELINE (20 s lease, 5 s guard = 15 s window)', { weight: 700, color: 'var(--e1)', size: 10.5 });
+
+  txt(s, 10, 56, 'Prefiller KV', { weight: 700, color: 'var(--e1)' });
+  txt(s, 10, 112, 'Decoder loop', { weight: 700, color: 'var(--e2)' });
+
+  box(s, 110, 38, 140, 34, { color: 'var(--e1)', label: 'Req 1 KV fails', sub: 'read error' });
+  box(s, 260, 38, 250, 34, { color: 'var(--e2)', label: 'Req 2..N leases ticking', sub: 'wait for renewal heartbeat' });
+  box(s, 520, 38, 170, 34, { color: 'var(--hi)', label: 'Leases expire!', sub: 'guard refuses read', hi: true });
+
+  box(s, 110, 94, 140, 34, { color: 'var(--e2)', label: 'Admits Req 2..N', sub: 'starts lease timers' });
+  box(s, 260, 94, 250, 34, { color: 'var(--hi)', label: 'Local fallback recompute (Req 1)', sub: 'blocks scheduler / delays renewals', hi: true });
+  box(s, 520, 94, 170, 34, { color: 'var(--hi)', label: 'More fallbacks?', sub: 'cascading declines' });
+
+  arrow(s, 180, 72, 285, 92, { color: 'var(--hi)', label: 'opt-in fallback', ly: -4 });
+  arrow(s, 455, 94, 540, 74, { color: 'var(--hi)', label: '>15 s gap', ly: -4 });
+  span(s, 260, 144, 510, 144, 'R15-C6 asks: does this stall ever exceed the 15 s renewal margin in real logs?', { color: 'var(--muted)' });
+})();
+
+/* DIAGRAM 7: R14 Masked trace ambiguity + R16 Tool queue retry */
+(function() {
+  const s = $('svg-ch5-agent');
+  txt(s, 10, 14, 'R14: ONE TIMING LOG, TWO CAUSAL GRAPHS', { weight: 700, color: 'var(--e1)', size: 10.5 });
+  box(s, 10, 30, 325, 36, { color: 'var(--muted)', label: 'Public log:  [Call A: 0..2s]  ->  [Call B: 2..4s]', sub: 'parent / join IDs masked out' });
+
+  box(s, 10, 88, 152, 92, { color: 'var(--e1)', tint: 0.08 });
+  txt(s, 86, 102, 'Story 1: True Join', { anchor: 'middle', weight: 700, color: 'var(--e1)' });
+  box(s, 24, 116, 48, 24, { color: 'var(--e1)', label: 'A' });
+  box(s, 100, 116, 48, 24, { color: 'var(--e1)', label: 'B' });
+  arrow(s, 72, 128, 97, 128, { color: 'var(--e1)' });
+  txt(s, 86, 160, 'B cannot start early', { anchor: 'middle', cls: 'm', size: 9.5 });
+
+  box(s, 182, 88, 153, 92, { color: 'var(--e2)', tint: 0.08 });
+  txt(s, 258, 102, 'Story 2: GPU Queue', { anchor: 'middle', weight: 700, color: 'var(--e2)' });
+  box(s, 200, 114, 116, 20, { color: 'var(--e2)', label: 'A (ready @ 0)' });
+  box(s, 200, 140, 116, 20, { color: 'var(--e2)', label: 'B (ready @ 0)' });
+  txt(s, 258, 170, 'B free to batch w/ A', { anchor: 'middle', cls: 'm', size: 9.5 });
+
+  arrow(s, 110, 66, 86, 86, { color: 'var(--e1)' });
+  arrow(s, 235, 66, 258, 86, { color: 'var(--e2)' });
+
+  el(s, 'line', { x1: 356, y1: 10, x2: 356, y2: 196, style: 'stroke:var(--border-strong);stroke-width:1;stroke-dasharray:4 4' });
+
+  txt(s, 374, 14, 'R16: CLOSED-LOOP AGENT TOOL CONTENTION', { weight: 700, color: 'var(--e3)', size: 10.5 });
+  box(s, 374, 34, 120, 42, { color: 'var(--e1)', label: 'Fast GPU', sub: 'admits C roots' });
+  box(s, 545, 34, 145, 42, { color: 'var(--hi)', label: 'CPU Tool Pool', sub: 'finite slots saturate', hi: true });
+  box(s, 545, 118, 145, 42, { color: 'var(--hi)', label: 'Timeout + Retry', sub: 'competes w/ originals' });
+  box(s, 374, 118, 120, 42, { color: 'var(--e3)', label: 'Late / Failed', sub: 'goodput drops' });
+
+  arrow(s, 494, 55, 542, 55, { color: 'var(--e1)', label: 'burst' });
+  arrow(s, 617, 76, 617, 115, { color: 'var(--hi)', label: 'queue wait' });
+  arrow(s, 545, 139, 497, 139, { color: 'var(--hi)' });
+  arrow(s, 545, 124, 545, 79, { color: 'var(--hi)', dashed: true, curve: 32, label: 're-enter' });
+  txt(s, 532, 184, 'Static wait replay misses queue + retry knee', { anchor: 'middle', cls: 'm', size: 9.5 });
+})();
+
+/* DIAGRAM 8: R17 Live layout switching + R18 DCP rounding */
+(function() {
+  const s = $('svg-ch6-par');
+  txt(s, 10, 14, 'R17: LIVE SWITCHING (0.3 s PAUSE) VS. FIXED MIX ROUTING (ATP)', { weight: 700, color: 'var(--e1)', size: 10.5 });
+  box(s, 10, 30, 175, 52, { color: 'var(--e1)', label: 'TP = 4 (1 fast group)', sub: 'all-reduce/layer | max KV' });
+  box(s, 255, 30, 175, 52, { color: 'var(--e2)', label: '4x Replicas (TP = 1)', sub: '0 comm | 4x weights' });
+  arrow(s, 185, 48, 252, 48, { color: 'var(--hi)', label: '0.3 s switch' });
+  arrow(s, 255, 66, 188, 66, { color: 'var(--hi)', dashed: true });
+
+  box(s, 468, 30, 222, 52, { color: 'var(--e3)', label: 'Rival: Fixed Mix (ATP)', sub: '0 pauses; route req to best layout' });
+  txt(s, 350, 100, 'Question: At 1, 4, and 16 GPU groups, can ANY switcher beat a fixed mix by >= 5 pts?', { anchor: 'middle', cls: 'm', size: 9.8 });
+
+  el(s, 'line', { x1: 10, y1: 118, x2: 690, y2: 118, style: 'stroke:var(--border-strong);stroke-width:1;stroke-dasharray:4 4' });
+
+  txt(s, 10, 136, 'R18: DECODE CONTEXT PARALLELISM (DCP) PREFIX ROUNDING (B=16, d=2 -> logical page=32)', { weight: 700, color: 'var(--e4)', size: 10.2 });
+  for (let p = 0; p < 3; p++) {
+    const x = 10 + p * 222;
+    const isHit = p < 2;
+    box(s, x, 152, 104, 34, { color: isHit ? 'var(--e2)' : 'var(--hi)', label: `Rank 0: B${p*2+1}`, sub: '16 tok', hi: !isHit });
+    box(s, x + 108, 152, 104, 34, { color: isHit ? 'var(--e2)' : 'var(--muted)', label: `Rank 1: B${p*2+2}`, sub: isHit ? '16 tok' : 'unmatched', tint: isHit ? 0.16 : 0.07 });
+    span(s, x, 198, x + 212, 198, isHit ? `Logical Page ${p+1} (32 tok HIT)` : 'Incomplete -> B5 recomputed!', { color: isHit ? 'var(--e2)' : 'var(--hi)' });
+  }
+})();
+
+/* Filter buttons */
+document.querySelectorAll('.fbtn').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('.fbtn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    const f = btn.dataset.filter;
+    document.querySelectorAll('[data-group]').forEach(el => {
+      if (f === 'all') {
+        el.classList.remove('hidden');
+      } else if (f === 'top') {
+        el.classList.toggle('hidden', el.dataset.top !== '1');
+      } else if (f === 'local') {
+        el.classList.toggle('hidden', el.dataset.local !== '1');
+      } else {
+        el.classList.toggle('hidden', el.dataset.group !== f);
+      }
+    });
+  });
+});
+</script>
+</body>
+</html>
