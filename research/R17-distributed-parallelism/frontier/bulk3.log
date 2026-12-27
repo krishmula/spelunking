@@ -1,0 +1,6 @@
+## "2D" "tensor parallelism" -> 4 of 0-or-all
+## Ulysses sequence parallel inference -> 8 of 0-or-all
+## overlap "tensor parallelism" communication -> 31 of 0-or-all
+## linear attention "tensor parallel" -> 4 of 0-or-all
+## Mamba distributed inference parallel -> 5 of 0-or-all
+## hybrid attention model parallel serving -> 31 of 0-or-all

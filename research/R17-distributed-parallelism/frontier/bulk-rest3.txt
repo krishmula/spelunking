@@ -1,0 +1,6 @@
+"2D" "tensor parallelism"
+Ulysses sequence parallel inference
+overlap "tensor parallelism" communication
+linear attention "tensor parallel"
+Mamba distributed inference parallel
+hybrid attention model parallel serving
