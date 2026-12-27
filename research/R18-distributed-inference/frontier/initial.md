@@ -1,0 +1,5 @@
+# Independent map before consulting earlier decisions
+
+Split by ownership. A replica owns a request, a pipeline stage owns layers, a tensor group owns slices, a sequence group owns tokens, an expert group owns a routed subset. Overlays include tier, failure domain, and time of reassignment. Ask what moves on the latency path, what remains available after a rank loss, and what changes the admissible batch. Search branches in search.tsv.
+
+Initial signals from independent readings of SPLASH, FailSafe, EEP, LUMEN, TKNP, and the vLLM DCP search. Reject generic switching, faster restart and matched GPU sweeps as starting contributions. Test two distinctions after prior review. Can shrinking expert groups actually clear client retries when KV replays compete with repair? Can a layout gain from more KV slots reverse under an identical logical admission budget, especially with mixed lengths? Other leads include short-lived switch buffers, progress reversal in optimistic collectives, and expert placement coupled to speculative acceptance.

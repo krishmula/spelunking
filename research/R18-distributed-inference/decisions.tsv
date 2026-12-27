@@ -1,0 +1,24 @@
+ts	phase	decision	why	evidence	result
+2026-12-26T08:51:00Z	start	Allocate R18	Preserve existing R17 and defer reading prior candidates	constraints.md	open
+2026-12-26T08:56:16Z	discovery	Narrow to C1 and C2 for panel	Generic switching, fault protection and scaling comparisons have direct predecessors	candidates.md	pass 1 open
+2026-12-26T09:10:50Z	pass1	Reject C3 as stated	Novelty Kills. Analytical and multicluster comparisons exist [L129][L105]. A new fabric alone adds little.	candidates.md#first-pass-exclusions	KILL
+2026-12-26T09:10:50Z	pass1	Reject C4 as stated	Novelty Kills. Drain threshold [L143], transition headroom [L101], preempt and replay [L103]. Cross-node policy transfer remains untested here.	candidates.md#first-pass-exclusions	KILL
+2026-12-26T09:10:50Z	pass1	Reject C5 as stated	Novelty Kills [L30][L90][L29]. Added network contention would require a sharper question.	candidates.md#first-pass-exclusions	KILL
+2026-12-26T09:10:50Z	pass1	Reject C6 as stated	Novelty Kills [L111][L112][L139]. WAN variability may still matter.	candidates.md#first-pass-exclusions	KILL
+2026-12-26T09:10:50Z	pass1	Reject C7 as stated	Novelty Kills for the counting claim [L341] App G and replication [L241][L320]. Projected deliveries are not real time.	candidates.md#first-pass-exclusions	KILL
+2026-12-26T09:10:50Z	pass1	Reject C8 as stated	Novelty Kills [L345] §5.2.1. More shapes alone would be replication.	candidates.md#first-pass-exclusions	KILL
+2026-12-26T09:10:50Z	pass1	Reject C9 as stated	Novelty Kills [L1][L3][L60]. Whole-node loss is also covered. The narrower C2 was separately reviewed.	candidates.md#first-pass-exclusions	KILL
+2026-12-26T09:10:50Z	pass1	Reject C10 as stated	Novelty Kills [L222][L243]. Changing selected experts violates the requested function.	candidates.md#first-pass-exclusions	KILL
+2026-12-26T09:10:50Z	pass1	Reject C11 as stated	Adjacent Kills as generic mechanism [L21][L72][L73][L74]. Uniform GPU support and cost still need checking for C1.	candidates.md#first-pass-exclusions	KILL
+2026-12-26T09:10:50Z	pass1	Reject C12 as stated	Novelty Kills [L41]. Cross-host causal attribution is a different study.	candidates.md#first-pass-exclusions	KILL
+2026-12-26T09:10:50Z	pass1	Reject C13 as stated	Novelty Kills the general observation [L301]. A clean link-only intervention would improve attribution but lacks a new decision here.	candidates.md#first-pass-exclusions	KILL
+2026-12-26T09:10:50Z	pass1	Reject C14 as stated	Novelty Kills [L40] §4.3 and App A. Smaller deployments may see no starvation.	candidates.md#first-pass-exclusions	KILL
+2026-12-26T09:10:50Z	pass1	Reject C15 as stated	Novelty Kills [L43][L20]. Widening, quality and bandwidth need separate controls.	candidates.md#first-pass-exclusions	KILL
+2026-12-26T11:12:11Z	review	Reject inventing the bound or a generic placement primitive	Partial hits and scattered recovery already exist	pass2/review.md	keep only incremental questions
+2026-12-26T11:12:11Z	review	C1 remains a measurement screen	Fine identities support a cheap check but a deterministic rule may suffice	proposals.md	MEASURE-FIRST
+2026-12-26T11:12:11Z	review	C2 conditional on surviving host backups and useful transfer savings	Node loss can remove both GPU and DRAM state. EPIC overlap is a strong rival	pass2/review.md	MEASURE-FIRST
+2026-12-26T11:12:11Z	access	Block live C1 and C2 validation	No confirmed cluster reservation, live sessions or failure topology. C1 aligned trace screen feasible locally	constraints.md	no experiments
+2026-12-26T11:12:11Z	gates	C1 pre-register screen and stop rules	Park below 1% turns and attention pairs unless 5% tail exception. GO lower bound 5 points both workloads and tail guard. KILL upper below 2 or simple within 1. PIVOT only reproducible regime crossing	proposals.md	unrun
+2026-12-26T11:12:11Z	gates	C2 pre-register repair gates	KILL free gain below 10% or 0.5s, simple within 5% or correctness failure. GO lower bound over 20% and 0.5s in two settings with healthy loss at most 2%. PIVOT post-repair skew only	proposals.md	unrun
+2026-12-26T11:12:11Z	audit	Cross-check completed R17 separately and retain local IDs	203 prior detailed paper rows plus 39 here minus 22 matches	review-index.tsv	220 indexed
+2026-12-26T11:12:11Z	rank	C1 first to screen, C2 conditional, no thesis commitment	Both lack a measured margin over strong alternatives	README.md	no GO

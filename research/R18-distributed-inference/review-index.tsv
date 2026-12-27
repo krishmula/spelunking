@@ -1,0 +1,221 @@
+title	url	R18_id	R18_type	R17_id	R17_type
+Surviving Partial Rank Failures in Wide Expert-Parallel MoE Inference	https://arxiv.org/pdf/2605.10670	L1	preprint	L22	preprint
+ReviveMoE: Fast Recovery for Hardware Failures in Large-Scale MoE LLM Inference Deployments	https://arxiv.org/pdf/2602.21140	L2	preprint		
+Making MoE-based LLM Inference Resilient with Tarragon	https://arxiv.org/pdf/2601.01310	L3	preprint	L538	preprint
+LUMEN: Coordinated Failure Recovery for Distributed LLM Serving	https://arxiv.org/pdf/2606.17787	L4	preprint	L6	preprint
+FailSafe: High-performance Resilient Serving	https://arxiv.org/pdf/2511.14116	L5	preprint	L5	preprint
+EvoDP: Capacity- and Prefix-Aware Decode Rank Scheduling for Disaggregated LLM Serving	https://arxiv.org/abs/2612.26085	L40	preprint	L392	preprint
+PipeLilt: Reducing Bubbles in Pipeline-Parallel LLM Serving	https://arxiv.org/abs/2611.36722	L41	preprint	L162	preprint
+Adaptive Context Parallelism for Production LLM Serving	https://arxiv.org/abs/2609.04774	L44	preprint	L395	preprint
+When Fancy Eviction Fails: Rethinking Cache Replacement For LLM Prefix Reuse	https://arxiv.org/abs/2609.28870	L48	preprint		
+Balancing and Beyond: Communication-Centric Optimizations in Expert Parallelism	https://ennanzhai.github.io/pub/sigcomm26-acclep.pdf	L60	paper		
+PrefixBench-H100: Characterizing Prefix Reuse and Time-to-First-Token in H100 LLM Serving	https://arxiv.org/pdf/2609.19657	L411	preprint		
+DeepSeek-V3 Technical Report	https://arxiv.org/pdf/2412.19437	L204	preprint		
+LoongServe: Efficiently Serving Long-Context Large Language Models with Elastic Sequence Parallelism	https://arxiv.org/abs/2404.09526	L125	preprint	L15	paper
+Context Parallelism for Scalable Million-Token Inference	https://arxiv.org/pdf/2411.01783	L208	preprint	L132	paper
+Decode Token Parallelism: Memory-Efficient Distributed Attention Parallelism for Scalable LLM Decoding	https://arxiv.org/abs/2611.13293	L209	preprint		
+SPLASH: Switching Parallel Layouts of Attention with Seamless Handoff for LLM Serving	https://arxiv.org/abs/2609.37626	L101	preprint	L401	paper
+S-HPLB: Efficient LLM Attention Serving via Sparsity-Aware Head Parallelism Load Balance	https://arxiv.org/abs/2603.10353	L213	preprint		
+CascadeEP: Asynchronous Expert Execution for MoE Prefill under Attention Imbalance	https://arxiv.org/pdf/2609.33252	L218	preprint		
+Cov-EPLB: Covariance-Aware Expert Parallel Load Balancing	https://arxiv.org/pdf/2612.28972	L222	preprint		
+EPD-Serve: A Flexible Multimodal EPD Disaggregation Inference Serving System On Ascend	https://arxiv.org/pdf/2601.11590	L224	preprint		
+Distributed LLM Inference via Communication-Efficient Speculative Decoding	https://arxiv.org/pdf/2610.35957	L228	preprint		
+ModServe: Modality- and Stage-Aware Resource Disaggregation for Scalable Multimodal Model Serving	https://arxiv.org/abs/2502.00937	L238	preprint		
+UltraEP: Unleash MoE Training and Inference on Rack-Scale Nodes with Near-Optimal Load Balancing	https://arxiv.org/abs/2606.04101	L239	preprint	L217	preprint
+FLYING SERVING: On-the-Fly Parallelism Switching for Large Language Model Serving	https://arxiv.org/abs/2602.22593	L102	preprint	L381	paper
+ReMP: Low-Downtime Runtime Model-Parallelism Reconfiguration for LLM Serving	https://arxiv.org/abs/2606.18741	L103	preprint		
+xInfer: Elastic Parallelism and Load Balancing for Long-Tail Offline LLM Inference	https://arxiv.org/abs/2612.05145	L104	preprint	L181	preprint
+Helix: Serving Large Language Models over Heterogeneous GPUs and Network via Max-Flow	https://arxiv.org/abs/2406.01566	L111	preprint	L90	paper
+Benchmarking LLM Inference on Desktop-Scale NVIDIA Grace Blackwell Clusters	https://arxiv.org/abs/2611.20289	L128	preprint	L341	preprint
+Evaluating Parallelism Strategies in LLM Inference via Performance Modeling and Benchmarking	https://arxiv.org/abs/2612.17570	L129	preprint		
+PipeLive: Efficient Live In-place Pipeline Parallelism Reconfiguration for Dynamic LLM Serving	https://arxiv.org/abs/2604.12171	L133	preprint	L103	preprint
+Amoeba: Runtime Tensor Parallel Transformation for LLM Inference Services	https://arxiv.org/pdf/2509.19729v2	L143	paper		
+Communication Compression for Tensor Parallel LLM Inference	https://arxiv.org/pdf/2411.09510	L301	preprint	L53	preprint
+Every Microsecond Matters: Achieving Near Speed-of-Light Latency in GPU Collectives	https://arxiv.org/pdf/2607.16100	L302	preprint	L57	paper
+SiFAR: Synchronization-Free All-Reduce for Low-Latency LLM Inference	https://arxiv.org/pdf/2607.08973	L311	preprint	L56	preprint
+Efficient Expert-Parallel Communication on PCIe-Connected Consumer GPUs	https://arxiv.org/pdf/2609.40093	L315	preprint	L226	preprint
+Characterizing Parallelism Strategies in LLM Inference: Fundamental Compute-Communication Trade-offs	https://arxiv.org/abs/2610.05305	L122	preprint	L257	preprint
+Where the Interconnect Time Goes in MoE Decode - from System-on-Wafer to Scale-Out Clusters	https://arxiv.org/pdf/2612.24012	L320	preprint		
+Measuring the Communication Demands of Mixture-of-Experts Inference	https://arxiv.org/pdf/2612.27520	L341	preprint		
+Understanding and Improving Communication Performance in Multi-node LLM Inference	https://arxiv.org/pdf/2511.09557	L345	paper	L55	paper
+FastEEP: Fast Intra-Instance Elastic Scaling for Expert-Parallel MoE Serving	https://arxiv.org/abs/2610.18451			L1	preprint
+ElasticMoE: An Efficient Auto Scaling Method for Mixture-of-Experts Models	https://arxiv.org/abs/2510.02613			L2	preprint
+Moebius: Serving Mixture-of-Expert Models with Seamless Runtime Parallelism Switch	https://arxiv.org/abs/2606.26607			L3	preprint
+Towards Resiliency in Large Language Model Serving with KevlarFlow	https://arxiv.org/abs/2601.22438			L4	preprint
+Llumnix: Dynamic Scheduling for Large Language Model Serving	https://arxiv.org/abs/2406.03243			L7	paper
+SpotServe: Serving Generative Large Language Models on Preemptible Instances	https://arxiv.org/abs/2311.15566			L8	paper
+Seesaw: High-throughput LLM Inference via Model Re-sharding	https://arxiv.org/abs/2503.06433			L9	preprint
+BlitzScale: Fast and Live Large Model Autoscaling with O(1) Host Caching	https://arxiv.org/abs/2412.17246			L10	preprint
+λScale: Enabling Fast Scaling for Serverless Large Language Model Inference	https://arxiv.org/abs/2502.09922			L11	preprint
+Arctic Inference with Shift Parallelism: Fast and Efficient Open Source Inference System for Enterprise AI	https://arxiv.org/abs/2507.11830			L12	preprint
+DéjàVu: KV-cache Streaming for Fast, Fault-tolerant Generative LLM Serving	https://arxiv.org/abs/2403.01876			L13	preprint
+DynamoLLM: Designing LLM Inference Clusters for Performance and Energy Efficiency	https://arxiv.org/abs/2408.00741			L14	preprint
+GhostServe: A Lightweight Checkpointing System in the Shadow for Fault-Tolerant LLM Serving	https://arxiv.org/abs/2605.00831			L16	paper
+Concordia: JIT-Compiled Persistent-Kernel Checkpointing for Fault-Tolerant LLM Inference	https://arxiv.org/abs/2606.23521			L27	preprint
+heSRPT: Parallel Scheduling to Minimize Mean Slowdown	https://arxiv.org/abs/2011.09676			L41	preprint
+Scheduling for Multi-Phase Parallelizable Jobs	https://arxiv.org/abs/2205.00518			L42	preprint
+Communication-optimal parallel 2.5D matrix multiplication and LU factorization algorithms	http://www.eecs.berkeley.edu/Pubs/TechRpts/2011/EECS-2011-10.pdf			L43	paper
+Characterizing the Influence of System Noise on Large-Scale Applications by Simulation	https://spcl.inf.ethz.ch/Publications/.pdf/hoefler-noise-sim.pdf			L44	paper
+Improving MapReduce Performance in Heterogeneous Environments	https://pdos.csail.mit.edu/~alex/osdi08/pdf/42_osdi_08.pdf			L45	paper
+Speeding Up Distributed Machine Learning Using Codes	https://arxiv.org/abs/1512.02673			L46	paper
+Parity Models: A General Framework for Coding-Based Resilience in ML Inference	https://arxiv.org/abs/1905.00863			L47	preprint
+Scaling Distributed Machine Learning with In-Network Aggregation	https://arxiv.org/abs/1903.06701			L48	paper
+ISO: Overlap of Computation and Communication within Seqenence For LLM Inference	https://arxiv.org/abs/2409.11155			L49	preprint
+Ladder-Residual: Parallelism-Aware Architecture for Accelerating Large Model Inference with Communication Overlapping	https://arxiv.org/abs/2501.06589			L50	paper
+TokenWeave: Efficient Compute-Communication Overlap for Distributed LLM Inference	https://arxiv.org/abs/2505.11329			L51	paper
+MSCCL++: Rethinking GPU Communication Abstractions for AI Inference	https://arxiv.org/abs/2504.09014			L52	paper
+Echo: Error-Compensated 4-Bit Tensor-Parallel Communication for LLM Training and Inference	https://arxiv.org/abs/2610.14277			L54	preprint
+The Cost of Synchronization in GPU Scale-Up Domains	https://arxiv.org/abs/2608.22503			L58	preprint
+SPD: Sync-Point Drop for Efficient Tensor Parallelism of Large Language Models	https://arxiv.org/abs/2502.20727			L59	paper
+Tensor-Parallelism with Partially Synchronized Activations	https://arxiv.org/abs/2506.19645			L60	preprint
+Parallel Track Transformers: Enabling Fast GPU Inference with Reduced Synchronization	https://arxiv.org/abs/2602.07306			L61	preprint
+Helix Parallelism: Rethinking Sharding Strategies for Interactive Multi-Million-Token LLM Decoding	https://arxiv.org/abs/2507.07120			L70	paper
+More GPUs or a Smaller Cache? Tensor Parallelism versus KV Compression for Memory-Bound LLM Serving	https://arxiv.org/abs/2608.23962			L75	preprint
+TPLA: Tensor Parallel Latent Attention for Efficient Disaggregated Prefill & Decode Inference	https://arxiv.org/abs/2508.15881			L85	paper
+Efficient AllReduce with Stragglers (StragglAR)	https://arxiv.org/abs/2505.23523			L86	preprint
+Scaling LLM Inference Beyond Amdahl's Limits via Eliminating Non-Scalable Overheads	https://arxiv.org/abs/2606.01927			L87	preprint
+Understanding Inference Scaling for LLMs: Bottlenecks, Trade-offs, and Performance Principles	https://arxiv.org/abs/2605.19775			L88	preprint
+Prima.cpp: Fast 30-70B LLM Inference on Heterogeneous and Low-Resource Home Clusters	https://arxiv.org/abs/2504.08791			L89	paper
+Parallax: Efficient LLM Inference Service over Decentralized Environment	https://arxiv.org/abs/2509.26182			L91	preprint
+MiniMesh: Breaking Interconnect, DVFS, and Routing Walls for Distributed LLM Inference on Commodity Apple Silicon Clusters	https://arxiv.org/abs/2612.03838			L92	preprint
+Cronus: Efficient LLM inference on Heterogeneous GPU Clusters via Partially Disaggregated Prefill	https://arxiv.org/abs/2509.17357			L93	preprint
+HexGen-2: Disaggregated Generative Inference of LLMs in Heterogeneous Environment	https://arxiv.org/abs/2502.07903			L94	paper
+EdgeShard: Efficient LLM Inference via Collaborative Edge Computing	https://arxiv.org/abs/2405.14371			L95	preprint
+TPI-LLM: Serving 70B-scale LLMs Efficiently on Low-resource Edge Devices	https://arxiv.org/abs/2410.00531			L96	preprint
+LEDGE: An Efficient Simulator for Distributed LLM Serving on Heterogeneous Edge Devices	https://arxiv.org/abs/2611.24085			L97	preprint
+Petals: Collaborative Inference and Fine-tuning of Large Models	https://arxiv.org/abs/2209.01188			L98	preprint
+Apto: Self-Adaptive CPU-GPU Hybrid MoE Inference on Shared PCs	https://arxiv.org/abs/2611.01859			L99	preprint
+Exact Makespan Bounds and the GPipe Homogeneity Bias for Heterogeneous LLM Inference Pipelines	https://arxiv.org/abs/2610.21815			L100	preprint
+HexGen: Generative Inference of Large Language Model over Heterogeneous Environment	https://arxiv.org/abs/2311.11514			L101	preprint
+LOIP: Collaborative LLM Inference with Offloading-based Pipeline Parallelism on Edge Devices	https://arxiv.org/abs/2512.21835			L102	preprint
+Towards Building Private LLMs: Exploring Multi-Node Expert Parallelism on Apple Silicon for Mixture-of-Experts Large Language Model	https://arxiv.org/abs/2506.23635			L104	paper
+LLM-PQ: Serving LLM on Heterogeneous Clusters with Phase-Aware Partition and Adaptive Quantization	https://arxiv.org/abs/2403.01136			L105	preprint
+SiliconBench: Speed, Memory, and Fidelity for LLM Serving on Unified-Memory Desktops	https://arxiv.org/abs/2609.19169			L106	preprint
+Serving Large Language Models on Huawei CloudMatrix384	https://arxiv.org/abs/2506.12708			L129	paper
+Huawei Cloud Model-as-a-Service on the CloudMatrix384 SuperPod (xDeepServe)	https://arxiv.org/abs/2508.02520			L130	paper
+Insights into DeepSeek-V3: Scaling Challenges and Reflections on Hardware for AI Architectures	https://arxiv.org/abs/2505.09343			L131	paper
+MegaScale-Infer: Serving Mixture-of-Experts at Scale with Disaggregated Expert Parallelism	https://arxiv.org/abs/2504.02263			L133	paper
+Optimizing Deployment Configurations for LLM Inference: Challenges and Insights	https://proceedings.mlsys.org/paper_files/paper/2026/file/97dc07f1253ab33ee514f395a82fa7cc-Paper-Conference.pdf			L134	paper
+FastAFD: When Does Attention-FFN Disaggregation Pay on Rack-Scale NVLink?	https://arxiv.org/abs/2611.07149			L141	preprint
+Scaling Multi-Node Mixture-of-Experts Inference Using Expert Activation Patterns	https://arxiv.org/abs/2604.23150			L161	preprint
+SwiftSpec: Ultra-Low Latency LLM Decoding by Scaling Asynchronous Speculative Decoding	https://arxiv.org/abs/2506.11309			L166	preprint
+EasySpec: Layer-Parallel Speculative Decoding for Efficient Multi-GPU Utilization	https://arxiv.org/abs/2502.02493			L167	preprint
+Are We Scaling the Right Thing? A System Perspective on Test-Time Scaling	https://arxiv.org/abs/2509.19645			L168	preprint
+Efficiently Serving Large Multimodal Models Using EPD Disaggregation	https://arxiv.org/abs/2501.05460			L169	preprint
+RServe: Overlapping Encoding and Prefill for Efficient LMM Inference	https://arxiv.org/abs/2509.24381			L170	preprint
+Why Speculative Decoding Works Better Than Predicted on Sparse MoE Models	https://arxiv.org/abs/2610.38981			L171	paper
+Block-Diagonal LoRA for Eliminating Communication Overhead in Tensor Parallel LoRA Serving	https://arxiv.org/abs/2510.23346			L172	preprint
+Workload-Dependent Latency Benefits of Heterogeneous E/PD Disaggregation in Dynamo for Multimodal Inference	https://arxiv.org/abs/2612.15515			L174	preprint
+PipeFusion: Patch-level Pipeline Parallelism for Diffusion Transformers Inference	https://arxiv.org/abs/2405.14430			L175	preprint
+Deterministic Inference across Tensor Parallel Sizes That Eliminates Training-Inference Mismatch	https://arxiv.org/abs/2511.17826			L176	preprint
+DistriFusion: Distributed Parallel Inference for High-Resolution Diffusion Models	https://arxiv.org/abs/2402.19481			L178	paper
+xDiT: an Inference Engine for Diffusion Transformers (DiTs) with Massive Parallelism	https://arxiv.org/abs/2411.01738			L179	preprint
+FlowSpec: Continuous Pipelined Speculative Decoding for Efficient Distributed LLM Inference	https://arxiv.org/abs/2507.02620			L189	paper
+Scaling State-Space Models on Multiple GPUs with Tensor Parallelism	https://arxiv.org/abs/2602.21144			L195	paper
+Beyond Token Balance: Chasing the Drifting Optimum of Expert Placement in MoE Serving	https://arxiv.org/abs/2612.37069			L211	preprint
+CRAFT: Fine-Grained Cost-Aware Expert Replication For Efficient Mixture-of-Experts Serving	https://arxiv.org/abs/2603.28768			L212	paper
+PROBE: Co-Balancing Computation and Communication in MoE Inference via Real-Time Predictive Prefetching	https://arxiv.org/abs/2602.00509			L213	preprint
+Alcor: CPU-Assisted Hot-Expert Load Balancing for Distributed MoE Inference	https://arxiv.org/abs/2612.16088			L216	preprint
+Efficient MoE Serving in the Memory-Bound Regime: Balance Activated Experts, Not Tokens	https://arxiv.org/abs/2512.09277			L218	preprint
+Capacity-Aware Inference: Mitigating the Straggler Effect in Mixture of Experts	https://arxiv.org/abs/2503.05066			L219	paper
+RouteSizer: Sizing Wide Expert Parallelism from Routing Statistics in Mixture-of-Experts Inference	https://arxiv.org/abs/2612.28236			L221	preprint
+NanoCP: Taming Load Imbalance in Data-Expert Parallel Decoding under Variable-Length Workloads	https://arxiv.org/abs/2605.21100			L222	paper
+ViBE: Co-Optimizing Workload Skew and Hardware Variability for MoE Serving	https://arxiv.org/abs/2606.00735			L227	preprint
+RankCast: Phase-Aware Rank Balancing in MoE Serving	https://arxiv.org/abs/2611.33542			L229	preprint
+Democratizing MoE inference on commodity GPUs with CoMoE	https://arxiv.org/abs/2610.09424			L232	preprint
+Joint Effects of GPU Server Topology, Parallelism, and Congestion Control on MoE Inference: A Controlled Simulation Study	https://arxiv.org/abs/2609.37828			L233	preprint
+UBEP: Re-architecting Expert Parallelism Communication Library for Production Superpods	https://arxiv.org/abs/2607.06202			L235	paper
+TD-Pipe: Temporally-Disaggregated Pipeline Parallelism Architecture for High-Throughput LLM Inference	https://arxiv.org/abs/2506.10470			L248	paper
+gLLM: Global Balanced Pipeline Parallelism System for Distributed LLM Serving with Token Throttling	https://arxiv.org/abs/2504.14775			L249	paper
+SiPipe: Bridging the CPU-GPU Utilization Gap for Efficient Pipeline-Parallel LLM Inference	https://arxiv.org/abs/2506.22033			L250	paper
+SIMPLE: Disaggregating Sampling from GPU Inference into a Decision Plane for Faster Distributed LLM Serving	https://arxiv.org/abs/2512.00719			L251	paper
+VPP: Virtual Pipeline Parallelism for Efficient Chunked Prefill in Long-Context LLM Inference	https://arxiv.org/abs/2608.26523			L252	preprint
+PipeAxes: Decoupling Compute and Communication Granularities for Pipeline-Parallel LLM Serving	https://arxiv.org/abs/2611.34615			L253	preprint
+PipeSwift: Revisiting Pipeline Parallelism for Large-Scale Completion-Oriented Agentic LLM Serving	https://arxiv.org/abs/2609.16491			L254	preprint
+PipeInfer: Accelerating LLM Inference using Asynchronous Pipelined Speculation	https://arxiv.org/abs/2407.11798			L255	paper
+Taming Throughput-Latency Tradeoff in LLM Inference with Sarathi-Serve	https://arxiv.org/abs/2403.02310			L256	paper
+Scaling LLM Inference via Parallelism: Throughput-Latency Trade-off	https://arxiv.org/abs/2610.19405			L258	preprint
+No Request Left Behind: Tackling Heterogeneity in Long-Context LLM Inference with Medha	https://arxiv.org/abs/2409.17264			L259	paper
+Parallelization Strategies for Dense LLM Deployment: Navigating Through Application-Specific Tradeoffs and Bottlenecks	https://arxiv.org/abs/2603.05692			L262	preprint
+KV-Pipe: On the Relation Between KV Sharing and Pipeline Parallel Efficiency in LLMs	https://arxiv.org/abs/2608.15943			L265	preprint
+Characterizing Communication Patterns in Distributed Large Language Model Inference	https://arxiv.org/abs/2507.14392			L270	preprint
+When Does Decomposition Help? Empirical Study on Workload–Architecture Affinity in LLM Inference Serving	https://arxiv.org/abs/2611.29104			L271	preprint
+AIConfigurator: Lightning-Fast Configuration Optimization for Multi-Framework LLM Serving	https://arxiv.org/abs/2601.06288			L291	paper
+Mooncake: A KVCache-centric Disaggregated Architecture for LLM Serving	https://arxiv.org/abs/2407.00079			L326	paper
+Characterizing CPU-Induced Slowdowns in Multi-GPU LLM Inference	https://arxiv.org/abs/2603.22774			L337	paper
+Understanding and Mitigating Numerical Sources of Nondeterminism in LLM Inference	https://arxiv.org/abs/2506.09501			L340	preprint
+GEM: GPU-Variability-Aware Expert-to-GPU Mapping for Mixture-of-Experts Models	https://arxiv.org/abs/2605.19945			L351	preprint
+Simulate Before You Scale: High-Fidelity LLM Inference Planning Without GPUs	https://arxiv.org/abs/2610.14255			L363	paper
+APEX: An Extensible and Dynamism-Aware Simulator for Automated Parallel Execution in LLM Serving	https://arxiv.org/abs/2411.17651			L364	preprint
+Vidur: A Large-Scale Simulation Framework For LLM Inference	https://arxiv.org/abs/2405.05465			L365	paper
+BestServe: Serving Strategies with Optimal Goodput in Collocation and Disaggregation Architectures	https://arxiv.org/abs/2506.05871			L366	preprint
+Frontier: Towards Comprehensive and Accurate LLM Inference Simulation	https://arxiv.org/abs/2605.21312			L367	preprint
+AlpaServe: Statistical Multiplexing with Model Parallelism for Deep Learning Serving	https://arxiv.org/abs/2302.11665			L368	paper
+DistServe: Disaggregating Prefill and Decoding for Goodput-optimized Large Language Model Serving	https://arxiv.org/abs/2401.09670			L369	paper
+ROSS: Dual-Plane Simulation for Efficient and Accurate LLM Serving Systems	https://arxiv.org/abs/2611.34978			L370	preprint
+WattGPU: Predicting Inference Power and Latency on Unseen GPUs and LLMs	https://arxiv.org/abs/2607.02391			L371	paper
+Splitwise: Efficient Generative LLM Inference Using Phase Splitting	https://arxiv.org/abs/2311.18677			L372	paper
+A Hardware Evaluation Framework for Large Language Model Inference (LLMCompass)	https://arxiv.org/abs/2312.03134			L373	preprint
+LLMServingSim 2.0: A Unified Simulator for Heterogeneous and Disaggregated LLM Serving Infrastructure	https://arxiv.org/abs/2602.23036			L374	preprint
+Shift Parallelism: Low-Latency, High-Throughput LLM Inference for Dynamic Workloads	https://arxiv.org/abs/2509.16495			L379	preprint
+LMCache: An Efficient KV Cache Layer for Enterprise-Scale LLM Inference	https://arxiv.org/abs/2510.09665			L389	paper
+MuxServe: Flexible Spatial-Temporal Multiplexing for Multiple LLM Serving	https://arxiv.org/abs/2404.02015			L390	paper
+Tackling the Data-Parallel Load Balancing Bottleneck in LLM Serving: Practical Online Routing at Scale	https://arxiv.org/abs/2605.06113			L391	preprint
+Shared KV Caching for Replicated 27B Inference: Correctness Failures and Performance Boundaries	https://arxiv.org/abs/2609.15021			L393	preprint
+FlexPipe: Adapting Dynamic LLM Serving Through Inflight Pipeline Refactoring in Fragmented Serverless Clusters	https://arxiv.org/abs/2510.11938			L394	paper
+Efficiently Scaling Transformer Inference	https://arxiv.org/abs/2211.05102			L396	paper
+Star Attention: Efficient LLM Inference over Long Sequences	https://arxiv.org/abs/2411.17116			L397	paper
+APB: Accelerating Distributed Long-Context Inference by Passing Compressed Context Blocks across GPUs	https://arxiv.org/abs/2502.12085			L398	paper
+Tree Attention: Topology-Aware Decoding for Long-Context Attention on GPU Clusters	https://arxiv.org/abs/2408.04093			L399	paper
+Hardware-Efficient Attention for Fast Decoding	https://arxiv.org/abs/2505.21487			L400	paper
+Tesseract: Parallelize the Tensor Parallelism Efficiently	https://arxiv.org/abs/2105.14500			L418	preprint
+Dual-Column Tensor Parallelism for MoE Inference	https://arxiv.org/abs/2612.16928			L421	preprint
+Rethinking Network Topologies for Cost-Effective Mixture-of-Experts LLM Serving	https://arxiv.org/abs/2605.00254			L426	preprint
+WaferLLM: Large Language Model Inference at Wafer Scale	https://arxiv.org/abs/2502.04563			L427	paper
+Workload-Static Optical Circuit Switching For Scalable LLM Inference Decode	https://arxiv.org/abs/2611.05104			L428	preprint
+Step-3 is Large yet Affordable: Model-system Co-design for Cost-effective Decoding	https://arxiv.org/abs/2507.19427			L429	paper
+TraCT: Disaggregated LLM Serving with CXL Shared Memory KV Cache at Rack-Scale	https://arxiv.org/abs/2512.18194			L430	preprint
+StarInfer: Pooling Memory at Rack Scale for Inference in Large Scale-Up Domains	https://arxiv.org/abs/2612.35240			L431	preprint
+VarioPath: Workload-Aware All-to-All Communication for PCIe GPU Clusters	https://arxiv.org/abs/2609.34340			L432	preprint
+Beluga: A CXL-Based Memory Architecture for Scalable and Efficient LLM KVCache Management	https://arxiv.org/abs/2511.20172			L433	paper
+MeshRT: Compile-Time Governed Wafer-Scale Runtime for Low-Latency High-Throughput Inference	https://arxiv.org/abs/2611.08508			L434	paper
+Scaling Inference Prefill with High-Radix Photonic Interconnects	https://arxiv.org/abs/2609.01821			L435	preprint
+EC-Cache: Load-Balanced, Low-Latency Cluster Caching with Online Erasure Coding	https://usenix.org/system/files/conference/osdi16/osdi16-rashmi.pdf			L469	paper
+Efficient Coflow Scheduling with Varys	https://www.mosharaf.com/wp-content/uploads/varys-sigcomm14.pdf			L470	paper
+The Tail at Scale	https://www.cs.utah.edu/~stutsman/cs6450/public/papers/tail-at-scale.pdf			L471	paper
+Preble: Efficient Distributed Prompt Scheduling for LLM Serving	https://arxiv.org/abs/2407.00023			L488	paper
+TriShard: Breaking the KV Capacity Wall in Context Parallelism for Long-Context LLM Serving	https://arxiv.org/abs/2612.26616			L506	preprint
+When the KV Cache Is Slower Than the GPU: Scaling Remote KV Tiers for Context-Parallel Prefill	https://arxiv.org/abs/2610.21500			L507	preprint
+ISER-MoE: Dynamic In-Switch Replication of Hot Experts for Load Balancing in Expert-Parallel	https://arxiv.org/abs/2611.09008			L513	preprint
+Starscream: Reimagining LLM Sharding on AMD Instinct GPUs with GPU Partitioning	https://arxiv.org/abs/2611.15951			L514	preprint
+Introducing Cluster Efficiency to LLM Serving: Pooling Economical Accelerators over Fast Interconnects	https://arxiv.org/abs/2611.02975			L515	preprint
+Characterizing and Optimizing LLM Serving on Chiplet GPUs	https://arxiv.org/abs/2612.39729			L516	preprint
+The xPU-athalon: Quantifying the Competition of AI Acceleration	https://arxiv.org/abs/2604.10852			L517	preprint
+Fine-Tuning and Serving Gemma 4 31B on Google Cloud TPU: A Technical Comparison with GPU Baselines	https://arxiv.org/abs/2605.25645			L518	preprint
+Kernel Looping: Eliminating Synchronization Boundaries for Peak Inference Performance	https://arxiv.org/abs/2410.23668			L519	preprint
+Decomposing Runtime, Kernel, and Quantization Speedups via a Matched FP16 Intermediate: A Hardware-Conditioned Case Study on Four NVIDIA RTX A5000 GPUs	https://arxiv.org/abs/2607.11368			L520	preprint
+OpScale: Operator-level Provisioning and Autoscaling for LLM Serving	https://arxiv.org/abs/2608.13499			L536	preprint
+Rimuru: Unified Memory Management for Modern LLM Serving via Elastic Expert Offloading	https://arxiv.org/abs/2610.40305			L537	preprint
+MegaFlux: Skew-Resilient MoE Megakernels via Pipelined Expert Replication	https://arxiv.org/abs/2610.00671			L539	preprint
+AFORE: Attention-FFN Disaggregation with Overlapped Reconfiguration of Experts	https://arxiv.org/abs/2610.03203			L540	preprint
+DynaTrain: Fast Online Parallelism Switching for Elastic LLM Training	https://arxiv.org/abs/2605.18815			L541	preprint
+Canonifier: Byzantine Fault-Tolerant, Deterministic LLM Inference Across Heterogeneous GPUs	https://arxiv.org/abs/2612.08359			L542	preprint
+TokenSim: Enabling Hardware and Software Exploration for Large Language Model Inference Systems	https://arxiv.org/abs/2503.08415			L543	preprint
+Unity: Accelerating DNN Training Through Joint Optimization of Algebraic Transformations and Parallelization	https://www.usenix.org/system/files/osdi22-unger.pdf			L544	paper
+SimAI: Unifying Architecture Design and Performance Tuning for Large-Scale Large Language Model Training with Scalability and Precision	https://www.usenix.org/system/files/nsdi25-wang-xizheng-simai.pdf			L545	paper
+MGraph: A Multi-Level Graph-Based System for Observing, Diagnosing, and Simulating Large-Scale LLM Training	https://arxiv.org/abs/2612.11421			L632	preprint
+Daydream: Accurately Estimating the Efficacy of Optimizations for DNN Training	https://www.usenix.org/system/files/atc20-zhu-hongyu.pdf			L633	paper
+Coz: Finding Code that Counts with Causal Profiling	https://arxiv.org/abs/1608.03676			L634	paper
+dPRO: A Generic Performance Diagnosis and Optimization Toolkit for Expediting Distributed DNN Training	https://arxiv.org/abs/2205.02473			L635	paper
+StreamEP: Straggler-Tolerant MoE Decoding without Communication Barriers	https://seojinpark.net/downloads/sosp26-streamep.pdf			L646	paper
+DualMap: Enabling Both Cache Affinity and Load Balancing for Distributed LLM Serving	https://arxiv.org/abs/2602.06502			L647	paper
+Story of Two GPUs: Characterizing the Resilience of Hopper H100 and Ampere A100 GPUs	https://saurabhjha.one/pubs/SC2025/paper.pdf			L649	paper
+The Llama 3 Herd of Models	https://arxiv.org/abs/2407.21783			L650	paper
+CacheRoute: Planned Prefix-Affinity Routing for Large-Scale LLM Serving	https://arxiv.org/abs/2608.19677			L651	preprint
+How Predictable Is Expert Routing in MoE Models?	https://arxiv.org/abs/2612.13265			L663	preprint
+AFD-Ledger: Deployment Provisioning for Attention-FFN Disaggregation	https://arxiv.org/abs/2608.04502			L664	preprint
+Inference-Aware Congestion Control for Distributed Mixture-of-Experts Inference	https://arxiv.org/abs/2611.32083			L665	preprint
+ZeRO-Prefill: Zero Redundancy Overheads in MoE Prefill Serving	https://arxiv.org/abs/2605.02960			L666	preprint
+Rethinking Heterogeneous System Disaggregation for Subquadratic Attention	https://arxiv.org/abs/2609.13134			L667	preprint
+HELIX: HEterogeneous LLM Inference with FleXible and Fine-Grained Partitioning	https://arxiv.org/abs/2611.06513			L668	preprint
+DIC: Decoupling GPU-Initiated Communication from RNIC Control Interfaces	https://arxiv.org/abs/2612.28874			L669	preprint
