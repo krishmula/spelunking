@@ -1,0 +1,25 @@
+ts	phase	decision	why	evidence	result
+2026-12-26T04:56:20Z	scope	Start with independent searches	Avoid anchoring on previous candidates	constraints.md	open
+2026-12-26T10:08:09+00:00	start	Resume after initial scope entry at 2026-12-26T04:56:20Z	Reconcile panel and discovery evidence	R15 pass2/review.md	resumed
+2026-12-26T10:08:09+00:00	frontier	Keep distinct papers separate from source entries	Multiple versions and independent readings overlap	literature.tsv	215 screened including 65 targeted
+2026-12-26T10:08:09+00:00	pass1	KILL C1	Renewable leases implemented	L1 L22	closed
+2026-12-26T10:08:09+00:00	pass1	KILL C2	Adaptive routing already compared	L105 L112	closed
+2026-12-26T10:08:09+00:00	pass1	KILL C3	Static topology is a strong control and dynamic policy exists	L30	closed
+2026-12-26T10:08:09+00:00	pass1	KILL C4	Hybrid loading already studied	L305	closed
+2026-12-26T10:08:09+00:00	pass1	KILL C5	Recovery placement exists	L32	closed
+2026-12-26T10:08:09+00:00	pass1	KILL C9	Shared draft capacity studied	L205	closed
+2026-12-26T10:08:09+00:00	pass1	KILL C10	Partial media separation evaluated	L208	closed
+2026-12-26T10:08:09+00:00	pass1	KILL C11	Switches and stealing published	L108 L206	closed
+2026-12-26T10:08:09+00:00	pass1	KILL C12	Admission targets collapse	L34	closed
+2026-12-26T10:08:09+00:00	pass1	KILL C13	Power policies studied	L116 L408	closed
+2026-12-26T10:08:09+00:00	pass1	KILL C14	Metric and mixed tests exist	L58 L67	closed
+2026-12-26T10:08:09+00:00	pass1	Retain C6 for review	Strong simple control requires fresh check	candidates.md	open
+2026-12-26T10:08:09+00:00	pass1	Retain C7 for review	Strong simple control requires fresh check	candidates.md	open
+2026-12-26T10:08:09+00:00	pass1	Retain C8 for review	Strong simple control requires fresh check	candidates.md	open
+2026-12-26T10:08:09+00:00	pass2	KILL C7	Client attainment already charges errors	L502 L540	closed
+2026-12-26T10:08:09+00:00	pass2	KILL C8	Limited residual under small batches or traffic isolation	L513 L514 L542	closed
+2026-12-26T10:08:09+00:00	pass2	C6 MEASURE-FIRST on secondary declines only	Default fail and large renewal margin threaten effect	L507 L508 L509 L510	low confidence
+2026-12-26T10:08:09+00:00	access	Hold C6 before validation	Missing linked incident logs and RDMA hosts	proposals.md	blocked
+2026-12-26T10:08:09+00:00	threshold	C6 KILL	No induced declines, shortened leases only, upper bound below 2 points or simple control within 1 point at comparable cost and tail	proposals.md	heuristic, unrun
+2026-12-26T10:08:09+00:00	threshold	C6 PIVOT	Upstream delay alone or rare incidents	proposals.md	heuristic, unrun
+2026-12-26T10:08:09+00:00	threshold	C6 GO	Two windows, attributable effect, lower 95% bound at least 2 points over best simple control, healthy p99 gap at most 5% worse, no extra cost or errors	proposals.md	heuristic, unrun
